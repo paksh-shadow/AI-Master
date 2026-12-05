@@ -1,9 +1,8 @@
-"use client";
-
-import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { siteConfig } from "@/lib/site";
+import { getAllPosts } from "@/lib/posts";
+
+const siteConfig = { name: "AI MASTER", url: "https://aimasterblog.in" };
 
 const catStyle = {
   "AI Tools":    { accent: "#f97316", bg: "rgba(249,115,22,0.12)" },
@@ -16,17 +15,9 @@ const catStyle = {
 
 const categories = ["All", "AI Tools", "Tutorials", "Deep Dive", "Education", "Productivity", "Industry"];
 
-export default function BlogPage() {
-  const [posts, setPosts] = useState([]);
-  const [activeCategory, setActiveCategory] = useState("All");
-
-  useEffect(() => {
-    fetch("/api/posts")
-      .then(r => r.json())
-      .then(data => setPosts(data))
-      .catch(() => setPosts([]));
-  }, []);
-
+export default async function BlogPage() {
+  const posts = getAllPosts();
+  const activeCategory = "All";
   const filtered = activeCategory === "All"
     ? posts
     : posts.filter(p => p.category === activeCategory);
@@ -130,7 +121,7 @@ export default function BlogPage() {
           </p>
         </section>
 
-        {/* CATEGORY FILTER — ab kaam karega! */}
+        {/* CATEGORY FILTER */}
         <div className="cat-bar" style={{
           display: "flex", gap: "0.6rem", justifyContent: "center",
           padding: "1.5rem 2rem", flexWrap: "wrap"
@@ -142,12 +133,11 @@ export default function BlogPage() {
               <button
                 key={cat}
                 className="cpill"
-                onClick={() => setActiveCategory(cat)}
                 style={{
                   padding: "0.45rem 1.1rem", borderRadius: "20px",
                   background: isActive ? (cat === "All" ? "#f97316" : cs.bg) : "rgba(255,255,255,0.05)",
                   color: isActive ? (cat === "All" ? "#fff" : cs.accent) : "#475569",
-                  border: isActive && cat !== "All" ? `1px solid ${cs.accent}55` : "1px solid transparent",
+                  border: isActive && cat !== "All" ? `1px solid ${cs.accent}33` : "1px solid transparent",
                   fontFamily: "'Syne', sans-serif", fontSize: "0.82rem", fontWeight: 700,
                   letterSpacing: "0.03em",
                 }}
@@ -169,7 +159,7 @@ export default function BlogPage() {
           {filtered.length === 0 ? (
             <div style={{ gridColumn: "1/-1", textAlign: "center", padding: "5rem 2rem", color: "#334155", fontFamily: "'Outfit', sans-serif" }}>
               <div style={{ fontSize: "3rem", marginBottom: "1rem" }}>📝</div>
-              <p>{posts.length === 0 ? "Posts load ho rahi hain..." : "Is category mein koi post nahi hai."}</p>
+              <p>{posts.length === 0 ? "No posts found." : "This category has no posts yet."}</p>
             </div>
           ) : filtered.map((post) => {
             const cs = catStyle[post.category] || { accent: "#f97316", bg: "rgba(249,115,22,0.1)" };

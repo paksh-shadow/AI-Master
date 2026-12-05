@@ -1,6 +1,6 @@
 ---
 title: "MiniMax M4: The 2.74 Trillion Parameter AI Revolutionizing Multimodality"
-category: "AI Models"
+category: "Deep Dive"
 date: "2026-12-05"
 readTime: "15 min"
 author: "Velqor"
