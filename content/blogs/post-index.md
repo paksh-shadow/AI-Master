@@ -32,6 +32,7 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 | 24 | third-post.md | third-post.md | Third post | 2025-11-22 |
 | 25 | vibe-coding-guide.md | vibe-coding-guide.md | Vibe Coding | 2026-03-21 |
 | 26 | when-ai-meets-human.md | when-ai-meets-human.md | AI & Human | 2025-11-22 |
+| 27 | edge-ai-local-llms.md | edge-ai-local-llms.md | Education/Technology | 2026-12-04 |
 
 ## Categories Overview
 
