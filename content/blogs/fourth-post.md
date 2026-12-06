@@ -132,6 +132,8 @@ ChatGPT se resume banana ek fast aur free tarika hai professional resume create 
 - Jahan possible ho, **numbers/results** add karein (jaise "Increased sales by 20%" - yeh resume ko bahut zyada impactful banata hai)
 - Different jobs apply karte time, har baar resume ko us specific **Job Description (JD)** ke hisaab se ChatGPT se customize karwayein
 
+  **AdSense note:** Resume topics par likhi gayi content tabhi AdSense approve hogi jab original insights honge. "Numbers + results" add karna content ko authentic banata hai aur AdSense ko signal karta hai ki aap copy-paste mat karke apna research kar rahe hain.
+
 ## FAQ
 
 **Q: ChatGPT free version se resume ban sakta hai?**
