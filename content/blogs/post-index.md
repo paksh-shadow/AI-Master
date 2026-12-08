@@ -2,7 +2,7 @@
 
 This file serves as an index for all blog posts in the `content/blogs/` directory.
 
-## Total Posts: 31
+## Total Posts: 32
 
 | # | Title | File | Category | Date |
 |---|-------|------|----------|------|
@@ -37,6 +37,7 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 | 29 | AI Team Management Guide | ai-team-management-guide.md | Tutorials | 2026-05-15 |
 | 30 | AI Cybersecurity Trends 2027 | ai-cybersecurity-trends-2027.md | Education | 2026-12-08 |
 | 31 | AI Tools Content Writing Guide 2027 | ai-tools-content-writing-guide.md | Tutorials | 2026-12-08 |
+| 32 | SEO Improvements Implementation Guide 2026-2027 | seo-improvements-implementation-guide.md | Tutorials | 2026-12-08 |
 
 ## Categories Overview
 
@@ -44,7 +45,7 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 |----------|-------|
 | Deep Dive | 6 |
 | Education | 8 |
-| Tutorials | 8 |
+| Tutorials | 9 |
 | Productivity | 4 |
 | AI Tools | 4 |
 | Industry | 3 |
@@ -58,11 +59,12 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 - **AI Team Management Guide** - New: Team leadership with AI tools
 - **AI Cybersecurity Trends 2027** - New: Cybersecurity tips for safe AI use
 - **AI Tools Content Writing Guide 2027** - New: 7-day On-Page SEO workflow
+- **SEO Improvements Implementation Guide 2026-2027** - New: Comprehensive SEO fixes guide
 
 ## Index Generated
 
-- Total markdown files: 30 + 1 txt file
-- Total posts: 31
+- Total markdown files: 31 + 1 txt file
+- Total posts: 32
 - Repository: `AI-Master` by `paksh-shadow`
 - Last updated: 2026-12-08
 
