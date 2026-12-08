@@ -3,7 +3,7 @@ import Script from 'next/script';
 
 export const metadata = {
   title: "AI MASTER - AI Blog",
-  description: "Best AI tools, tutorials, and AI earning guides",
+  description: "Best AI tools, tutorials, and AI earning guides for 2026-2027",
 };
 
 export default function RootLayout({ children }) {

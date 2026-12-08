@@ -114,7 +114,7 @@ export default async function BlogPage() {
             fontWeight: 800, lineHeight: 1.1,
             letterSpacing: "-0.04em", marginBottom: "1rem",
           }}>
-            All <span style={{ background: "linear-gradient(90deg,#f97316,#ef4444)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>Blog Posts</span>
+            AI Tools & Tutorials - Stay Ahead with AI Master Blog
           </h1>
           <p style={{ color: "#475569", fontSize: "1rem", maxWidth: "480px", margin: "0 auto", lineHeight: 1.7 }}>
             Deep dives, tutorials, tool reviews, and AI industry insights — all in one place.

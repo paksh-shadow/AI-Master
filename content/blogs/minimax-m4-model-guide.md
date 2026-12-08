@@ -6,7 +6,10 @@ readTime: "15 min"
 author: "Velqor"
 excerpt: "A deep dive into MiniMax M4, the natively multimodal MoE powerhouse with 2.74 trillion parameters and a 1-million token context window."
 keywords: "MiniMax M4, 2.74T AI model, Mixture of Experts, MSA2, MFlashKV, open-weight models 2026, multimodal AI, long-context AI"
+metaDescription: "MiniMax M4 AI model guide 2026 - 2.74 trillion parameter MoE model, multimodal capabilities, 1-million token context window. Open-weight AI revolution."
 cover: "🧠"
+altText: "MiniMax M4 2.74 trillion parameter AI model showing multimodal capabilities and long-context AI architecture diagram"
+tags: ["MiniMax", "M4", "2.74T", "Mixture of Experts", "Multimodal AI", "Open-Weight", "Long Context"]
 ---
 
 ## Introduction: A New Frontier in Open-Weight Intelligence
