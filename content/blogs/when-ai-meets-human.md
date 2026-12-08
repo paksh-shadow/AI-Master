@@ -51,7 +51,7 @@ Zimmedari. AI report bana sakta hai, action automate kar sakta hai. Par agar kuc
 
 Mera tareeka kuch aisa hai:
 
-1. Pehle apni samajh banao.** Kisi bade decision mein AI se puchne se pehle khud soch lo ki aap kya karenge. Phir AI se compare karo. Aise aap uske jawab se anchor nahi hote.
+1. Pehle apni samajh banao. Kisi bade decision mein AI se puchne se pehle khud soch lo ki aap kya karenge. Phir AI se compare karo. Aise aap uske jawab se anchor nahi hote.
 2. Sirf jawab mat maango, uske peeche ki sochh bhi maango. "Is salah mein kaunse assumptions hain? Kya cheez missing ho sakti hai? Agar main ulta karun toh kya hoga?" Ye teen sawal kaafi hain.
 3. Apna context jodo. Aap apne customer, apni team, apne shehar ko jaante hain. AI nahi jaanta.
 4. Faisla aapka, zimmedari bhi aapki.

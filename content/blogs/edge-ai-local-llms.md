@@ -11,12 +11,12 @@ cover: "📱"
 
 ## Edge AI aur Local LLMs Kya Hai?
 
-**Edge AI** aur **Local LLMs** (Large Language Models) wo technology hai jinhen internet ki zaroorat nahi hoti ya kam hoti hai. Isko samajhne ke liye samajhein:
+**Edge AI aur Local LLMs** (Large Language Models) wo technology hai jinhen internet ki zaroorat nahi hoti ya kam hoti hai. Isko samajhne ke liye samajhein:
 
-- **Edge AI**: AI processing ho raha hai "edge devices" par - jo hain meri laptop, mobile, Raspberry Pi, ya koi embedded system.
-- **Local LLMs**: Large Language Models jo local device par run hoti hain, lekin bohot small hote hain (jaise 7B, 8B, 13B parameters).
+- Edge AI: AI processing ho raha hai "edge devices" par - jo hain meri laptop, mobile, Raspberry Pi, ya koi embedded system.
+- Local LLMs: Large Language Models jo local device par run hoti hain, lekin bohot small hote hain (jaise 7B, 8B, 13B parameters).
 
-**Internet ki zaroorat kyun hoti hai?** Cloud par AI chalane ke liye bohot powerful servers chahiye hote hain, lekin Edge AI ka matlab hai ki AI khud device par chaley. Isse benefits hain:
+Internet ki zaroorat kyun hoti hai? Cloud par AI chalane ke liye bohot powerful servers chahiye hote hain, lekin Edge AI ka matlab hai ki AI khud device par chaley. Isse benefits hain:
   - Data private rahti hai (koi bhi data cloud par jata nahi)
   - Internet nahi chahiye
   - Instant response milta hai (lag nahi lagta)

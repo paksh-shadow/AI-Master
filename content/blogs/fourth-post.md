@@ -22,10 +22,10 @@ Is tutorial me hum step-by-step dekhenge ki ChatGPT se resume kaise generate kar
 
 ## Step 1: ChatGPT Account Banana
 
-Sabse pehle apne browser me **chatgpt.com** kholiye (ya OpenAI ka official link use karein).
+Sabse pehle apne browser me chatgpt.com kholiye (ya OpenAI ka official link use karein).
 
-- Agar pehle se account nahi hai, to **Sign Up** karein - Google email ya normal email se free account ban jata hai
-- Agar account already hai, to seedha **Login** kar lein
+- Agar pehle se account nahi hai, to Sign Up karein - Google email ya normal email se free account ban jata hai
+- Agar account already hai, to seedha Login kar lein
 
 > 💡 Tip: Resume banane ke liye free version (GPT-3.5/GPT-4o mini) bhi perfectly kaam karta hai, paid version zaroori nahi.
 

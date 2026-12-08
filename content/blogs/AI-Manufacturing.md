@@ -353,7 +353,7 @@ Testing something digitally can sometimes be much cheaper and safer than experim
 
 Whenever AI and automation are discussed, the conversation quickly becomes:
 
-**"Will robots take all the jobs?"**
+"Will robots take all the jobs?"
 
 There isn't a simple answer.
 
@@ -561,7 +561,7 @@ That's a much more realistic picture of the smart factory.
 
 The factories that benefit from AI won't necessarily be the ones with the most impressive technology.
 
-They may be the ones that understand **where AI is actually useful, where humans need to stay involved, and how to build reliable systems around the technology.**
+They may be the ones that understand where AI is actually useful, where humans need to stay involved, and how to build reliable systems around the technology.
 
 And that is probably the most important part of the AI manufacturing story.
 

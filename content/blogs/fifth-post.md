@@ -11,7 +11,7 @@ keywords: "LLM kya hota hai, ChatGPT kaise kaam karta hai, Large Language Model 
 
 ## Introduction
 
-Kya aapne kabhi socha hai ki ChatGPT ya Claude jaise AI tools andar se kaise kaam karte hain? Jab aap koi sawal type karte ho aur turant ek perfect jawab mil jata hai, to lagta hai jaise AI "soch" raha ho. Lekin asal me yeh kaam **LLM (Large Language Model)** naam ki technology se hota hai.
+Kya aapne kabhi socha hai ki ChatGPT ya Claude jaise AI tools andar se kaise kaam karte hain? Jab aap koi sawal type karte ho aur turant ek perfect jawab mil jata hai, to lagta hai jaise AI "soch" raha ho. Lekin asal me yeh kaam LLM (Large Language Model) naam ki technology se hota hai.
 
 Is post me hum simple Hinglish me samjhenge ki LLM kya hota hai, ChatGPT ka "brain" actually kaise kaam karta hai, aur kya AI sach me sochta hai ya kuch alag ho raha hai.
 
@@ -21,7 +21,7 @@ LLM ek aisa AI model hota hai jo bahut zyada text data - books, articles, websit
 
 Matlab yeh insaan ki tarah "samajhta" nahi hai, lekin words ke beech relation aur agla shabd kya aa sakta hai - yeh bahut accurately predict kar pata hai.
 
-> **Simple words me:** LLM basically ek aisa computer system hai jo lakhon-karodon lines ka text padh kar yeh seekh leta hai ki sentences ka pattern kya hota hai, aur phir naye sentences generate kar sakta hai.
+> Simple words me: LLM basically ek aisa computer system hai jo lakhon-karodon lines ka text padh kar yeh seekh leta hai ki sentences ka pattern kya hota hai, aur phir naye sentences generate kar sakti hai.
 
 ### LLM Ki Khaas Baatein
 
@@ -30,7 +30,7 @@ Matlab yeh insaan ki tarah "samajhta" nahi hai, lekin words ke beech relation au
 | **Large** | Bahut bada data (gigabytes-terabytes) aur billions parameters par trained |
 | **Language Model** | Iska kaam hai language ko samajhna aur naya text generate karna - jaise answer, story, code, email |
 
-**Examples:** ChatGPT, Gemini, Claude, Copilot - yeh sab LLMs par hi based hain.
+**Examples: ChatGPT, Gemini, Claude, Copilot - yeh sab LLMs par hi based hain.
 
 ## ChatGPT Ka "Brain" Kaise Kaam Karta Hai?
 
@@ -42,7 +42,7 @@ Aapka text chhote-chhote hisson (tokens) me toda jata hai - jaise words ya word 
 
 ### Step 2: Transformer Architecture Se Processing
 
-LLM ek khaas neural network use karta hai jise **Transformer** kehte hain, jisme "**attention**" naam ka mechanism hota hai.
+LLM ek khaas neural network use karta hai jise Transformer kehte hain, jisme "attention" naam ka mechanism hota hai.
 
 Attention yeh decide karta hai ki sentence me kaun sa shabd kiske liye zyada important hai - isse context samajhne me madad milti hai.
 
@@ -54,7 +54,7 @@ Yeh har step par probability nikalta hai aur phir sabse zyada sahi lagne wala wo
 
 ### Step 4: RLHF - Human Feedback Se Polish
 
-Baad me humans ne ise sikhaya ki kaun sa jawab accha hai, kaun sa dangerous ya galat hai. Ise **Reinforcement Learning from Human Feedback (RLHF)** kehte hain.
+Baad me humans ne ise sikhaya ki kaun sa jawab accha hai, kaun sa dangerous ya galat hai. Ise Reinforcement Learning from Human Feedback (RLHF) kehte hain.
 
 Isse model ke jawab zyada helpful, safe aur polite dikhte hain.
 
@@ -65,7 +65,7 @@ Yeh sabse important point hai jo samajhna zaroori hai:
 - ChatGPT sochta nahi hai insaan ki tarah - ismein feelings, intentions, ya self-awareness nahi hoti
 - Yeh sirf patterns ke basis par agla shabd predict kar raha hota hai, lekin prediction itna accha hota hai ki humein lagta hai jaise yeh soch raha ho ya samajh raha ho
 
-> **Simple Explanation:** ChatGPT dimaag se nahi, patterns se kaam karta hai. Usne duniya ka huge text data padha hai, aur ab woh guess kar raha hota hai ki "is sentence ke baad logically kya line aani chahiye." Is guess ko hi hum intelligent jawab samajh lete hain.
+> Simple Explanation: ChatGPT dimaag se nahi, patterns se kaam karta hai. Usne duniya ka huge text data padha hai, aur ab woh guess kar raha hota hai ki "is sentence ke baad logically kya line aani chahiye." Is guess ko hi hum intelligent jawab samajh lete hain.
 
 ### Easy Analogy
 
@@ -75,10 +75,10 @@ Imagine kijiye ek bachha bahut saari kitabon ke dialogues yaad kar leta hai - wo
 
 LLMs yeh sab kar sakte hain:
 
-- **Text summarize** karna - lambe articles ko chhota karna
-- **Translate** karna - ek language se doosri me
-- **Explain** karna - complex topics ko simple banana
-- **Rewrite** karna - content ko different tone/style me likhna
+- Text summarize karna - lambe articles ko chhota karna
+- Translate karna - ek language se doosri me
+- Explain karna - complex topics ko simple banana
+- Rewrite karna - content ko different tone/style me likhna
 
 **Students ke liye specially useful:**
 - Notes banana

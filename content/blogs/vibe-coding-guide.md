@@ -11,7 +11,7 @@ keywords: "vibe coding, AI app development, best AI coding tools 2026, build app
 
 # Vibe Coding 2026: AI Se Apps Aur Websites Banane Ka Practical Guide
 
-> 📌 Key Highlights (TL;DR):**
+> 📌 Key Highlights (TL;DR):
 >  Point 1: Vibe coding ek AI-assisted development approach hai jahan aap natural language mein requirements batate hain aur AI code generate, explain aur improve karne mein help karta hai.
 >  Point 2: Developers, students, freelancers aur Indian startup founders is approach se prototypes, dashboards aur websites comparatively jaldi build kar sakte hain.
 >  Point 3: AI-generated code automatically secure, bug-free ya production-ready nahi hota. Testing, code review, data protection aur deployment ki responsibility aakhir mein aapki hi hoti hai.

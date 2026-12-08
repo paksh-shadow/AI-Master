@@ -123,7 +123,7 @@ The era of 2.74 Trillion parameters is here. Are you ready to scale?
 
 ---
 
-**Sources & Further Reading:**
+Sources & Further Reading:
 - [MiniMax Official Blog: M4 Release](https://www.minimax.io/blog/m4)
 - [MiniMax-M4 on GitHub](https://github.com/MiniMax-AI/MiniMax-M4)
 - [HIMIAO Horizon: MiniMax M4 Review](https://himiao.ai/en/news/2026-12-04-minimax-m4-review)
