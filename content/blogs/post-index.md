@@ -2,7 +2,7 @@
 
 This file serves as an index for all blog posts in the `content/blogs/` directory.
 
-## Total Posts: 29
+## Total Posts: 30
 
 | # | Title | File | Category | Date |
 |---|-------|------|----------|------|
@@ -35,13 +35,14 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 | 27 | Edge AI Local LLMs | edge-ai-local-llms.md | Education | 2026-12-04 |
 | 28 | MiniMax M4 Model Guide | minimax-m4-model-guide.md | Deep Dive | 2026-12-05 |
 | 29 | AI Team Management Guide | ai-team-management-guide.md | Tutorials | 2026-05-15 |
+| 30 | AI Cybersecurity Trends 2027 | ai-cybersecurity-trends-2027.md | Education | 2026-12-08 |
 
 ## Categories Overview
 
 | Category | Count |
 |----------|-------|
 | Deep Dive | 6 |
-| Education | 7 |
+| Education | 8 |
 | Tutorials | 7 |
 | Productivity | 4 |
 | AI Tools | 4 |
@@ -54,13 +55,14 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 - **Edge AI aur Local LLMs** - 2026 Complete Guide
 - **MiniMax M4: The 2.74 Trillion Parameter AI Revolutionizing Multimodality**
 - **AI Team Management Guide** - New: Team leadership with AI tools
+- **AI Cybersecurity Trends 2027** - New: Cybersecurity tips for safe AI use
 
 ## Index Generated
 
-- Total markdown files: 28 + 1 txt file
-- Total posts: 29
+- Total markdown files: 29 + 1 txt file
+- Total posts: 30
 - Repository: `AI-Master` by `paksh-shadow`
-- Last updated: 2026-12-06
+- Last updated: 2026-12-08
 
 ---
 *This index is auto-generated and keeps track of all blog posts in the repository.*
