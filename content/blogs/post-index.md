@@ -2,7 +2,7 @@
 
 This file serves as an index for all blog posts in the `content/blogs/` directory.
 
-## Total Posts: 30
+## Total Posts: 32
 
 | # | Title | File | Category | Date |
 |---|-------|------|----------|------|
@@ -44,10 +44,10 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 |----------|-------|
 | Deep Dive | 6 |
 | Education | 7 |
-| Tutorials | 7 |
-| Productivity | 4 |
+| Tutorials | 8 |
+| Productivity | 5 |
 | AI Tools | 4 |
-| Industry | 4 |
+| Industry | 5 |
 
 ## Recently Added
 
@@ -57,13 +57,14 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 - MiniMax M4: The 2.74 Trillion Parameter AI Revolutionizing Multimodality
 - AI Cybersecurity Trends 2027 - New: Cybersecurity tips for safe AI use
 - AI in Retail & E-commerce - New: Complete guide for online business owners
+- AI Se Din Ka Kaam 3 Ghante Mein Khatam Karein - Productivity guide for Indian professionals
 
 ## Index Generated
 
-- Total markdown files: 29 + 1 txt file
-- Total posts: 30
+- Total markdown files: 31 + 1 txt file
+- Total posts: 32
 - Repository: `AI-Master` by `paksh-shadow`
-- Last updated: 2026-12-08
+- Last updated: 2026-12-09
 
 ---
 *This index is auto-generated and keeps track of all blog posts in the repository.*

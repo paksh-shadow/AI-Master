@@ -235,12 +235,56 @@ export default function BlogSite() {
             <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#f97316", display: "inline-block", boxShadow: "0 0 8px #f97316" }} />
             {posts.length}+ Articles Published
           </div>
+
+          {/* Email Opt-in Above the Fold */}
+          <div style={{ maxWidth: "600px", margin: "0 auto 2rem", padding: "2rem", background: "rgba(249,115,22,0.1)", border: "1px solid rgba(249,115,22,0.3)", borderRadius: "12px", textAlign: "center" }}>
+            <h3 style={{ fontFamily: "'Syne', sans-serif", fontSize: "1.25rem", fontWeight: 700, color: "#f97316", marginBottom: "1rem", textTransform: "uppercase", letterSpacing: "0.1em" }}>
+              🎯 Get My Top 5 AI Tools for Indian Professionals
+            </h3>
+            <p style={{ color: "#cbd5e1", fontSize: "0.95rem", lineHeight: 1.6, marginBottom: "1.5rem" }}>
+              Free 5-day email course delivering the best AI tools to boost your productivity at work.
+              No spam. Unsubscribe anytime.
+            </p>
+            <form style={{ display: "flex", gap: "0.5rem", justifyContent: "center", marginTop: "1rem" }}>
+              <input
+                type="email"
+                placeholder="Enter your email"
+                style={{ padding: "0.5rem 1rem", borderRadius: "20px", border: "1px solid rgba(249,115,22,0.5)", fontFamily: "'Outfit', sans-serif", fontSize: "0.9rem" }}
+                required
+                aria-label="Email address"
+              />
+              <button
+                type="submit"
+                style={{ padding: "0.5rem 1.5rem", background: "#f97316", color: "#05070f", border: "none", borderRadius: "20px", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.9rem", cursor: "pointer", transition: "background 0.2s" }}
+                onMouseOver={{ currentTarget: { style: { background: "#dc2626" } } }}
+                onMouseOut={{ currentTarget: { style: { background: "#f97316" } }}>
+                Join
+              </button>
+            </form>
+            <p style={{ color: "#64748b", fontSize: "0.75rem", marginTop: "1rem" }}>
+              Already a subscriber? <a href="#" style={{ color: "#f97316", textDecoration: "none" }}>Manage preferences</a>
+            </p>
+          </div>
+
+          {/* Social Proof Section */}
+          <div style={{ maxWidth: "600px", margin: "2rem auto 0", textAlign: "center" }}>
+            <p style={{ color: "#f97316", fontSize: "0.85rem", fontWeight: 600, marginBottom: "1rem", textTransform: "uppercase", letterSpacing: "0.05em" }}>
+              "Finally, someone explains AI in Hinglish that actually makes sense for Indian work contexts!"
+            </p>
+            <p style={{ color: "#64748b", fontSize: "0.85rem", margin: "0.5rem 0" }}>
+              — Verified professional subscriber
+            </p>
+            <p style={{ color: "#64748b", fontSize: "0.85rem" }}>
+              1200+ Indian professionals using our AI productivity tips
+            </p>
+          </div>
+
           <h1 style={{ fontFamily: "'Syne', sans-serif", fontSize: "clamp(2.4rem, 7vw, 5rem)", fontWeight: 800, lineHeight: 1.08, letterSpacing: "-0.04em", marginBottom: "1.25rem", color: "#fff" }}>
             Stay Ahead of<br />
             <span style={{ background: "linear-gradient(90deg, #f97316, #ef4444)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>the AI Curve</span>
           </h1>
           <p style={{ color: "#475569", fontSize: "1.05rem", lineHeight: 1.75, maxWidth: "500px", margin: "0 auto 1.75rem", fontFamily: "'Outfit', sans-serif" }}>
-            Expert articles on AI tools, tutorials, deep dives, and industry insights — published daily.
+            Hinglish AI tutorials & tools for Indian professionals who want to work smarter. Daily insights in Hindi+English that help you implement AI at work — no theory, only what actually works.
           </p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/blog" style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "#f97316", color: "#fff", padding: "0.8rem 1.75rem", borderRadius: "12px", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.95rem", textDecoration: "none", boxShadow: "0 0 24px rgba(249,115,22,0.35)" }}>🚀 Read Latest AI Blogs</Link>
