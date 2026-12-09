@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
-import Link from "next/link";
 import Head from "next/head";
+import Link from "next/link";
 import { siteConfig } from "@/lib/site";
 import Image from "next/image";
 
@@ -208,10 +208,7 @@ export default function BlogSite() {
     );
   }
 
-  <Head>
-      <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="AI Master Blog" />
-    </Head>
-    <div style={{ minHeight: "100vh", background: "#05070f", color: "#fff", width: "100%", overflowX: "hidden" }}>
+  <div style={{ minHeight: "100vh", background: "#05070f", color: "#fff", width: "100%", overflowX: "hidden" }}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@400;500;600&display=swap');
         * { box-sizing: border-box; }
@@ -386,5 +383,8 @@ export default function BlogSite() {
       </main>
       <Footer />
     </div>
+    <Head>
+      <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="AI Master Blog" />
+    </Head>
   );
 }
