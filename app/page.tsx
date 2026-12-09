@@ -285,11 +285,14 @@ export default function BlogSite() {
           </div>
 
           <h1 style={{ fontFamily: "'Syne', sans-serif", fontSize: "clamp(2.4rem, 7vw, 5rem)", fontWeight: 800, lineHeight: 1.08, letterSpacing: "-0.04em", marginBottom: "1.25rem", color: "#fff" }}>
-            Stay Ahead of<br />
-            <span style={{ background: "linear-gradient(90deg, #f97316, #ef4444)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>the AI Curve</span>
+            AI ko samjho<br />
+            <span style={{ background: "linear-gradient(90deg, #f97316, #ef4444)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>apni bhasha mein</span>
           </h1>
+          <p style={{ color: "#f97316", fontSize: "1.05rem", fontWeight: 600, marginBottom: "1.75rem", textTransform: "uppercase", letterSpacing: "0.1em" }}>
+            Indian professionals ke liye practical AI guide
+          </p>
           <p style={{ color: "#475569", fontSize: "1.05rem", lineHeight: 1.75, maxWidth: "500px", margin: "0 auto 1.75rem", fontFamily: "'Outfit', sans-serif" }}>
-            Hinglish AI tutorials & tools for Indian professionals who want to work smarter. Daily insights in Hindi+English that help you implement AI at work — no theory, only what actually works.
+            Daily insights in Hindi+English that help you implement AI at work — no theory, only what actually works.
           </p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/blog" style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "#f97316", color: "#fff", padding: "0.8rem 1.75rem", borderRadius: "12px", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.95rem", textDecoration: "none", boxShadow: "0 0 24px rgba(249,115,22,0.35)" }}>🚀 Read Latest AI Blogs</Link>
