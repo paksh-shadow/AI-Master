@@ -33,13 +33,13 @@ Sabse pehle apne browser me chatgpt.com kholiye (ya OpenAI ka official link use 
 
 ChatGPT ko accha output dene ke liye, pehle ek page pe apni saari details likh lo - isse prompt likhna easy ho jayega:
 
-- **Personal Info:** Name, Phone number, Email, Address
-- **Career Objective:** Aap kis type ki job dhund rahe ho, aapka goal kya hai
-- **Education:** 10th, 12th, Graduation - school/college ka naam, year, percentage
-- **Work Experience:** Company name, role, duration, aapne wahan kya kaam kiya (agar fresher ho to yeh skip kar sakte ho)
-- **Skills:** Technical skills (jaise Excel, Python, Photoshop) + Soft skills (jaise Communication, Teamwork)
-- **Projects & Certifications:** Agar koi project ya certificate kiya hai
-- **Languages & Hobbies**
+- Personal Info: Name, Phone number, Email, Address
+- Career Objective: Aap kis type ki job dhund rahe ho, aapka goal kya hai
+- Education: 10th, 12th, Graduation - school/college ka naam, year, percentage
+- Work Experience: Company name, role, duration, aapne wahan kya kaam kiya (agar fresher ho to yeh skip kar sakte ho)
+- Skills: Technical skills (jaise Excel, Python, Photoshop) + Soft skills (jaise Communication, Teamwork)
+- Projects & Certifications: Agar koi project ya certificate kiya hai
+- Languages & Hobbies
 
 > 💡 Tip: Yeh saari details ek notepad ya Google Doc me likh lo pehle, taaki prompt likhte time copy-paste karna easy ho.
 
@@ -69,9 +69,9 @@ Languages: [Jo languages aap jaante ho]
 Hobbies: [Optional]
 ```
 
-**Yeh prompt itna powerful kyun hai:**
-- Ismein ChatGPT ko clearly bataya gaya hai ki resume **professional aur confident tone** me chahiye
-- "Action verbs aur quantifiable results" wala instruction resume ko **strong aur impactful** banata hai (jaise "Managed a team of 5" instead of "Worked with team")
+Yeh prompt itna powerful kyun hai:
+- Ismein ChatGPT ko clearly bataya gaya hai ki resume professional aur confident tone me chahiye
+- "Action verbs aur quantifiable results" wala instruction resume ko strong aur impactful banata hai (jaise "Managed a team of 5" instead of "Worked with team")
 - Saare zaroori sections (summary, skills, experience, education, certifications) automatically cover ho jate hain
 
 > ⚠️ Important: Apni real details hi daalein, kabhi fake information na likhein - interview me yeh pakda ja sakta hai.
@@ -106,7 +106,7 @@ ChatGPT sirf text deta hai, design nahi karta. Isliye:
 
 Agar aap resume ko aur professional dikhana chahte hain:
 
-1. **Canva** (app ya website) open karein aur "Resume" search karein
+1. Canva (app ya website) open karein aur "Resume" search karein
 2. Koi clean template select karein
 3. ChatGPT se generated text ko har section me copy-paste karein (Name, Summary, Skills, etc.)
 4. Font simple rakhein, colors kam use karein - resume jitna clean hoga, utna professional dikhega
@@ -117,30 +117,30 @@ Agar aap resume ko aur professional dikhana chahte hain:
 
 Final step - apna resume PDF format me save karein:
 
-- **MS Word:** File → Save As → PDF select karein
-- **Google Docs:** File → Download → PDF Document
-- **Canva:** Top-right corner → Download → PDF Standard select karein
+- MS Word: File → Save As → PDF select karein
+- Google Docs: File → Download → PDF Document
+- Canva: Top-right corner → Download → PDF Standard select karein
 
-> ⚠️ Important: Job portals aur HR ke liye hamesha **PDF format** hi best aur safe hota hai - Word file me formatting kabhi-kabhi bigad jati hai.
+> ⚠️ Important: Job portals aur HR ke liye hamesha PDF format hi best aur safe hota hai - Word file me formatting kabhi-kabhi bigad jati hai.
 
 ## Conclusion & Extra Tips
 
 ChatGPT se resume banana ek fast aur free tarika hai professional resume create karne ka. Yahan kuch quick tips hain jo aapke resume ko aur behtar banayenge:
 
-- Resume ko ideally **1 page** tak rakhein, especially fresher candidates ke liye
-- Har experience ke neeche **bullet points** me likhein, action verbs use karein (Managed, Developed, Led, Created, Increased)
-- Jahan possible ho, **numbers/results** add karein (jaise "Increased sales by 20%" - yeh resume ko bahut zyada impactful banata hai)
-- Different jobs apply karte time, har baar resume ko us specific **Job Description (JD)** ke hisaab se ChatGPT se customize karwayein
+- Resume ko ideally 1 page tak rakhein, especially fresher candidates ke liye
+- Har experience ke neeche bullet points me likhein, action verbs use karein (Managed, Developed, Led, Created, Increased)
+- Jahan possible ho, numbers/results add karein (jaise "Increased sales by 20%" - yeh resume ko bahut zyada impactful banata hai)
+- Different jobs apply karte time, har baar resume ko us specific Job Description (JD) ke hisaab se ChatGPT se customize karwayein
 
-  **AdSense note:** Resume topics par likhi gayi content tabhi AdSense approve hogi jab original insights honge. "Numbers + results" add karna content ko authentic banata hai aur AdSense ko signal karta hai ki aap copy-paste mat karke apna research kar rahe hain.
+  AdSense note: Resume topics par likhi gayi content tabhi AdSense approve hogi jab original insights honge. "Numbers + results" add karna content ko authentic banata hai aur AdSense ko signal karta hai ki aap copy-paste mat karke apna research kar rahe hain.
 
 ## FAQ
 
-**Q: ChatGPT free version se resume ban sakta hai?**
+Q: ChatGPT free version se resume ban sakta hai?
 A: Haan, free version (GPT-3.5/GPT-4o mini) resume banane ke liye bilkul sufficient hai.
 
-**Q: Kya yeh resume ATS (Applicant Tracking System) friendly hota hai?**
+Q: Kya yeh resume ATS (Applicant Tracking System) friendly hota hai?
 A: Haan, agar aap simple format use karein (zyada graphics/tables avoid karein) to yeh ATS-friendly rehta hai.
 
-**Q: Agar fresher hoon aur experience nahi hai to kya karein?**
+Q: Agar fresher hoon aur experience nahi hai to kya karein?
 A: Experience section ki jagah Projects, Internships, ya Academic Achievements pe focus karein - prompt me bata dein ki aap fresher hain.

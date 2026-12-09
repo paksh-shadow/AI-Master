@@ -27,10 +27,10 @@ Matlab yeh insaan ki tarah "samajhta" nahi hai, lekin words ke beech relation au
 
 | Term | Matlab |
 |------|--------|
-| **Large** | Bahut bada data (gigabytes-terabytes) aur billions parameters par trained |
-| **Language Model** | Iska kaam hai language ko samajhna aur naya text generate karna - jaise answer, story, code, email |
+| Large | Bahut bada data (gigabytes-terabytes) aur billions parameters par trained |
+| Language Model | Iska kaam hai language ko samajhna aur naya text generate karna - jaise answer, story, code, email |
 
-**Examples: ChatGPT, Gemini, Claude, Copilot - yeh sab LLMs par hi based hain.
+Examples: ChatGPT, Gemini, Claude, Copilot - yeh sab LLMs par hi based hain.
 
 ## ChatGPT Ka "Brain" Kaise Kaam Karta Hai?
 
@@ -80,7 +80,7 @@ LLMs yeh sab kar sakte hain:
 - Explain karna - complex topics ko simple banana
 - Rewrite karna - content ko different tone/style me likhna
 
-**Students ke liye specially useful:**
+Students ke liye specially useful:
 - Notes banana
 - Concepts samajhna
 - Examples lena
@@ -91,9 +91,9 @@ LLMs yeh sab kar sakte hain:
 
 AI powerful hai, lekin perfect nahi hai:
 
-- **Hallucination:** Kabhi-kabhi galat baat confidently bol deta hai
-- **Bias:** Training data me jo bias hota hai, woh model ke jawabon me bhi aa sakta hai
-- **Knowledge Cutoff:** Model ka knowledge ek fixed date tak hi update hota hai, har cheez latest nahi hoti
+- Hallucination: Kabhi-kabhi galat baat confidently bol deta hai
+- Bias: Training data me jo bias hota hai, woh model ke jawabon me bhi aa sakta hai
+- Knowledge Cutoff: Model ka knowledge ek fixed date tak hi update hota hai, har cheez latest nahi hoti
 
 ## Conclusion - In Short
 
@@ -105,14 +105,14 @@ AI powerful hai, lekin perfect nahi hai:
 
 ## FAQ
 
-**Q: LLM ka full form kya hai?**
+Q: LLM ka full form kya hai?
 A: LLM ka full form hai Large Language Model.
 
-**Q: Kya ChatGPT insaan ki tarah sochta hai?**
+Q: Kya ChatGPT insaan ki tarah sochta hai?
 A: Nahi, ChatGPT sochta nahi hai - yeh patterns ke basis par agla shabd predict karta hai, jo dekhne me "sochne" jaisa lagta hai.
 
-**Q: RLHF kya hota hai?**
+Q: RLHF kya hota hai?
 A: RLHF (Reinforcement Learning from Human Feedback) ek training method hai jisme humans AI ko sikhate hain ki kaun sa jawab accha, safe aur helpful hai.
 
-**Q: Kya sabhi AI chatbots LLM use karte hain?**
+Q: Kya sabhi AI chatbots LLM use karte hain?
 A: Haan, ChatGPT, Claude, Gemini, aur Copilot jaise popular AI tools sab LLM technology par based hain.

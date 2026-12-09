@@ -36,6 +36,7 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 | 28 | MiniMax M4 Model Guide | minimax-m4-model-guide.md | Deep Dive | 2026-12-05 |
 | 29 | AI Team Management Guide | ai-team-management-guide.md | Tutorials | 2026-05-15 |
 | 30 | AI Cybersecurity Trends 2027 | ai-cybersecurity-trends-2027.md | Education | 2026-12-08 |
+| 31 | AI in Retail & E-commerce | ai-in-retail-ecommerce.md | Industry | 2026-12-09 |
 
 ## Categories Overview
 
@@ -46,15 +47,16 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 | Tutorials | 7 |
 | Productivity | 4 |
 | AI Tools | 4 |
-| Industry | 3 |
+| Industry | 4 |
 
 ## Recently Added
 
-- **AI Regulation and Ethics** (Markdown) - 1500+ words guide for content creators
-- **AI Regulation and Ethics** (Plain Text) - Simple format version
-- **Edge AI aur Local LLMs** - 2026 Complete Guide
-- **MiniMax M4: The 2.74 Trillion Parameter AI Revolutionizing Multimodality**
-- **AI Cybersecurity Trends 2027** - New: Cybersecurity tips for safe AI use
+- AI Regulation and Ethics (Markdown) - 1500+ words guide for content creators
+- AI Regulation and Ethics (Plain Text) - Simple format version
+- Edge AI aur Local LLMs - 2026 Complete Guide
+- MiniMax M4: The 2.74 Trillion Parameter AI Revolutionizing Multimodality
+- AI Cybersecurity Trends 2027 - New: Cybersecurity tips for safe AI use
+- AI in Retail & E-commerce - New: Complete guide for online business owners
 
 ## Index Generated
 

@@ -64,7 +64,7 @@ Vibe coding mein workflow kuch is tarah ho sakta hai:
 5. Specific feedback dein aur changes implement karwayein.
 6. Tests, security checks aur deployment complete karein.
 
-Yahan key difference sirf code likhne ki speed nahi hai. **Aap apne idea aur working software ke beech ka communication gap reduce kar rahe hote hain.**
+Yahan key difference sirf code likhne ki speed nahi hai. Aap apne idea aur working software ke beech ka communication gap reduce kar rahe hote hain.
 
 ### 2. Vibe Coding Kaise Work Karti Hai?
 
@@ -267,7 +267,7 @@ Ek hi tool har situation mein best nahi hoga. Selection karte waqt apna project 
 
 Ab theory se practical implementation par aate hain.
 
-Is tutorial mein hum ek simple **Task Manager Web App** banane ka plan follow karenge. User tasks add kar sakega, complete mark kar sakega aur completed tasks delete kar sakega.
+Is tutorial mein hum ek simple Task Manager Web App banane ka plan follow karenge. User tasks add kar sakega, complete mark kar sakega aur completed tasks delete kar sakega.
 
 Initial version mein hum local browser storage use karenge, taaki refresh ke baad tasks browser mein available rahen. Yeh learning project ke liye theek hai, lekin multi-user application ya sensitive business data ke liye sufficient nahi hai.
 
@@ -289,11 +289,11 @@ Is project ke initial requirements:
 
 Ab decide karein ki aap kis environment mein build karna chahte hain.
 
-**Option A: Browser-based AI builder**
+Option A: Browser-based AI builder
 
 Replit jaise environment mein project create karke agent ko requirements de sakte hain. Agar tool file access aur preview support karta hai, toh generated application ko wahi test karein.
 
-**Option B: Local code editor**
+Option B: Local code editor
 
 Cursor ya GitHub Copilot ke saath local project create kar sakte hain. Agar React project use kar rahe hain, toh Node.js aur package manager install karna hoga. Project create karne ke liye Vite jaise scaffold tool ka use kiya ja sakta hai.
 
@@ -390,7 +390,7 @@ Application browser mein open karein aur basic user journey test karein:
 
 Agar AI editor mein multiple files modify hui hain, toh change summary padhein. Unknown dependencies, unexpected API calls aur unnecessary configuration changes par special attention dein.
 
-Maine AI-assisted prototyping ko evaluate karne ke liye jo workflow approach useful paayi, uska central lesson yeh hai: **code generation aur behaviour verification ko separate steps rakhein.** Sirf browser preview mein attractive screen dikhna successful implementation ka proof nahi hai.
+Maine AI-assisted prototyping ko evaluate karne ke liye jo workflow approach useful paayi, uska central lesson yeh hai: code generation aur behaviour verification ko separate steps rakhein. Sirf browser preview mein attractive screen dikhna successful implementation ka proof nahi hai.
 
 ### Step 4: Errors Ko Sahi Tarah Debug Karein
 
@@ -502,7 +502,7 @@ Minimum checklist:
 
 Agar aap deployment karna chahte hain, toh hosting platform ke current build instructions follow karein. Static frontend ko deploy karna aur backend/database wali application deploy karna different processes hain.
 
-**Important:** Is tutorial ka localStorage-based Task Manager learning prototype hai. Browser storage users ke beech data share nahi karta aur browser data clear hone par records delete ho sakte hain. Real multi-user product ke liye suitable backend, authentication, access control aur database chahiye honge.
+Important: Is tutorial ka localStorage-based Task Manager learning prototype hai. Browser storage users ke beech data share nahi karta aur browser data clear hone par records delete ho sakte hain. Real multi-user product ke liye suitable backend, authentication, access control aur database chahiye honge.
 
 ![Task Manager web app ka illustrative preview, jisme task input, task list aur completed-task states dikh rahe hain](/images/vibe-coding-task-manager-preview-2026.png)
 
@@ -577,37 +577,37 @@ Lekin generated tests ko bhi review karein. Agar test incorrect behaviour ko exp
 
 Jab application mein bug aata hai, kuch users poora project regenerate karwa dete hain. Isse working features break ho sakte hain aur code unnecessarily complex ban sakta hai.
 
-**Better approach:** Existing implementation inspect karein, smallest relevant fix identify karein aur changes ko version control mein track karein.
+Better approach: Existing implementation inspect karein, smallest relevant fix identify karein aur changes ko version control mein track karein.
 
 ### Mistake 2: AI Output Ko Blindly Trust Karna
 
 AI nonexistent functions, incorrect API usage, outdated patterns ya incomplete error handling generate kar sakta hai.
 
-**Better approach:** Documentation verify karein, application run karein aur tests execute karein. Important code paths manually review karein.
+Better approach: Documentation verify karein, application run karein aur tests execute karein. Important code paths manually review karein.
 
 ### Mistake 3: Security Ko End Mein Yaad Karna
 
 Agar application mein customer information, payments ya personal records hain, security ko final polishing task nahi banana chahiye.
 
-**Better approach:** Requirements stage par hi authentication, authorisation, data retention aur privacy expectations define karein.
+Better approach: Requirements stage par hi authentication, authorisation, data retention aur privacy expectations define karein.
 
 ### Mistake 4: Unnecessary Dependencies Add Karna
 
 AI kabhi-kabhi simple requirement ke liye bhi additional libraries introduce kar sakta hai. Har dependency maintenance, compatibility aur security review ka extra work laati hai.
 
-**Better approach:** Prompt mein specify karein ki existing libraries reuse hon aur new dependencies add karne se pehle reason explain kiya jaaye.
+Better approach: Prompt mein specify karein ki existing libraries reuse hon aur new dependencies add karne se pehle reason explain kiya jaaye.
 
 ### Mistake 5: Prototype Ko Production-Ready Samajhna
 
 Prototype demo ke liye useful ho sakta hai, lekin production product ko performance, reliability, monitoring, backups aur support requirements meet karni padti hain.
 
-**Better approach:** Deployment se pehle explicit release checklist aur risk review complete karein.
+Better approach: Deployment se pehle explicit release checklist aur risk review complete karein.
 
 ### Mistake 6: Code Samjhe Bina Critical Product Ship Karna
 
 Agar application business revenue, customer records ya operational decisions handle karti hai, toh undocumented code aur unverified AI changes significant risk create kar sakte hain.
 
-**Better approach:** Har important feature ke liye samjhein ki data kahan store hota hai, permissions kaise work karti hain aur failure ke case mein kya hota hai. High-impact applications mein experienced developer review arrange karein.
+Better approach: Har important feature ke liye samjhein ki data kahan store hota hai, permissions kaise work karti hain aur failure ke case mein kya hota hai. High-impact applications mein experienced developer review arrange karein.
 
 ---
 
@@ -688,18 +688,18 @@ Business-critical workflows ko automate karne se pehle existing process document
 
 - Faster prototyping: Initial implementation aur design exploration accelerate ho sakti hai.
 - Lower entry barrier: Non-experts ideas ko working prototypes mein convert karna start kar sakte hain.
-- **Learning support:** Code explanations aur examples se unfamiliar concepts samajhne mein help mil sakti hai.
-- **Rapid iteration:** UI variations aur feature ideas test karna easier ho sakta hai.
-- **Developer productivity:** Boilerplate, repetitive changes aur test drafts mein assistance mil sakti hai.
+- Learning support: Code explanations aur examples se unfamiliar concepts samajhne mein help mil sakti hai.
+- Rapid iteration: UI variations aur feature ideas test karna easier ho sakta hai.
+- Developer productivity: Boilerplate, repetitive changes aur test drafts mein assistance mil sakti hai.
 
 ### Limitations
 
-- **Incorrect output:** Generated code plausible dikhne ke bawajood wrong ho sakta hai.
-- **Debugging complexity:** Large AI-generated changes ka root cause identify karna difficult ho sakta hai.
-- **Security risks:** Vulnerabilities, unsafe defaults ya secret exposure possible hain.
-- **Maintenance burden:** Poor architecture future development slow kar sakti hai.
-- **Tool dependency:** Pricing, usage limits, integrations aur platform restrictions workflow affect kar sakte hain.
-- **Skill gaps:** Coding fundamentals ke bina generated code ki quality evaluate karna difficult hota hai.
+- Incorrect output: Generated code plausible dikhne ke bawajood wrong ho sakta hai.
+- Debugging complexity: Large AI-generated changes ka root cause identify karna difficult ho sakta hai.
+- Security risks: Vulnerabilities, unsafe defaults ya secret exposure possible hain.
+- Maintenance burden: Poor architecture future development slow kar sakti hai.
+- Tool dependency: Pricing, usage limits, integrations aur platform restrictions workflow affect kar sakte hain.
+- Skill gaps: Coding fundamentals ke bina generated code ki quality evaluate karna difficult hota hai.
 
 Balanced conclusion simple hai: AI development ko easier bana sakta hai, lekin good software engineering ke principles ko eliminate nahi karta.
 
@@ -760,7 +760,7 @@ Lekin web application aur native mobile application ki requirements different ho
 
 Vibe coding software development ko zyada accessible bana rahi hai. Aaj students, freelancers, creators aur founders natural-language instructions ke through working prototypes create karne aur apne ideas test karne ki shuruaat kar sakte hain.
 
-Lekin ek important difference yaad rakhein: **AI se code generate karwana easy ho sakta hai; us code ko reliable product mein convert karna ab bhi engineering ka kaam hai.**
+Lekin ek important difference yaad rakhein: AI se code generate karwana easy ho sakta hai; us code ko reliable product mein convert karna ab bhi engineering ka kaam hai.
 
 Agar aap beginner hain, toh ek small project choose karein. Clear requirements likhein, AI se initial implementation banwayein, har feature ko test karein aur generated code ko samajhne ki habit develop karein. Agar aap experienced developer hain, toh AI ko repetitive implementation, documentation aur debugging assistance ke liye use karein—lekin architecture aur code review par control maintain rakhein.
 
@@ -768,7 +768,7 @@ Meri recommendation hai ki pehle ek Task Manager, expense tracker ya simple port
 
 Aur haan, demo mein sab kuch perfect dikhna aur real users ke liye software reliable hona do alag cheezein hain. Sustainable results ke liye experimentation ke saath disciplined testing bhi zaroori hai.
 
-**Aapka Next Step:** Ek small app idea choose karein, upar diya gaya practical prompt use karein aur apne first working prototype ko build karne ki koshish karein. Har change ko test karein aur jo limitations milti hain unhe document karein.
+Aapka Next Step: Ek small app idea choose karein, upar diya gaya practical prompt use karein aur apne first working prototype ko build karne ki koshish karein. Har change ko test karein aur jo limitations milti hain unhe document karein.
 
 Agar aapko AI tools, practical tutorials aur technology ke real-world applications par aise detailed articles pasand hain, toh Shadowpaksh ko follow karein. Apna experience aur questions comments mein share karein—especially agar aapne AI ki help se koi app ya website build ki hai.
 
