@@ -90,7 +90,7 @@ function Footer() {
   return (
     <footer style={{ background: "#030508", borderTop: "1px solid rgba(249,115,22,0.12)", padding: "3.5rem 2.5rem 2rem", marginTop: "5rem" }}>
       <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-        <div className="footer-grid" style={{ display: "grid", gridTemplateColumns: "2fr 1fr 1fr", gap: "3rem", marginBottom: "3rem" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "2fr 1fr 1fr", gap: "3rem", marginBottom: "3rem" }}>
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "1rem" }}>
               <div style={{ width: 32, height: 32, borderRadius: "8px", background: "linear-gradient(135deg, #f97316, #dc2626)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1rem" }}>⚡</div>
@@ -208,7 +208,11 @@ export default function BlogSite() {
     );
   }
 
-  <div style={{ minHeight: "100vh", background: "#05070f", color: "#fff", width: "100%", overflowX: "hidden" }}>
+  return (
+    <div style={{ minHeight: "100vh", background: "#05070f", color: "#fff", width: "100%", overflowX: "hidden" }}>
+      <Head>
+        <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="AI Master Blog" />
+      </Head>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@400;500;600&display=swap');
         * { box-sizing: border-box; }
@@ -256,8 +260,9 @@ export default function BlogSite() {
               <button
                 type="submit"
                 style={{ padding: "0.5rem 1.5rem", background: "#f97316", color: "#05070f", border: "none", borderRadius: "20px", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.9rem", cursor: "pointer", transition: "background 0.2s" }}
-                onMouseOver={{ currentTarget: { style: { background: "#dc2626" } } }}
-                onMouseOut={{ currentTarget: { style: { background: "#f97316" } }}>
+                onMouseOver={(e) => { e.currentTarget.style.background = "#dc2626"; }}
+                onMouseOut={(e) => { e.currentTarget.style.background = "#f97316"; }}
+              >
                 Join
               </button>
             </form>
@@ -383,8 +388,5 @@ export default function BlogSite() {
       </main>
       <Footer />
     </div>
-    <Head>
-      <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="AI Master Blog" />
-    </Head>
   );
 }
