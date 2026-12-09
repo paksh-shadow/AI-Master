@@ -5,7 +5,7 @@ export default function sitemap() {
 
   const blogPosts = posts.map((post) => ({
     url: `https://www.aimasterblog.in/blog/${post.slug}`,
-    lastModified: new Date(),
+    lastModified: post.date,
   }));
 
   return [
