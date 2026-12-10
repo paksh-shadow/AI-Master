@@ -12,6 +12,7 @@ export default function RootLayout({ children }) {
       <head>
         <meta name="google-site-verification" content="n5mvpFVWwTDSVwOa1opgQ9f6yqtp4sCKYbhmUweGgpQ" />
         <meta name="monetag" content="49cea518a61aa42cd958da4f33edbeaf" />
+        <script>(function(s){s.dataset.zone='12466853',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
         <Script async src="https://www.googletagmanager.com/gtag/js?id=G-Y9XB5WXDL2" strategy="afterInteractive" />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
