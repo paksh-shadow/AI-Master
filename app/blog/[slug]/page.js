@@ -12,18 +12,27 @@ const catStyle = {
 };
 
 function formatContent(content) {
-  return content.split("\n\n").map((p, i) => {
-    const bold = p.match(/^\*\*(.+?)\*\*/);
-    if (bold) {
-      const heading = bold[1];
-      const rest = p.replace(/^\*\*.+?\*\*\n?/, "");
+  // Replace any **bold** patterns with plain text (remove asterisks entirely)
+  const clean = content.replace(/\*\*([^*]+)\*\*/g, '$1');
+  return clean.split("\n\n").map((p, i) => {
+    // Check if line starts with ## for heading
+    if (p.startsWith("## ")) {
+      const headingText = p.substring(3).trim();
       return (
         <div key={i} style={{ marginBottom: "2rem" }}>
-          <h3 style={{ fontFamily: "'Syne', sans-serif", fontSize: "1.05rem", fontWeight: 700, color: "#f97316", marginBottom: "0.5rem", display: "flex", alignItems: "center", gap: "8px" }}>
-            <span style={{ width: 3, height: "1em", background: "#f97316", borderRadius: 2, display: "inline-block", flexShrink: 0 }} />
-            {heading}
-          </h3>
-          {rest && <p style={{ lineHeight: 1.9, color: "#94a3b8", margin: 0, fontFamily: "'Outfit', sans-serif" }}>{rest}</p>}
+          <h2 style={{ fontFamily: "'Syne', sans-serif", fontSize: "1.3rem", fontWeight: 800, color: "#fff", marginBottom: "0.5rem", letterSpacing: "-0.03em" }}>
+            {headingText}
+          </h2>
+        </div>
+      );
+    }
+    // Check if line starts with - for bullet list (no asterisks)
+    if (p.startsWith("- ")) {
+      const bulletText = p.substring(2).trim();
+      return (
+        <div key={i} style={{ marginBottom: "2rem", display: "flex", alignItems: "center", gap: "8px" }}>
+          <span style={{ width: 3, height: "1em", background: "#f97316", borderRadius: 2, display: "inline-block", flexShrink: 0 }} />
+          <span style={{ color: "#f97316", fontFamily: "'Syne', sans-serif", fontSize: "0.95rem", fontWeight: 700 }}>{bulletText}</span>
         </div>
       );
     }
@@ -103,6 +112,32 @@ export default async function BlogPostPage({ params }) {
         </div>
 
         <div>{formatContent(post.content || "")}</div>
+
+        {/* Article JSON-LD Schema */}
+        <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "{post.title}",
+            "description": "{post.excerpt || post.content.substring(0, 200)}",
+            "author": {
+              "@type": "Organization",
+              "name": "{siteConfig.name}"
+            },
+            "datePublished": "{post.date}",
+            "dateModified": "{post.date}",
+            "image": post.cover && post.cover.includes('.') ? `/blogs/${post.cover}` : undefined,
+            "publisher": {
+              "@type": "Organization",
+              "name": "{siteConfig.name}",
+              "url": "{siteConfig.url}"
+            },
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "{siteConfig.url}/blog/{post.slug}"
+            }
+          }
+        </script>
 
         <a href="/blog" style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: "rgba(249,115,22,0.1)", border: "1px solid rgba(249,115,22,0.35)", color: "#f97316", padding: "0.7rem 1.6rem", borderRadius: "10px", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.9rem", textDecoration: "none", transition: "all 0.2s" }}>← Back to Articles</a>
       </article>

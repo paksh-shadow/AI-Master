@@ -36,18 +36,27 @@ const FOOTER_LINKS = [
 ];
 
 function formatContent(content: string) {
-  return content.split("\n\n").map((p, i) => {
-    const bold = p.match(/^\*\*(.+?)\*\*/);
-    if (bold) {
-      const heading = bold[1];
-      const rest = p.replace(/^\*\*.+?\*\*\n?/, "");
+  // Replace any **bold** patterns with plain text (remove asterisks entirely)
+  const clean = content.replace(/\*\*([^*]+)\*\*/g, '$1');
+  return clean.split("\n\n").map((p, i) => {
+    // Check if line starts with ## for heading
+    if (p.startsWith("## ")) {
+      const headingText = p.substring(3).trim();
       return (
         <div key={i} style={{ marginBottom: "2rem" }}>
-          <h3 style={{ fontFamily: "'Syne', sans-serif", fontSize: "1.05rem", fontWeight: 700, color: "#f97316", marginBottom: "0.5rem", display: "flex", alignItems: "center", gap: "8px" }}>
-            <span style={{ width: 3, height: "1em", background: "#f97316", borderRadius: 2, display: "inline-block", flexShrink: 0 }} />
-            {heading}
-          </h3>
-          {rest && <p style={{ lineHeight: 1.9, color: "#94a3b8", margin: 0, fontFamily: "'Outfit', sans-serif" }}>{rest}</p>}
+          <h2 style={{ fontFamily: "'Syne', sans-serif", fontSize: "1.3rem", fontWeight: 800, color: "#fff", marginBottom: "0.5rem", letterSpacing: "-0.03em" }}>
+            {headingText}
+          </h2>
+        </div>
+      );
+    }
+    // Check if line starts with - for bullet list (no asterisks)
+    if (p.startsWith("- ")) {
+      const bulletText = p.substring(2).trim();
+      return (
+        <div key={i} style={{ marginBottom: "2rem", display: "flex", alignItems: "center", gap: "8px" }}>
+          <span style={{ width: 3, height: "1em", background: "#f97316", borderRadius: 2, display: "inline-block", flexShrink: 0 }} />
+          <span style={{ color: "#f97316", fontFamily: "'Syne', sans-serif", fontSize: "0.95rem", fontWeight: 700 }}>{bulletText}</span>
         </div>
       );
     }
@@ -126,6 +135,20 @@ function Footer() {
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "0.6rem 1.75rem", marginBottom: "1.25rem" }}>
             {FOOTER_LINKS.map(l => (
               <Link key={l.href} href={l.href} style={{ color: "#64748b", fontSize: "0.82rem", fontFamily: "'Outfit', sans-serif", textDecoration: "none" }}>{l.label}</Link>
+            ))}
+          </div>
+          <div>
+            <h4 style={{ fontFamily: "'Syne', sans-serif", color: "#fff", fontSize: "0.82rem", marginBottom: "1.2rem", letterSpacing: "0.1em", textTransform: "uppercase" }}>Follow</h4>
+            {[
+              { icon: "📷", label: "Instagram", href: "https://instagram.com/aimasterblog" },
+              { icon: "𝕏", label: "Twitter / X",  href: "https://x.com/aimasterblog",  color: "#fff"     },
+              { icon: "in", label: "LinkedIn",     href: "https://linkedin.com/company/aimasterblog", color: "#0ea5e9" },
+              { icon: "▶", label: "YouTube",      href: "https://youtube.com/@aimasterblog", color: "#ef4444" },
+            ].map(s => (
+              <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label} style={{ width: 34, height: 34, borderRadius: "8px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", display: "flex", alignItems: "center", justifyContent: "center", color: "#475569", textDecoration: "none", transition: "color 0.2s" }}>
+                <div style={{ fontSize: "1.1rem", color: s.color || "#fff", flexShrink: 0 }}>{s.icon}</div>
+                <div style={{ fontSize: "0.73rem", color: "#334155" }}>{s.label}</div>
+              </a>
             ))}
           </div>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem" }}>
@@ -237,7 +260,7 @@ export default function BlogSite() {
         <div style={{ position: "relative" }}>
           <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(249,115,22,0.1)", border: "1px solid rgba(249,115,22,0.3)", color: "#f97316", borderRadius: "20px", padding: "0.35rem 1rem", fontSize: "0.73rem", fontFamily: "'Syne', sans-serif", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "1.5rem" }}>
             <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#f97316", display: "inline-block", boxShadow: "0 0 8px #f97316" }} />
-            {posts.length}+ Articles Published
+            {posts.length} Articles Published
           </div>
 
           {/* Email Opt-in Above the Fold */}
