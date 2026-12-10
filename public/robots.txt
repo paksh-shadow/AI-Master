@@ -1,3 +1,4 @@
+# *
 User-agent: *
 Allow: /
 
@@ -12,6 +13,3 @@ Host: https://aimasterblog.in
 
 # Sitemaps
 Sitemap: https://aimasterblog.in/sitemap.xml
-
-# Social
-Instagram: https://instagram.com/aimasterblog

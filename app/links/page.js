@@ -1,5 +1,6 @@
 import { getAllPosts } from "@/lib/posts";
 import { siteConfig } from "@/lib/site";
+import Link from "next/link";
 
 export const metadata = {
   title: "Links — AI MASTER",
