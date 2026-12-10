@@ -2,6 +2,11 @@ import { getPostBySlug } from "@/lib/posts";
 import { siteConfig } from "@/lib/site";
 import Image from "next/image";
 
+// Ensure proper UTF-8 encoding for special characters
+function normalizeUnicode(text) {
+  return text.normalize("NFC");
+}
+
 const catStyle = {
   "AI Tools":   { accent: "#f97316", bg: "rgba(249,115,22,0.12)" },
   Tutorials:    { accent: "#22d3ee", bg: "rgba(34,211,238,0.12)" },
@@ -12,8 +17,10 @@ const catStyle = {
 };
 
 function formatContent(content) {
+  // Normalize unicode to handle proper UTF-8 character rendering
+  const normalized = normalizeUnicode(content || "");
   // Replace any **bold** patterns with plain text (remove asterisks entirely)
-  const clean = content.replace(/\*\*([^*]+)\*\*/g, '$1');
+  const clean = normalized.replace(/\*\*([^*]+)\*\*/g, '$1');
   return clean.split("\n\n").map((p, i) => {
     // Check if line starts with ## for heading
     if (p.startsWith("## ")) {
@@ -114,30 +121,33 @@ export default async function BlogPostPage({ params }) {
         <div>{formatContent(post.content || "")}</div>
 
         {/* Article JSON-LD Schema */}
-        <script type="application/ld+json">
-          {
-            "@context": "https://schema.org",
-            "@type": "Article",
-            "headline": "{post.title}",
-            "description": "{post.excerpt || post.content.substring(0, 200)}",
-            "author": {
-              "@type": "Organization",
-              "name": "{siteConfig.name}"
-            },
-            "datePublished": "{post.date}",
-            "dateModified": "{post.date}",
-            "image": post.cover && post.cover.includes('.') ? `/blogs/${post.cover}` : undefined,
-            "publisher": {
-              "@type": "Organization",
-              "name": "{siteConfig.name}",
-              "url": "{siteConfig.url}"
-            },
-            "mainEntityOfPage": {
-              "@type": "WebPage",
-              "@id": "{siteConfig.url}/blog/{post.slug}"
-            }
-          }
-        </script>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Article",
+              headline: post.title,
+              description: post.excerpt || (post.content ? post.content.substring(0, 200) : ""),
+              author: {
+                "@type": "Organization",
+                name: siteConfig.name,
+              },
+              datePublished: post.date,
+              dateModified: post.date,
+              image: post.cover && post.cover.includes('.') ? `/blogs/${post.cover}` : undefined,
+              publisher: {
+                "@type": "Organization",
+                name: siteConfig.name,
+                url: siteConfig.url,
+              },
+              mainEntityOfPage: {
+                "@type": "WebPage",
+                "@id": `${siteConfig.url}/blog/${post.slug}`,
+              },
+            }),
+          }}
+        />
 
         <a href="/blog" style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: "rgba(249,115,22,0.1)", border: "1px solid rgba(249,115,22,0.35)", color: "#f97316", padding: "0.7rem 1.6rem", borderRadius: "10px", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.9rem", textDecoration: "none", transition: "all 0.2s" }}>← Back to Articles</a>
       </article>

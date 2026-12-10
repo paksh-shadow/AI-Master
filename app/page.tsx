@@ -18,10 +18,11 @@ const catStyle: Record<string, { accent: string; bg: string }> = {
   Industry:     { accent: "#f472b6", bg: "rgba(244,114,182,0.12)" },
 };
 
-const NAV_LINKS = ["Home", "Blogs", "About Us", "Contact"];
+const NAV_LINKS = ["Home", "Blogs", "Links", "About Us", "Contact"];
 const NAV_PATHS: Record<string, string> = {
   "Home": "/",
   "Blogs": "/blog",
+  "Links": "/links",
   "About Us": "/about",
   "Contact": "/contact",
 };
@@ -35,9 +36,15 @@ const FOOTER_LINKS = [
   { href: "/disclaimer", label: "Disclaimer" },
 ];
 
+function normalizeUnicode(text: string): string {
+  return text.normalize("NFC");
+}
+
 function formatContent(content: string) {
+  // Normalize unicode to handle proper UTF-8 character rendering
+  const normalized = normalizeUnicode(content || "");
   // Replace any **bold** patterns with plain text (remove asterisks entirely)
-  const clean = content.replace(/\*\*([^*]+)\*\*/g, '$1');
+  const clean = normalized.replace(/\*\*([^*]+)\*\*/g, '$1');
   return clean.split("\n\n").map((p, i) => {
     // Check if line starts with ## for heading
     if (p.startsWith("## ")) {
