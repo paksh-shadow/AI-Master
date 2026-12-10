@@ -20,6 +20,11 @@ export default function RootLayout({ children }) {
             gtag('config', 'G-Y9XB5WXDL2');
           `}
         </Script>
+        {/* Ezoic Integration Script */}
+        <Script
+          src="//www.ezojs.com/ezoic/sa.min.js"
+          strategy="afterInteractive"
+        />
       </head>
       <body>
         {children}
