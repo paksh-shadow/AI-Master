@@ -9,6 +9,23 @@ if (typeof document !== "undefined") {
   document.title = `${siteConfig.name} - AI Blog`;
 }
 
+// Ezoic Integration Scripts
+const ezoicScripts = (
+  <Head>
+    {/* Privacy Scripts - must load first for consent management */}
+    <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js" />
+    <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js" />
+
+    {/* Ezoic Header Script - initializes ad system */}
+    <script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+    <script>
+      window.ezstandalone = window.ezstandalone || {};
+      ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+    <script src="//ezoicanalytics.com/analytics.js"></script>
+  </Head>
+);
+
 const catStyle: Record<string, { accent: string; bg: string }> = {
   "AI Tools":   { accent: "#f97316", bg: "rgba(249,115,22,0.12)" },
   Tutorials:    { accent: "#22d3ee", bg: "rgba(34,211,238,0.12)" },
