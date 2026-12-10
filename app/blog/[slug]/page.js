@@ -14,6 +14,7 @@ const catStyle = {
   Education:    { accent: "#34d399", bg: "rgba(52,211,153,0.12)" },
   Productivity: { accent: "#fbbf24", bg: "rgba(251,191,36,0.12)" },
   Industry:     { accent: "#f472b6", bg: "rgba(244,114,182,0.12)" },
+  "Cyber Security": { accent: "#e11d48", bg: "rgba(225,29,72,0.12)" },
 };
 
 function formatContent(content) {

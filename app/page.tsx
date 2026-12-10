@@ -26,7 +26,7 @@ const NAV_PATHS: Record<string, string> = {
   "About Us": "/about",
   "Contact": "/contact",
 };
-const categories = ["All", "AI Tools", "Tutorials", "Deep Dive", "Education", "Productivity", "Industry"];
+const categories = ["All", "AI Tools", "Tutorials", "Deep Dive", "Education", "Productivity", "Industry", "Cyber Security"];
 
 const FOOTER_LINKS = [
   { href: "/about", label: "About Us" },
