@@ -156,11 +156,16 @@ export default async function BlogPostPage({ params }) {
         <div id="ezoic-pub-ad-placeholder-103"></div>
 
         {/* Ezoic Ads Script - shows ads in all placeholder divs */}
-        <script>
-          ezstandalone.cmd.push(function () {
-            ezstandalone.showAds(101, 102, 103);
-          });
-        </script>
+        <Script
+          src="//www.ezojs.com/ezoic/sa.min.js"
+          strategy="afterInteractive"
+        />
+        <Script
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: 'ezstandalone.cmd.push(function() { ezstandalone.showAds(101, 102, 103); });'
+          }}
+        />
 
         {/* Article JSON-LD Schema */}
         <script
