@@ -15,7 +15,6 @@ const catStyle = {
   Productivity: { accent: "#fbbf24", bg: "rgba(251,191,36,0.12)" },
   Industry:     { accent: "#f472b6", bg: "rgba(244,114,182,0.12)" },
   "Cyber Security": { accent: "#e11d48", bg: "rgba(225,29,72,0.12)" },
-};
 
 function formatContent(content) {
   // Normalize unicode to handle proper UTF-8 character rendering
@@ -57,18 +56,47 @@ export default async function BlogPostPage({ params }) {
   }
 
   const cs = catStyle[post.category] || { accent: "#f97316", bg: "rgba(249,115,22,0.1)" };
+  // Determine if this is a Cyber Security post for full-page theming
+  const isCyberSec = post.category === "Cyber Security";
+  // Cyber Security theme colors - rose pink palette
+  const cyberSecTheme = isCyberSec ? {
+    articleBg: "rgba(225,29,72,0.08)",
+    navBg: "rgba(5,7,15,0.98)",
+    borderColor: "#e11d48",
+    highlightColor: "#e11d48",
+    textColor: "#fff",
+  } : null;
 
   return (
-    <div style={{ minHeight: "100vh", background: "#05070f", color: "#fff", width: "100%", overflowX: "hidden" }}>
+    <div style={{ minHeight: "100vh", background: isCyberSec ? "rgba(5,7,15,0.98)" : "#05070f", color: isCyberSec ? "#fff" : "#fff", width: "100%", overflowX: "hidden", className: isCyberSec ? "cybersec-mode" : undefined }}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght=400;500;600&display=swap');
         * { box-sizing: border-box; }
-        html, body { overflow-x: hidden !important; background: #05070f !important; margin: 0; padding: 0; }
-        .back-btn:hover { background: rgba(249,115,22,0.2) !important; color: #fff !important; }
+        html, body { overflow-x: hidden !important; }
+        :root {
+          --bg-primary: #05070f;
+          --bg-secondary: #0a0c12;
+          --accent: #f97316;
+          --accent-alt: #e11d48;
+          --text: #fff;
+          --text-muted: #64748b;
+          --card-bg: rgba(255,255,255,0.03);
+          --border: rgba(255,255,255,0.05);
+        }
+        .cybersec-mode {
+          --bg-primary: #080a0f;
+          --bg-secondary: #0e1117;
+          --accent: #e11d48;
+          --accent-alt: #ff44cc;
+          --card-bg: rgba(225,29,72,0.05);
+        }
+        html.cybersec-mode body { background: var(--bg-primary) !important; }
+        html.cybersec-mode .article-container { background: var(--card-bg) !important; }
+        .back-btn:hover { background: rgba(225,29,72,0.2) !important; color: #fff !important; }
       `}</style>
 
       {/* NAVBAR */}
-      <nav style={{ background: "rgba(5,7,15,0.97)", borderBottom: "1px solid rgba(249,115,22,0.18)", backdropFilter: "blur(16px)", position: "sticky", top: 0, zIndex: 100 }}>
+      <nav style={{ background: isCyberSec ? "rgba(8,10,15,0.97)" : "rgba(5,7,15,0.97)", borderBottom: isCyberSec ? "1px solid rgba(225,29,72,0.18)" : "1px solid rgba(249,115,22,0.18)", backdropFilter: isCyberSec ? "blur(16px)" : "blur(16px)", position: "sticky", top: 0, zIndex: 100 }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "0 1.5rem", height: "64px" }}>
           <a href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "10px" }}>
             <div style={{ width: 34, height: 34, borderRadius: "9px", background: "linear-gradient(135deg, #f97316, #dc2626)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.1rem" }}>⚡</div>
@@ -81,15 +109,15 @@ export default async function BlogPostPage({ params }) {
         </div>
       </nav>
 
-      <article style={{ maxWidth: "780px", margin: "0 auto", padding: "4rem 2rem 2rem" }}>
+      <article style={{ maxWidth: "780px", margin: "0 auto", padding: "4rem 2rem 2rem", className: isCyberSec ? "cybersec-mode" : undefined }}>
         <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "2rem", fontFamily: "'Outfit', sans-serif", fontSize: "0.82rem", color: "#334155" }}>
           <a href="/" style={{ cursor: "pointer", color: "#f97316", textDecoration: "none" }}>Home</a>
           <span>/</span>
           <span style={{ color: cs.accent }}>{post.category}</span>
         </div>
 
-        <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: cs.bg, color: cs.accent, padding: "0.3rem 0.9rem", borderRadius: "20px", fontSize: "0.72rem", fontFamily: "'Syne', sans-serif", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "1.25rem", border: `1px solid ${cs.accent}40` }}>
-          <span style={{ width: 5, height: 5, borderRadius: "50%", background: cs.accent, display: "inline-block" }} />
+        <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: isCyberSec ? "rgba(225,29,72,0.12)" : cs.bg, color: isCyberSec ? "#e11d48" : cs.accent, padding: "0.3rem 0.9rem", borderRadius: "20px", fontSize: "0.72rem", fontFamily: "'Syne', sans-serif", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "1.25rem", border: `1px solid ${isCyberSec ? "#e11d48" : cs.accent}40` }}>
+          <span style={{ width: 5, height: 5, borderRadius: "50%", background: isCyberSec ? "#e11d48" : cs.accent, display: "inline-block" }} />
           {post.category}
         </div>
 
@@ -150,7 +178,7 @@ export default async function BlogPostPage({ params }) {
           }}
         />
 
-        <a href="/blog" style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: "rgba(249,115,22,0.1)", border: "1px solid rgba(249,115,22,0.35)", color: "#f97316", padding: "0.7rem 1.6rem", borderRadius: "10px", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.9rem", textDecoration: "none", transition: "all 0.2s" }}>← Back to Articles</a>
+        <a href="/blog" style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: isCyberSec ? "rgba(225,29,72,0.1)" : "rgba(249,115,22,0.1)", border: isCyberSec ? `1px solid ${isCyberSec}` : "1px solid rgba(249,115,22,0.35)", color: isCyberSec ? "#e11d48" : "#f97316", padding: "0.7rem 1.6rem", borderRadius: "10px", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.9rem", textDecoration: "none", transition: "all 0.2s" }}>← Back to Articles</a>
       </article>
 
       <footer style={{ background: "#030508", borderTop: "1px solid rgba(249,115,22,0.12)", padding: "3.5rem 2.5rem 2rem", marginTop: "5rem" }}>
