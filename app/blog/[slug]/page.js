@@ -150,6 +150,18 @@ export default async function BlogPostPage({ params }) {
 
         <div>{formatContent(post.content || "")}</div>
 
+        {/* Ezoic Ad Placements - Placement IDs approach */}
+        <div id="ezoic-pub-ad-placeholder-101"></div>
+        <div id="ezoic-pub-ad-placeholder-102"></div>
+        <div id="ezoic-pub-ad-placeholder-103"></div>
+
+        {/* Ezoic Ads Script - shows ads in all placeholder divs */}
+        <script>
+          ezstandalone.cmd.push(function () {
+            ezstandalone.showAds(101, 102, 103);
+          });
+        </script>
+
         {/* Article JSON-LD Schema */}
         <script
           type="application/ld+json"
