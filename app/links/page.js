@@ -108,7 +108,7 @@ export default function LinksPage() {
         <div style={{ marginTop: "4rem", paddingTop: "4rem", borderTop: "1px solid rgba(255,255,255,0.05)" }}>
           <a href="/blog" style={{
             display: "inline-block", background: "#f97316", color: "#fff",
-            padding: "0.8rem 1.75rem", borderRadius: "10x", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.9rem",
+            padding: "0.8rem 1.75rem", borderRadius: "10px", fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: "0.9rem",
             textDecoration: "none", letterSpacing: "0.02em",
             boxShadow: "0 0 24px rgba(249,115,22,0.35)",
             transition: "all 0.2s",
@@ -135,14 +135,13 @@ export default function LinksPage() {
           </p>
           <div style={{ display: "flex", gap: "12px", marginTop: "1.25rem", justifyContent: "center" }}>
             {[
-              { label: "X", href: "https://x.com/", color: "#fff"     },
-              { label: "LinkedIn", href: "https://www.linkedin.com/", color: "#0ea5e9" },
-              { label: "YouTube", href: "https://www.youtube.com/", color: "#ef4444" },
-              { label: "Instagram", href: "https://instagram.com/aimasterblog", color: "#f97316" },
+              { icon: "𝕏", label: "X", href: "https://x.com/", color: "#fff"     },
+              { icon: "in", label: "LinkedIn", href: "https://www.linkedin.com/", color: "#0ea5e9" },
+              { icon: "▶", label: "YouTube", href: "https://www.youtube.com/", color: "#ef4444" },
+              { icon: "📷", label: "Instagram", href: "https://instagram.com/aimasterblog", color: "#f97316" },
             ].map(s => (
               <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" style={{ width: 34, height: 34, borderRadius: "8px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", display: "flex", alignItems: "center", justifyContent: "center", color: "#475569", textDecoration: "none", transition: "color 0.2s" }}>
-                <div style={{ fontSize: "1.1rem", color: s.color || "#fff", flexShrink: 0 }}>{s.icon}</div>
-                <div style={{ fontSize: "0.73rem", color: "#334155" }}>{s.label}</div>
+                <span style={{ fontSize: "1rem", color: s.color || "#fff" }}>{s.icon}</span>
               </a>
             ))}
           </div>
