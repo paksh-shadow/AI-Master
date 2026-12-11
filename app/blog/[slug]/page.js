@@ -160,14 +160,11 @@ export default async function BlogPostPage({ params }) {
         <Script
           src="//www.ezojs.com/ezoic/sa.min.js"
           strategy="afterInteractive"
-          onLoad={
-            () => { window.ezstandalone = window.ezstandalone || {}; window.ezstandalone.cmd = window.ezstandalone.cmd || []; }
-          }
         />
         <Script
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
-            __html: 'if (window.ezstandalone && window.ezstandalone.cmd) { window.ezstandalone.cmd.push(function() { ezstandalone.showAds(101, 102, 103); }); }'
+            __html: 'window.ezstandalone = window.ezstandalone || {}; window.ezstandalone.cmd = window.ezstandalone.cmd || []; if (window.ezstandalone && window.ezstandalone.cmd) { window.ezstandalone.cmd.push(function() { ezstandalone.showAds(101, 102, 103); }); }'
           }}
         />
 
