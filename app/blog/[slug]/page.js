@@ -1,6 +1,7 @@
 import { getPostBySlug } from "@/lib/posts";
 import { siteConfig } from "@/lib/site";
 import Image from "next/image";
+import Script from "next/script";
 
 // Ensure proper UTF-8 encoding for special characters
 function normalizeUnicode(text) {
@@ -159,11 +160,14 @@ export default async function BlogPostPage({ params }) {
         <Script
           src="//www.ezojs.com/ezoic/sa.min.js"
           strategy="afterInteractive"
+          onLoad={
+            () => { window.ezstandalone = window.ezstandalone || {}; window.ezstandalone.cmd = window.ezstandalone.cmd || []; }
+          }
         />
         <Script
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
-            __html: 'ezstandalone.cmd.push(function() { ezstandalone.showAds(101, 102, 103); });'
+            __html: 'if (window.ezstandalone && window.ezstandalone.cmd) { window.ezstandalone.cmd.push(function() { ezstandalone.showAds(101, 102, 103); }); }'
           }}
         />
 
