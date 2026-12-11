@@ -11,7 +11,6 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         <meta name="google-site-verification" content="n5mvpFVWwTDSVwOa1opgQ9f6yqtp4sCKYbhmUweGgpQ" />
-        <meta name="monetag" content="49cea518a61aa42cd958da4f33edbeaf" />
         <Script
           src="/nap5k-script.js"
           strategy="afterInteractive"
