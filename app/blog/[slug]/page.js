@@ -13,7 +13,7 @@ const catStyle = {
   Tutorials:    { accent: "#22d3ee", bg: "rgba(34,211,238,0.12)" },
   "AI Agents":  { accent: "#f472b6", bg: "rgba(244,114,182,0.12)" },
   "Cyber Security": { accent: "#e11d48", bg: "rgba(225,29,72,0.12)" },
-  Deep Dive:    { accent: "#a78bfa", bg: "rgba(167,139,250,0.12)" },
+  "Deep Dive":    { accent: "#a78bfa", bg: "rgba(167,139,250,0.12)" },
   "AI Business":{ accent: "#f97316", bg: "rgba(249,115,22,0.12)" },
   Education:    { accent: "#34d399", bg: "rgba(52,211,153,0.12)" },
 };
