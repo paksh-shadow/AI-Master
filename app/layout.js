@@ -29,6 +29,12 @@ export default function RootLayout({ children }) {
           src="//www.ezojs.com/ezoic/sa.min.js"
           strategy="afterInteractive"
         />
+        {/* BIEA Verification Script */}
+        <Script
+          data-cfasync="false"
+          src="https://bicea.org/14/6c62a656e483fbfc354c4d4bc6d44329"
+          strategy="afterInteractive"
+        />
       </head>
       <body>
         {children}
