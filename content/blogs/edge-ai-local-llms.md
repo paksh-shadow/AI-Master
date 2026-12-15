@@ -10,7 +10,6 @@ metaDescription: "Edge AI aur Local LLMs guide 2026 - offline AI running ka tari
 cover: "📱"
 altText: "Laptop running local AI models with offline interface, showing Edge AI deployment and local LLM setup on screen"
 metaDescription: "Edge AI aur Local LLMs guide 2026 - offline AI running ka tarika, laptop par models kaise lagayein, AI privacy tips Hinglish mein"
-keywords: "Edge AI Local LLMs 2026, offline AI models, run AI on laptop, local language models, AI privacy, small models guide, offline AI guide"
 tags: ["Edge", "AI", "Local", "LLMs", "2026", "offline", "privacy", "guide", "laptop"]
 altText: "Edge AI and Local LLMs guide showing offline AI models running on laptop with privacy protection concepts"
 tags: ["Edge AI", "Local LLMs", "Offline AI", "Privacy", "2026 Guide"]
