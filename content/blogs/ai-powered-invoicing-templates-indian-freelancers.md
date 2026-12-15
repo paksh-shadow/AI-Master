@@ -17,7 +17,7 @@ Main aapko batana chahti hoon ki AI ab invoicing ka kaam bana raha hai. Jabse ma
 
 Kya farak padta hai?
 
-- Time bachta hai: Bas 2-3 minute mein invoice ready, jo aap poora din kitna bhi kaam kar rahe hon
+- "Time bachta hai: Bas 2-3 minute mein invoice ready", jo aap poora din kitna bhi kaam kar rahe hon
 - GST accurate rehta hai: AI auto-fill karta hai GST details, lekin aap bas confirm karo bas
 - Payment links easy bante hain: UPI QR code, PayPal links generate, bank transfer details add kar sakte hain
 - Hinglish format: Indian clients ko Hindi-English mixing pasand aati hai, natural lagti hai
