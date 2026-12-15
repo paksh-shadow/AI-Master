@@ -10,7 +10,6 @@ metaDescription: "AI regulation aur ethics guide 2026 - AdSense friendly content
 cover: "📋"
 altText: "AI regulation and ethics document with guidelines, compliance checklist and moral considerations graphics"
 tags: ["AI", "regulation", "ethics", "2026", "content", "creator", "guidelines", "AdSense", "responsible"]
-tags: ["AI", "Regulation", "Ethics", "Content Creation", "AdSense"]
 ---
 
 ## AI Regulation aur Ethics Kya Hai?

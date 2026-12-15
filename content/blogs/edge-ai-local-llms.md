@@ -10,7 +10,6 @@ metaDescription: "Edge AI aur Local LLMs guide 2026 - offline AI running ka tari
 cover: "📱"
 altText: "Laptop running local AI models with offline interface, showing Edge AI deployment and local LLM setup on screen"
 tags: ["Edge", "AI", "Local", "LLMs", "2026", "offline", "privacy", "guide", "laptop"]
-tags: ["Edge AI", "Local LLMs", "Offline AI", "Privacy", "2026 Guide"]
 ---
 
 ## Edge AI aur Local LLMs Kya Hai?

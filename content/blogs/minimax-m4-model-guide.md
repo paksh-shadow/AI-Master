@@ -10,7 +10,6 @@ altText: "MiniMax M4 AI model visualization showing 2.74 trillion parameter neur
 metaDescription: "MiniMax M4 The 2.74 Trillion Parameter AI Revolutionizing Multimodality 2026 - model architecture details, capabilities aur long-context performance guide Hindi mein"
 tags: ["MiniMax", "M4", "2.74T", "AI", "model", "2026", "multimodal", "Mixture", "Experts", "open-weight", "deep-dive"]
 cover: "🧠"
-tags: ["MiniMax", "M4", "2.74T", "Mixture of Experts", "Multimodal AI", "Open-Weight", "Long Context"]
 ---
 
 ## Introduction: A New Frontier in Open-Weight Intelligence

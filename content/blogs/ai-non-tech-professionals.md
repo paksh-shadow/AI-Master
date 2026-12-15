@@ -9,7 +9,6 @@ keywords: "AI for non-tech professionals, AI for doctors, AI for lawyers, AI for
 metaDescription: "AI for Non-Tech Professionals - doctors, lawyers aur teachers ke liye AI tools use karke 10+ ghante/week bachane ka guide. Human-written with real insights, proper disclaimers, AdSense-safe format. Step-by-step guide free tools se time bachane ka."
 cover: "ðŸ’¼"
 altText: "Professional people (doctor, lawyer, teacher) using AI tools on laptop, showing time savings and productivity"
-altText: "AI for Non-Tech Professionals showing doctors, lawyers and teachers using AI tools"
 tags: ["AI", "Productivity", "Non-Tech", "2026", "Doctors", "Lawyers", "Teachers"]
 ---
 
