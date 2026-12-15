@@ -9,8 +9,7 @@ keywords: "AI cybersecurity 2027, AI se bachav, data privacy India, cyber attack
 metaDescription: "2027 tak ke AI cybersecurity trends jo har user ko pata hon chahiye - safety tips, privacy protection, aur data security in Hinglish. Safe AI use guide."
 cover: "🔒"
 altText: "Cybersecurity shield with AI protection patterns, data encryption symbols and threat detection visualization for 2027"
-tags:
-["AI", "cybersecurity", "2027", "privacy", "data-protection", "safety", "guide", "security"]
+tags: ["AI", "cybersecurity", "2027", "privacy", "data-protection", "safety", "guide", "security"]
 ---
 
 # AI Cybersecurity Trends 2027: Har User Ko Pata Hon
