@@ -6,6 +6,10 @@ readTime: "5 min"
 author: "Velqor"
 excerpt: "AI Automaation work kaise karta aap kaise kar sakte ho "
 cover: "⚙️"
+altText: "AI automation workflow diagram showing robots, workflow processes and system automation concepts"
+metaDescription: "AI AUTOMATION basics 2025 - jaise kaam karta hai, benefits aur basic concepts Hindi mein guide"
+keywords: "AI AUTOMATION, basics, kaise kaam karta hai, benefits, introduction Hindi, automation guide 2025"
+tags: ["AI", "automation", "basics", "2025", "introduction", "guide"]
 ---
 
 AI Automation kya hai — simple language me:

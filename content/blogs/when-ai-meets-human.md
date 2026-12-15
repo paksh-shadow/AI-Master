@@ -6,7 +6,10 @@ readTime: "6 min"
 author: "Shadow Paksh"
 excerpt: "AI ka jawab hamesha confident hota hai, isliye shak karne ka mann nahi karta. Par kya har faisla AI par chhod dena sahi hai? Jaaniye AI aur insaani samajh ka sahi balance."
 cover: "🧠"
-keywords: "AI aur human judgment, AI se faisle kaise lein, AI decision making Hindi, automation bias kya hai, AI par over dependence, human AI collaboration, AI vs human intelligence, AI ka jawab verify kaise karein, critical thinking AI ke zamane mein, future of AI and human skills"
+keywords: "AI aur human judgment, AI se faisle kaise lein, AI decision making Hindi, automation bias kya hai, AI par over dependence, human AI collaboration, AI vs human intelligence, AI ka jawab verify kaise karein, critical thinking AI ke zamane mein, future of AI and human skills, AI ethics guide"
+altText: "AI decision point visualization showing human and AI at crossroads with thought bubbles and judgment symbols"
+metaDescription: "AI Kehti Hai Haan, Dil Kehta Hai Ruko - faisla kiska chalega guide 2026, AI aur human judgment balance Hindi mein, decision making tips"
+tags: ["AI", "judgment", "decision-making", "2026", "human", "collaboration", "ethics", "guide", "critical-thinking"]
 ---
 
 # AI Kehti Hai Haan, Dil Kehta Hai Ruko: Faisla Kiska Chalega?

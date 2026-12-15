@@ -6,8 +6,9 @@ readTime: "10 min"
 author: "Velqor"
 excerpt: "AI ab tumhara mouse chala sakti hai. Maine Claude ka Computer Use API try kiya — form fill, scraping, testing. Sach bataya hai — kya kaam kiya, kya nahi. Code examples saath mein."
 cover: "🖥️"
-metaDescription: "Computer Use API guide 2026 - Maine Claude AI ko browser chalaya, form bhare, scraping ki. Code examples saath mein ye guide AI agents ke liye."
-tags: ["Computer Use", "Claude", "AI Agents", "Browser Automation", "Anthropic API", "Tutorial"]
+metaDescription: "Computer Use API guide 2026 - Maine Claude AI ko browser chalaya, form bhare, scraping ki. Code examples saath mein ye guide AI agents ke liye. Experience report Hindi mein"
+tags: ["Computer Use", "Claude", "AI Agents", "Browser Automation", "Anthropic API", "Tutorial", "2026"]
+altText: "Person using AI Computer Use API to control browser, fill forms and automate tasks on computer screen"
 ---
 
 # Computer Use API Kya Hai? Maine AI Ko Apna Browser Chalane Diya — Ye Hua

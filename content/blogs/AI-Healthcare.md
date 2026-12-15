@@ -6,7 +6,10 @@ readTime: "7 min"
 author: "Velqor"
 excerpt: "Jaaniye kaise AI 2026 mein India ke healthcare system ko badal raha hai — diagnosis, telemedicine, drug discovery aur government ki SAHI policy ke saath poori detail."
 cover: "🏥"
-keywords: "AI ka healthcare mein use, AI medical diagnosis India, healthcare AI tools 2026, SAHI framework India, eSanjeevani AI telemedicine"
+altText: "AI medical interface showing doctors, patients, and healthcare data visualization with holographic screens"
+metaDescription: "AI ka healthcare mein use 2026 - diagnosis se treatment tak poori jaankari Hindi mein, medical tools aur trends 2026"
+keywords: "AI ka healthcare mein use, AI medical diagnosis India, healthcare AI tools 2026, SAHI framework India, eSanjeevani AI telemedicine, AI health guide"
+tags: ["AI", "healthcare", "medical", "2026", "India", "health", "guide"]
 ---
 
 ## Introduction

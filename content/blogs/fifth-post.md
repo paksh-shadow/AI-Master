@@ -118,7 +118,7 @@ Not professional advice:
 - ye content sirf seekhne ke liye hai, koi guarantee nahi
 - Aapke results apni technical familiarity aur use case according alag ho sakti hain
 
-User Responsibility:**
+User Responsibility:
 - Aapka choice, aapna upayog
 - ye post sirf seekhne ke liye hai
 - Kabhi bhi professional consultation bina implementation mat karein

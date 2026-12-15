@@ -6,7 +6,10 @@ readTime: "8 min"
 author: "Velqor"
 excerpt: "AI Agents kya hote hain, ChatGPT se kaise alag hain, India mein kahan use ho rahe hain, aur aap inhe khud kaise try kar sakte hain — bilkul simple bhasha mein poori jankari."
 cover: "🤖"
-keywords: "AI agents kya hote hain, agentic AI kya hai, AI agent ChatGPT se alag kaise, AI agents India 2026, AI agents beginners guide hindi"
+altText: "AI agent robot interface with chat bubbles and workflow diagram showing automation process"
+metaDescription: "AI agents kya hain beginners guide 2026 - basic se lekar advanced tak poori jankari Hindi mein, use kaise karein"
+keywords: "AI agents kya hote hain, agentic AI kya hai, AI agent ChatGPT se alag kaise, AI agents India 2026, AI agents beginners guide hindi, agentic AI guide"
+tags: ["AI", "agents", "beginners", "automation", "2026", "guide", "education"]
 ---
 
 ## Introduction

@@ -6,7 +6,10 @@ readTime: "8 min"
 author: "Velqor"
 excerpt: "NPCI ab ek AI Agent Registry bana raha hai jisme AI agents aapki taraf se UPI payments khud karenge — grocery se lekar bill payment tak. Jaaniye ye kaise kaam karega, kya safe hai, aur aapko kya karna chahiye taiyari mein."
 cover: "💳"
-keywords: "UPI mein AI agent kya hai, NPCI AI agent registry 2026, agentic payments India UPI, AI se UPI payment kaise hogi, Unified Agentic Protocol kya hai"
+altText: "UPI payment interface with AI agent icon showing automated payment processing and digital wallet interface"
+metaDescription: "UPI Mein AI Agent Kya Hai - NPCI registry guide 2026, AI se payments kaise karein safe aur automated system Hindi mein"
+keywords: "UPI mein AI agent kya hai, NPCI AI agent registry 2026, agentic payments India UPI, AI se UPI payment kaise hogi, Unified Agentic Protocol kya hai, AI payments guide"
+tags: ["UPI", "AI", "agent", "payments", "2026", "NPCI", "finance", "tutorial"]
 ---
 
 ## Introduction

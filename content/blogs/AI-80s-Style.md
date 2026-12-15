@@ -6,7 +6,10 @@ readTime: "7 min"
 author: "Velqor"
 excerpt: "Instagram par 80s AI photo trend aaj India mein number one viral hai — Parineeti Chopra se lekar politicians tak sab try kar rahe hain. Jaaniye ChatGPT aur free tools se ghar baithe apni retro 80s photo kaise banayein — step by step guide ke saath."
 cover: "📸"
-keywords: "AI se 80s photo kaise banaye, 80s AI photo trend India, ChatGPT se retro photo banao, viral 80s photo trend 2026, AI vintage photo generator free"
+altText: "80s retro AI-generated photo with vintage aesthetic, neon colors and retro fashion style"
+metaDescription: "AI se 80s photo kaise banaye - guide free tools se ghar baithe retro look banane ka tarika, viral trend 2026 India"
+keywords: "AI se 80s photo kaise banaye, 80s AI photo trend India, ChatGPT se retro photo banao, viral 80s photo trend 2026, AI vintage photo generator free, retro AI photo guide"
+tags: ["AI", "80s", "photo", "trend", "viral", "2026", "generator"]
 ---
 
 ## Introduction

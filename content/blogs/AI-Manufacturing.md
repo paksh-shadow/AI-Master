@@ -8,6 +8,10 @@ readTime: "12 min"
 author: "Velqor"
 excerpt: "AI is quietly changing what happens inside factories. From finding defects and predicting machine failures to helping with production, robots, logistics and energy use, here is how artificial intelligence is becoming part of modern manufacturing."
 cover: "🏭"
+altText: "Smart factory with robots, automated assembly lines and AI monitoring screens in modern manufacturing facility"
+metaDescription: "AI in Manufacturing 2026 - smart factories kaise badal rahe hain production, robots aur logistics, complete guide"
+keywords: "AI in Manufacturing, smart factories, AI automation, manufacturing AI tools, Industry 4.0, AI production guide"
+tags: ["AI", "manufacturing", "automation", "Industry 4.0", "2026", "guide", "deep-dive"]
 
 keywords:
   - "AI in manufacturing"
