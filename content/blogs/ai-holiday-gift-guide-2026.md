@@ -10,7 +10,6 @@ metaDescription: "AI Holiday Gift Guide 2026 - main share kar raha hoon best AI-
 cover: "🎁"
 altText: "Holiday gift guide with AI-powered tech gifts, smart devices, and gadgets arranged for different people on a festive table"
 tags: ["AI", "gifts", "2026", "holiday", "tech", "shopping", "2026", "guide"]
-altText: "AI Holiday Gift Guide 2026 showing tech gifts for different people on your shopping list"
 tags: ["AI", "Holiday", "Gifts", "Tech", "2026", "Productivity"]
 ---
 
