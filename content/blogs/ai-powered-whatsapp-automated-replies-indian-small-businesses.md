@@ -17,7 +17,7 @@ Main aapko batana chahti hoon ki AI ab WhatsApp ka kaam badal raha hai. Indian s
 
 Kya farak padta hai?
 
-- Time bachta hai: Bas 1 setup karlo, phir 24×7 kaam karega
+Time bachta hai: Bas 1 setup karlo, phir 24×7 kaam karega
 - Customer satisfaction: Instant response, customer khush rehta hai
 - 24×7 availability: Raat bhar bhi instant reply milta hai
 - Professional image: Small business bhi lagta hai professional
