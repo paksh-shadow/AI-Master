@@ -149,24 +149,29 @@ export default async function BlogPostPage({ params }) {
           )}
         </div>
 
+        <a href={`https://aimasterblog.in/blog/${post.slug}`} rel="canonical" style={{ display: "none" }} />
         <div>{formatContent(post.content || "")}</div>
 
-        {/* Ezoic Ad Placements - Placement IDs approach */}
-        <div id="ezoic-pub-ad-placeholder-101"></div>
-        <div id="ezoic-pub-ad-placeholder-102"></div>
-        <div id="ezoic-pub-ad-placeholder-103"></div>
+        {/* Ezoic Ad Placements - Placement IDs approach; disabled by default */}
+        {process.env.NEXT_PUBLIC_ENABLE_EZOIC && (
+          <>
+            <div id="ezoic-pub-ad-placeholder-101"></div>
+            <div id="ezoic-pub-ad-placeholder-102"></div>
+            <div id="ezoic-pub-ad-placeholder-103"></div>
 
-        {/* Ezoic Ads Script - shows ads in all placeholder divs */}
-        <Script
-          src="//www.ezojs.com/ezoic/sa.min.js"
-          strategy="afterInteractive"
-        />
-        <Script
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: 'window.ezstandalone = window.ezstandalone || {}; window.ezstandalone.cmd = window.ezstandalone.cmd || []; if (window.ezstandalone && window.ezstandalone.cmd) { window.ezstandalone.cmd.push(function() { ezstandalone.showAds(101, 102, 103); }); }'
-          }}
-        />
+            {/* Ezoic Ads Script - shows ads in all placeholder divs */}
+            <Script
+              src="//www.ezojs.com/ezoic/sa.min.js"
+              strategy="afterInteractive"
+            />
+            <Script
+              strategy="afterInteractive"
+              dangerouslySetInnerHTML={{
+                __html: 'window.ezstandalone = window.ezstandalone || {}; window.ezstandalone.cmd = window.ezstandalone.cmd || []; if (window.ezstandalone && window.ezstandalone.cmd) { window.ezstandalone.cmd.push(function() { ezstandalone.showAds(101, 102, 103); }); }'
+              }}
+            />
+          </>
+        )}
 
         {/* Article JSON-LD Schema */}
         <script
@@ -193,6 +198,43 @@ export default async function BlogPostPage({ params }) {
                 "@type": "WebPage",
                 "@id": `${siteConfig.url}/blog/${post.slug}`,
               },
+            }),
+          }}
+        />
+
+        {/* BreadcrumbList JSON-LD Schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  position: 1,
+                  item: {
+                    "@id": siteConfig.url,
+                    "name": "Home",
+                  },
+                },
+                {
+                  "@type": "ListItem",
+                  position: 2,
+                  item: {
+                    "@id": `${siteConfig.url}/blog`,
+                    "name": "Blog",
+                  },
+                },
+                {
+                  "@type": "ListItem",
+                  position: 3,
+                  item: {
+                    "@id": `${siteConfig.url}/blog/${post.slug}`,
+                    "name": post.title,
+                  },
+                },
+              ],
             }),
           }}
         />

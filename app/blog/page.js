@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { getAllPosts } from "@/lib/posts";
+import Script from "next/script";
 
 const siteConfig = { name: "AI MASTER", url: "https://aimasterblog.in" };
 
@@ -14,6 +15,23 @@ const catStyle = {
 };
 
 const categories = ["All", "AI Tools", "Tutorials", "Deep Dive", "Education", "Productivity", "Industry"];
+
+export async function generateMetadata() {
+  return {
+    title: "AI MASTER - Blog",
+    description: "Latest AI tools, tutorials, and guides — read articles on AI Master Blog",
+    openGraph: {
+      title: "AI Master - Blog",
+      description: "Latest AI tools, tutorials, and guides — read articles on AI Master Blog",
+      url: "https://aimasterblog.in/blog",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "AI Master - Blog",
+      description: "Latest AI tools, tutorials, and guides — read articles on AI Master Blog",
+    },
+  };
+}
 
 export default async function BlogPage() {
   const posts = getAllPosts();

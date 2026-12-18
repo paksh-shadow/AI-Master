@@ -1,19 +1,8 @@
 import { getAllPosts } from "@/lib/posts";
 
+// Duplicate - sitemap.xml/route.js handles sitemap generation
+// This file is kept for reference but not used in App Router
 export default function sitemap() {
-  const posts = getAllPosts();
-
-  const blogPosts = posts.map((post) => ({
-    url: `https://www.aimasterblog.in/blog/${post.slug}`,
-    lastModified: post.date,
-  }));
-
-  return [
-    { url: "https://www.aimasterblog.in", lastModified: new Date() },
-    { url: "https://www.aimasterblog.in/blog", lastModified: new Date() },
-    { url: "https://www.aimasterblog.in/ai-tools", lastModified: new Date() },
-    { url: "https://www.aimasterblog.in/about", lastModified: new Date() },
-    { url: "https://www.aimasterblog.in/contact", lastModified: new Date() },
-    ...blogPosts,
-  ];
+  // Empty - sitemap generated via route.js
+  return [];
 }

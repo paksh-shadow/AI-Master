@@ -9,20 +9,33 @@ if (typeof document !== "undefined") {
   document.title = `${siteConfig.name} - AI Blog`;
 }
 
-// Ezoic Integration Scripts
+// Ezoic Integration Scripts - disabled by default
+// Enable after approval with: NEXT_PUBLIC_ENABLE_EZOIC=true
 const ezoicScripts = (
   <Head>
     {/* Privacy Scripts - must load first for consent management */}
-    <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js" />
-    <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js" />
+    {process.env.NEXT_PUBLIC_ENABLE_EZOIC && (
+      <>
+        <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js" />
+        <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js" />
+      </>
+    )}
 
     {/* Ezoic Header Script - initializes ad system */}
-    <script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
-    <script>
-      window.ezstandalone = window.ezstandalone || {};
-      ezstandalone.cmd = ezstandalone.cmd || [];
-    </script>
-    <script src="//ezoicanalytics.com/analytics.js"></script>
+    {process.env.NEXT_PUBLIC_ENABLE_EZOIC && (
+      <script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+    )}
+
+    {process.env.NEXT_PUBLIC_ENABLE_EZOIC && (
+      <script>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+      </script>
+    )}
+
+    {process.env.NEXT_PUBLIC_ENABLE_EZOIC && (
+      <script src="//ezoicanalytics.com/analytics.js"></script>
+    )}
   </Head>
 );
 
@@ -103,7 +116,7 @@ function Navbar({ onHome }: { onHome: () => void }) {
             <Link key={link} href={NAV_PATHS[link] || "/"} style={{ fontFamily: "'Syne', sans-serif", fontSize: "0.88rem", fontWeight: 600, color: link === "Home" ? "#f97316" : "rgba(255,255,255,0.6)", textDecoration: "none", letterSpacing: "0.02em", borderBottom: link === "Home" ? "2px solid #f97316" : "2px solid transparent", paddingBottom: "2px", transition: "color 0.2s" }}>{link}</Link>
           ))}
         </div>
-        <button className="hamburger-btn" onClick={() => setMenuOpen(o => !o)} style={{ display: "none", flexDirection: "column", gap: "5px", background: "transparent", border: "none", cursor: "pointer", padding: "6px" }}>
+        <button className="hamburger-btn" onClick={() => setMenuOpen(o => !o)} aria-label="Open navigation menu" style={{ flexDirection: "column", gap: "5px", background: "transparent", border: "none", cursor: "pointer", padding: "6px", display: "flex" }}>
           {[0, 1, 2].map(i => (
             <span key={i} style={{ display: "block", width: 22, height: 2, background: menuOpen ? "#f97316" : "rgba(255,255,255,0.7)", borderRadius: 2, transform: menuOpen ? (i === 0 ? "rotate(45deg) translate(5px,5px)" : i === 2 ? "rotate(-45deg) translate(5px,-5px)" : "scaleX(0)") : "none", transition: "all 0.25s" }} />
           ))}
@@ -124,7 +137,7 @@ function Footer() {
   return (
     <footer style={{ background: "#030508", borderTop: "1px solid rgba(249,115,22,0.12)", padding: "3.5rem 2.5rem 2rem", marginTop: "5rem" }}>
       <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "2fr 1fr 1fr", gap: "3rem", marginBottom: "3rem" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "1fr", gap: "2rem", marginBottom: "2rem" }}>
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "1rem" }}>
               <div style={{ width: 32, height: 32, borderRadius: "8px", background: "linear-gradient(135deg, #f97316, #dc2626)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1rem" }}>⚡</div>
@@ -270,17 +283,23 @@ export default function BlogSite() {
         .cpill { transition: all 0.18s; cursor: pointer; border: none; outline: none; }
         .cpill:hover { opacity: 0.8; }
         @media (max-width: 768px) {
-          .mobile-nav-links { display: none !important; } .hamburger-btn { display: flex !important; }
+          .mobile-nav-links { display: flex !important; } .hamburger-btn { display: flex !important; }
           .featured-grid { grid-template-columns: 1fr !important; } .featured-emoji { display: none !important; }
           .footer-grid { grid-template-columns: 1fr !important; gap: 1.5rem !important; }
           .posts-grid { grid-template-columns: 1fr !important; padding: 0 1rem 2rem !important; }
-          .cat-scroll { overflow-x: auto !important; flex-wrap: nowrap !important; justify-content: flex-start !important; padding: 0 1rem 2rem !important; scrollbar-width: none; }
+          .cat-scroll { overflow-x: auto !important; flex-wrap: wrap !important; justify-content: flex-start !important; padding: 0 1rem 2rem !important; scrollbar-width: none; }
           .cat-scroll::-webkit-scrollbar { display: none; }
+        }
+
+        @media (min-width: 768px) and (max-width: 1024px) {
+          .featured-grid { grid-template-columns: 1fr 120px !important; }
+          .posts-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)) !important; }
+          .footer-grid { grid-template-columns: 1fr 1fr !important; }
         }
       `}</style>
       <Navbar onHome={goHome} />
 
-      <section style={{ position: "relative", overflow: "hidden", padding: "5.5rem 2rem 4rem", textAlign: "center" }}>
+      <section style={{ position: "relative", overflow: "hidden", padding: "4rem 2rem 4rem", textAlign: "center" }}>
         <div style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse 80% 50% at 50% -10%, rgba(249,115,22,0.16) 0%, transparent 70%)" }} />
         <div style={{ position: "relative" }}>
           <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(249,115,22,0.1)", border: "1px solid rgba(249,115,22,0.3)", color: "#f97316", borderRadius: "20px", padding: "0.35rem 1rem", fontSize: "0.73rem", fontFamily: "'Syne', sans-serif", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "1.5rem" }}>
@@ -396,7 +415,7 @@ export default function BlogSite() {
       })()}
 
       <main className="posts-grid" style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 1.5rem 2rem", display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))", gap: "1.5rem" }}>
-        {(activeCategory === "All" ? filtered.slice(1) : filtered).map((post) => {
+        {(activeCategory === "All" ? filtered : filtered).map((post) => {
           const cs = catStyle[post.category] || { accent: "#f97316", bg: "rgba(249,115,22,0.1)" };
           return (
             <Link key={post.slug} href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
