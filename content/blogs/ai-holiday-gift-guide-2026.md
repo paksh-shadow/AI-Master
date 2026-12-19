@@ -1,6 +1,6 @@
 ---
 title: "AI Holiday Gift Guide 2026: Tech Gifts for Everyone on Your List"
-category: "Holiday"
+category: "Productivity"
 date: "2026-12-10"
 readTime: "12 min"
 author: "Velqor"

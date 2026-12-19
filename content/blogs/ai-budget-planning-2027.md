@@ -1,6 +1,6 @@
 ﻿---
 title: "AI Budget Planning 2027: Small Business Guide to AI Tool Investment"
-category: "Business"
+category: "Productivity"
 date: "2026-12-11"
 readTime: "15 min"
 author: "Velqor"

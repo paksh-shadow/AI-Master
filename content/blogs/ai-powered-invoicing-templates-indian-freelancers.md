@@ -1,5 +1,5 @@
 title: "AI-powered invoicing templates for Indian freelancers and gig workers"
-category: "AI Business"
+category: "Productivity"
 date: "2026-12-15"
 readTime: "15 minutes"
 author: "Velqor"

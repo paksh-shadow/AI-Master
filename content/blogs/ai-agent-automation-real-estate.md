@@ -1,6 +1,7 @@
 ﻿SEO Title: "AI Agent Automation for Real Estate Listings in India: From Property Description Generation to Client Qualification Workflows"
 
 Meta Description: "Main share kar rahi hoon AI agent automation ke baare mein jo Indian real estate business ke liye useful hai. Property description generation, client qualification workflows aur 2026 ke according practical tips. Human-written guide with real insights aur AdSense-safe format."
+category: "Productivity"
 
 ## AI Agent Automation for Real Estate Listings in India: From Property Description Generation to Client Qualification Workflows
 

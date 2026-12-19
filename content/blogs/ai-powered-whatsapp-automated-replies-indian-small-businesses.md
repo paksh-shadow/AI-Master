@@ -1,5 +1,5 @@
 ﻿title: "AI-powered WhatsApp Automated Replies for Indian Small Businesses: A Practical Guid"
-category: "AI Business"
+category: "Productivity"
 date: "2026-12-15"
 readTime: "15 minutes"
 author: "Velqor"

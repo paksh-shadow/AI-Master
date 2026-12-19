@@ -1,6 +1,6 @@
 ---
 title: "Future Trends for Small Business AI: 2027 and Beyond"
-category: "Business"
+category: "Productivity"
 date: "2026-12-09"
 readTime: "7 min"
 author: "Velqor"

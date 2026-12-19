@@ -1,6 +1,6 @@
 ﻿---
 title: "Cybersecurity Alert: 2026 Main AI Se Naye Cyber Threats â€” aur 2027 Ke Liye Protection Strategy"
-category: "Security"
+category: "Productivity"
 date: "2026-12-12"
 readTime: "14 min"
 author: "Velqor"
