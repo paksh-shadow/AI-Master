@@ -1,6 +1,8 @@
+---
 title: "AI-powered invoicing templates for Indian freelancers and gig workers"
 category: "Productivity"
 date: "2026-12-15"
+---
 readTime: "15 minutes"
 author: "Velqor"
 excerpt: "Complete guide AI-powered invoicing templates Indian freelancers ke liye. Free tools, step-by-step setup, Hinglish billing, aur 2026 ke hisaab se tips."

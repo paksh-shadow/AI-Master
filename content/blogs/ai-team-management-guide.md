@@ -1,4 +1,4 @@
-﻿---
+---
 title: "AI Se Team Management Kaise Karein â€” Remote Teams Ke Liye Poori Guide 2026"
 category: "Productivity"
 date: "2026-12-05"

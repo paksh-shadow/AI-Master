@@ -1,4 +1,4 @@
-﻿---
+---
 title: "AI for Non-Tech Professionals: How Doctors, Lawyers & Teachers Can Save 10+ Hours/Week"
 category: "Education"
 date: "2026-12-13"

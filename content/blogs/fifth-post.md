@@ -1,4 +1,4 @@
-﻿---
+---
 title: "LLM Kya Hota Hai? ChatGPT Ka Brain Kaise Kaam Karta Hai - Poori Jaankari"
 category: "Education"
 date: "2026-06-29"

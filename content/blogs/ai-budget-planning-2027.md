@@ -1,4 +1,4 @@
-﻿---
+---
 title: "AI Budget Planning 2027: Small Business Guide to AI Tool Investment"
 category: "Productivity"
 date: "2026-12-11"

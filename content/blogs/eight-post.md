@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Prompt Engineering Kya Hai? Achi Prompt Kaise Likhe â€” Poori Guide"
 category: "Education"
 date: "2026-08-10"

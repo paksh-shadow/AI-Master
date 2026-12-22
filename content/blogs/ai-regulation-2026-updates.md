@@ -1,4 +1,4 @@
-﻿---
+---
 title: "AI Regulation 2026 Updates: Naye Rules Aur Companies Par Pda Impact"
 category: "Deep Dive"
 date: "2026-12-06"

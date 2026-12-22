@@ -44,6 +44,7 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 | 36 | ChatGPT Se Apna Daily Schedule Kaise Banaye | sixth-post.md | Productivity | 2026-07-18 |
 | 37 | Prompt Engineering Kya Hai? | eight-post.md | Education | 2026-08-10 |
 | 38 | AI for Non-Tech Professionals (Consolidated) | ai-non-tech-professionals.md | Education | 2026-12-13 |
+| 39 | AI Se Job Kaise Payen 2027: Freshers Guide for Indian Students | ai-se-job-2027-freshers-guide.md | Education | 2026-12-22 |
 
 ## Categories Overview
 

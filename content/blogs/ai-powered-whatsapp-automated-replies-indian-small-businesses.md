@@ -1,6 +1,8 @@
-﻿title: "AI-powered WhatsApp Automated Replies for Indian Small Businesses: A Practical Guid"
+---
+title: "AI-powered WhatsApp Automated Replies for Indian Small Businesses: A Practical Guid"
 category: "Productivity"
 date: "2026-12-15"
+---
 readTime: "15 minutes"
 author: "Velqor"
 excerpt: "Complete guide AI-powered WhatsApp automated replies Indian small businesses ke liye. Free tools, step-by-step setup, Hinglish format, aur 2026 ke hisaab se tips. Koi technical knowledge zaroori nahi."
