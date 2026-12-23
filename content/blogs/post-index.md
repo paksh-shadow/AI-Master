@@ -2,7 +2,7 @@
 
 This file serves as an index for all blog posts in the `content/blogs/` directory.
 
-## Total Posts: 38
+## Total Posts: 40
 
 | # | Title | File | Category | Date |
 |---|-------|------|----------|------|
@@ -45,6 +45,7 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 | 37 | Prompt Engineering Kya Hai? | eight-post.md | Education | 2026-08-10 |
 | 38 | AI for Non-Tech Professionals (Consolidated) | ai-non-tech-professionals.md | Education | 2026-12-13 |
 | 39 | AI Se Job Kaise Payen 2027: Freshers Guide for Indian Students | ai-se-job-2027-freshers-guide.md | Education | 2026-12-22 |
+| 40 | Best AI Agents for Indian Freelancers 2027: Automate Your Workflow | best-ai-agents-indian-freelancers-2027.md | AI Agents | 2026-12-23 |
 
 ## Categories Overview
 
@@ -58,9 +59,11 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 | Industry | 6 |
 | Holiday | 1 |
 | Business | 1 |
+| AI Agents | 1 |
 
 ## Recently Added
 
+- Best AI Agents for Indian Freelancers 2027: Automate Your Workflow - AI agents se freelance workflow automate karne ka guide, 2027 tak freelancers ke liye best practices Hindi-English main
 - AI for Non-Tech Professionals (Consolidated) - doctors, lawyers aur teachers ke liye AI tools guide, 10+ ghante mahine bachane ka complete tarika Hindi-English main
 - Edge AI aur Local LLMs - 2026 Complete Guide, offline AI running ka tarika
 - MiniMax M4: The 2.74 Trillion Parameter AI Revolutionizing Multimodality
@@ -72,8 +75,8 @@ This file serves as an index for all blog posts in the `content/blogs/` director
 
 ## Index Generated
 
-- Total markdown files: 38
-- Total posts: 38
+- Total markdown files: 39
+- Total posts: 40
 - Repository: `AI-Master Blog` by `Velqor`
 - Last updated: 2026-12-13
 
