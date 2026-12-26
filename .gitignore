@@ -34,8 +34,27 @@ yarn-error.log*
 .env*
 !.env.example
 
-# social automation secrets
+# social automation secrets & generated media
 scripts/social/youtube-*.json
+public/social/*/*.mp4
+public/social/*/short-audio*/
+public/social/*/short-frames/
+public/social/*/short-tmp/
+
+# local generated eBooks & one-off build HTML
+/*.pdf
+scripts/ebook-*.html
+scripts/build_prompts_ebook.mjs
+scripts/build_stitch_ebook.mjs
+
+# local scratch notes & analysis scripts
+/AGENTS.md
+/MEMORY.md
+/CONTENT_INVENTORY_REPORT.md
+/TODAYS_ARTICLE_RESEARCH.md
+/category_mapping.md
+/analyze_articles.ps1
+/verify_categories.ps1
 
 # vercel
 .vercel
@@ -43,6 +62,3 @@ scripts/social/youtube-*.json
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-.vercel
-.env*
