@@ -238,7 +238,7 @@ export default async function BlogPostPage({ params }) {
               color: "#94a3b8",
               marginBottom: "2.25rem",
               paddingBottom: "1.5rem",
-              borderBottom: "1px solid rgba(255,255,255,0.08)",
+              borderBottom: "1px solid rgba(249,115,22,0.35)",
             }}
           >
             <span style={{ color: "#fb923c", fontWeight: 600 }}>✍ {post.author}</span>
