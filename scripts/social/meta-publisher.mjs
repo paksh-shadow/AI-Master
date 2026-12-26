@@ -22,8 +22,8 @@ function loadEnvLocal() {
   }
 }
 
-async function graphFetch(endpoint, options = {}) {
-  const token = process.env.META_PAGE_ACCESS_TOKEN;
+async function graphFetch(endpoint, options = {}, tokenOverride = null) {
+  const token = tokenOverride || process.env.META_PAGE_ACCESS_TOKEN;
   const sep = endpoint.includes("?") ? "&" : "?";
   const url = `${GRAPH_BASE}/${endpoint}${options.method === "POST" ? "" : `${sep}access_token=${encodeURIComponent(token)}`}`;
 
@@ -41,6 +41,29 @@ async function graphFetch(endpoint, options = {}) {
     throw new Error(`Meta Graph API error: ${msg}`);
   }
   return data;
+}
+
+async function resolvePageToken() {
+  const pageId = process.env.META_PAGE_ID;
+  const envToken = process.env.META_PAGE_ACCESS_TOKEN;
+  try {
+    const dbg = await graphFetch(
+      `debug_token?input_token=${encodeURIComponent(envToken)}`,
+      {},
+      envToken
+    );
+    if (dbg?.data?.type === "PAGE") return envToken;
+  } catch {
+    // ignore debug errors and try me/accounts fallback
+  }
+  try {
+    const acc = await graphFetch(`me/accounts?fields=id,name,access_token`, {}, envToken);
+    const match = (acc.data || []).find((p) => String(p.id) === String(pageId));
+    if (match?.access_token) return match.access_token;
+  } catch {
+    // ignore
+  }
+  return null;
 }
 
 async function verifyConnection() {
@@ -74,16 +97,28 @@ async function waitForIgContainer(containerId, maxTries = 12) {
 
 async function publishFacebook(manifest) {
   const pageId = process.env.META_PAGE_ID;
+  const pageToken = await resolvePageToken();
+  if (!pageToken) {
+    console.warn(
+      "SKIPPED Facebook Page: META_PAGE_ACCESS_TOKEN is a USER token (not a PAGE token). " +
+        "Add a Page Access Token from Graph API Explorer (User or Page -> AI Master) to publish to Facebook."
+    );
+    return { skipped: true, reason: "Requires PAGE access token" };
+  }
   const payload = {
     message: manifest.facebook.caption,
   };
   if (manifest.facebook.link) {
     payload.link = manifest.facebook.link;
   }
-  const result = await graphFetch(`${pageId}/feed`, {
-    method: "POST",
-    body: payload,
-  });
+  const result = await graphFetch(
+    `${pageId}/feed`,
+    {
+      method: "POST",
+      body: payload,
+    },
+    pageToken
+  );
   console.log(`Facebook published! Post ID: ${result.id}`);
   return result;
 }

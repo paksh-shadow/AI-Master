@@ -112,30 +112,33 @@ async function main() {
   const existing = await tg("getUpdates", { limit: 1, timeout: 0 });
   let offset = existing.length > 0 ? existing[existing.length - 1].update_id + 1 : 0;
 
-  // 1. Send carousel slides preview album
-  const localSlides = (manifest.instagram?.localFiles || []).map((f) => path.resolve(ROOT, f)).filter((f) => fs.existsSync(f));
-  if (localSlides.length > 0) {
-    await tgUploadPhotos(localSlides);
+  // 1. Send carousel slides preview album (unless --skip-album passed)
+  if (!args.includes("--skip-album")) {
+    const localSlides = (manifest.instagram?.localFiles || [])
+      .map((f) => path.resolve(ROOT, f))
+      .filter((f) => fs.existsSync(f));
+    if (localSlides.length > 0) {
+      await tgUploadPhotos(localSlides);
+    }
   }
 
-  // 2. Send approval card with buttons
+  // 2. Send approval card with buttons (plain text to avoid underscore parse errors)
   const previewText = [
-    `🚀 *AI MASTER — Post Approval Request*`,
+    `AI MASTER — Post Approval Request`,
     ``,
-    `*Blog:* ${manifest.title}`,
-    `*Link:* ${manifest.facebook?.link || manifest.url || ""}`,
-    `*Targets:* Facebook Page (AI Master) + Instagram (@velqor_2005)`,
+    `Blog: ${manifest.title}`,
+    `Link: ${manifest.facebook?.link || manifest.url || ""}`,
+    `Targets: Facebook Page (AI Master) + Instagram (@velqor_2005)`,
     ``,
-    `*Caption Preview:*`,
+    `Caption Preview:`,
     truncate(manifest.instagram?.caption || manifest.facebook?.caption || "", 1200),
     ``,
-    `Approve karein to live publish ho jayega.`,
+    `Approve dabate hi FB + IG par live publish ho jayega.`,
   ].join("\n");
 
   const sentMsg = await tg("sendMessage", {
     chat_id: TELEGRAM_CHAT_ID,
     text: previewText,
-    parse_mode: "Markdown",
     disable_web_page_preview: true,
     reply_markup: {
       inline_keyboard: [
@@ -187,8 +190,7 @@ async function main() {
         });
         await tg("sendMessage", {
           chat_id: TELEGRAM_CHAT_ID,
-          text: `❌ Rejected: *${manifest.title}* — kuch publish nahi kiya gaya.`,
-          parse_mode: "Markdown",
+          text: `❌ Rejected: ${manifest.title} — kuch publish nahi kiya gaya.`,
         });
         console.log("REJECTED by owner on Telegram.");
         return;
@@ -203,16 +205,14 @@ async function main() {
         });
         await tg("sendMessage", {
           chat_id: TELEGRAM_CHAT_ID,
-          text: `⏳ Approved! Publishing *${manifest.title}* to Facebook & Instagram...`,
-          parse_mode: "Markdown",
+          text: `⏳ Approved! Publishing "${manifest.title}" to Facebook & Instagram...`,
         });
 
         try {
           await runMetaPublish(manifestPath);
           await tg("sendMessage", {
             chat_id: TELEGRAM_CHAT_ID,
-            text: `✅ *Published successfully!*\nFacebook (AI Master) & Instagram (@velqor_2005) par post live ho gaya.\n${manifest.facebook?.link || ""}`,
-            parse_mode: "Markdown",
+            text: `✅ Published successfully!\nFacebook (AI Master) & Instagram (@velqor_2005) par post live ho gaya.\n${manifest.facebook?.link || ""}`,
           });
           console.log("APPROVED & PUBLISHED!");
         } catch (err) {
