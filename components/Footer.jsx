@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { siteConfig, CATEGORIES } from "@/lib/site";
+import LogoMark from "./LogoMark";
 
 const QUICK_LINKS = [
   { href: "/", label: "Home" },
@@ -27,7 +28,7 @@ export default function Footer() {
         <div className="site-footer-grid">
           <div>
             <Link href="/" className="site-logo" style={{ marginBottom: "0.9rem" }}>
-              <span className="site-logo-badge" aria-hidden="true">⚡</span>
+              <LogoMark size={34} />
               <span className="site-logo-text">{siteConfig.name}</span>
             </Link>
             <p className="site-footer-desc">

@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { siteConfig } from "@/lib/site";
+import LogoMark from "./LogoMark";
 
 const NAV_ITEMS = [
   { label: "Home", href: "/" },
@@ -32,7 +33,7 @@ export default function Navbar() {
           onClick={() => setMenuOpen(false)}
           aria-label={`${siteConfig.name} Home`}
         >
-          <span className="site-logo-badge" aria-hidden="true">⚡</span>
+          <LogoMark size={36} />
           <span className="site-logo-text">{siteConfig.name}</span>
         </Link>
 
