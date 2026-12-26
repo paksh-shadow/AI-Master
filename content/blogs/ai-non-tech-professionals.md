@@ -7,7 +7,7 @@ author: "Velqor"
 excerpt: "AI tools ka use karein bina technical knowledge ke. Doctors, lawyers aur teachers ke liye step-by-step guide Hindi-English main. Free tools shuru karein ab! Free tools se 10+ ghante mahine bach sakte hain."
 keywords: "AI for non-tech professionals, AI for doctors, AI for lawyers, AI for teachers, save time AI, productivity tools 2026, AI tools guide Hindi"
 metaDescription: "AI for Non-Tech Professionals — doctors, lawyers aur teachers ke liye AI tools se 10+ ghante/week bachane ka practical step-by-step guide."
-cover: "💼"
+cover: "ai-non-tech-professionals.jpg"
 altText: "Professional people (doctor, lawyer, teacher) using AI tools on laptop, showing time savings and productivity"
 tags: ["AI", "Productivity", "Non-Tech", "2026", "Doctors", "Lawyers", "Teachers"]
 ---

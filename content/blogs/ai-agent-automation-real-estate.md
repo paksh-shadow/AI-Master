@@ -7,6 +7,7 @@ author: "Velqor"
 excerpt: "Indian real estate business ke liye practical AI agent automation guide — property descriptions, lead qualification, aur follow-up workflows."
 metaDescription: "Indian real estate business ke liye practical AI agent automation guide — property descriptions generation aur client qualification workflows."
 tags: ["AI Agents", "Real Estate", "India", "Automation", "AI Tools"]
+cover: "ai-agent-automation-real-estate.jpg"
 ---
 
 ## AI Agent Automation for Real Estate Listings in India: From Property Description Generation to Client Qualification Workflows

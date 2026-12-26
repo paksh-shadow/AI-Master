@@ -7,7 +7,7 @@ author: "Velqor"
 excerpt: "AI regulation aur ethics samajhna content creators ke liye zaroori hai. Guide karein Google AdSense rules follow karte hue."
 keywords: "AI regulation ethics guide, AdSense friendly content, responsible AI writing, content creator guidelines"
 metaDescription: "AI regulation aur ethics guide 2026 - AdSense friendly content for content creators. Responsible AI writing guidelines in Hinglish."
-cover: "📋"
+cover: "ai-regulation-ethics.jpg"
 altText: "AI regulation and ethics document with guidelines, compliance checklist and moral considerations graphics"
 tags: ["AI", "regulation", "ethics", "2026", "content", "creator", "guidelines", "AdSense", "responsible"]
 ---

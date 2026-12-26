@@ -8,6 +8,7 @@ excerpt: "2027 tak AI se India mein freshers job paane ka complete guide. Skill 
 keywords: "AI se job kaise payen 2027, Indian freshers guide 2027, AI tools for job search, career 2027 India, fresers AI guide, job market 2027"
 tags: ["AI", "job search", "freshers", "education", "Hinglish", "career", "2027", "India"]
 metaDescription: "2027 tak India ke freshers ke liye AI se job paane ka complete guide. Skills, tools, interview tips - step by step Hinglish main"
+cover: "ai-se-job-2027-freshers-guide.jpg"
 ---
 
 Introduction: 2027 India Mein Freshers Ke liye AI ek Game Changer Hai

@@ -8,6 +8,7 @@ excerpt: "AI se job interview preparation guide Indian freshers ke liye. Resume 
 keywords: "AI job interview preparation for freshers India, AI resume tips for Indian students, ChatGPT interview practice, AI mock interviews Hindi, fresher job interview AI guide"
 tags: ["AI", "interview preparation", "freshers", "education", "Hinglish", "career", "2026", "India"]
 metaDescription: "AI se job interview preparation guide Indian freshers ke liye. Resume banayen, mock interviews practice karein, common questions samajhien - step by step Hinglish guide 2026."
+cover: "ai-job-interview-preparation-freshers-india.jpg"
 ---
 
 ## Introduction: Fresheron Kaise AI Se Interview Prepare Karein

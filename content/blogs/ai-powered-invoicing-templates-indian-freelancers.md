@@ -7,7 +7,7 @@ author: "Velqor"
 excerpt: "Complete guide AI-powered invoicing templates Indian freelancers ke liye. Free tools, step-by-step setup, Hinglish billing, aur 2026 ke hisaab se tips."
 keywords: "AI invoicing, AI invoices, Indian freelancers, gig workers, Hinglish invoices, UPI payments, PayPal India, freelance business, GST, payment tracking"
 metaDescription: "Comprehensive guide AI-powered invoicing templates Indian freelancers aur gig workers ke liye. Professional invoices banaen, client details auto-fill karein, GST information add karein, aur India ke popular payment methods use karein."
-cover: "/images/ai-invoicing-india.png"
+cover: "ai-powered-invoicing-templates-indian-freelancers.jpg"
 altText: "AI-generated invoice on laptop screen with UPI payment QR code and Hindi-English text"
 tags: ["AI", "Business", "Freelancing", "India", "Invoicing", "Hinglish", "Payments", "GST", "Freelance", "Gig Economy"]
 ---

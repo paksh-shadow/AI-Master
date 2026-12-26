@@ -7,7 +7,7 @@ author: "Velqor"
 excerpt: "Edge AI aur Local LLMs samajhna jinhenin internet par depend rakhte hain. Guide karein offline AI running ka."
 keywords: "Edge AI Local LLMs 2026, offline AI models, run AI on laptop, local language models, AI privacy, small models guide"
 metaDescription: "Edge AI aur Local LLMs guide 2026 - offline AI running ka tarika, laptop par models kaise lagayein, AI privacy tips in Hinglish."
-cover: "📱"
+cover: "edge-ai-local-llms.jpg"
 altText: "Laptop running local AI models with offline interface, showing Edge AI deployment and local LLM setup on screen"
 tags: ["Edge", "AI", "Local", "LLMs", "2026", "offline", "privacy", "guide", "laptop"]
 ---
