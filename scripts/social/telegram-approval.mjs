@@ -63,16 +63,16 @@ async function tgUploadPhotos(localPaths) {
   return data.result;
 }
 
-function runMetaPublish(manifestPath) {
+function runScript(scriptName, manifestPath) {
   return new Promise((resolve, reject) => {
     const child = spawn(
       process.execPath,
-      [path.join(ROOT, "scripts", "social", "meta-publisher.mjs"), "--publish", manifestPath],
+      [path.join(ROOT, "scripts", "social", scriptName), "--publish", manifestPath],
       { stdio: "inherit" }
     );
     child.on("close", (code) => {
       if (code === 0) resolve();
-      else reject(new Error(`meta-publisher exited with code ${code}`));
+      else reject(new Error(`${scriptName} exited with code ${code}`));
     });
   });
 }
@@ -112,9 +112,18 @@ async function main() {
   const existing = await tg("getUpdates", { limit: 1, timeout: 0 });
   let offset = existing.length > 0 ? existing[existing.length - 1].update_id + 1 : 0;
 
-  // 1. Send carousel slides preview album (unless --skip-album passed)
+  const targets = [];
+  if (manifest.facebook?.enabled !== false && manifest.facebook) targets.push("Facebook Page (AI Master)");
+  if (manifest.instagram?.enabled !== false && manifest.instagram) targets.push("Instagram (@ai_masterblog)");
+  if (manifest.pinterest?.enabled !== false && manifest.pinterest) targets.push("Pinterest (@velqor2005 / AI Master Blog)");
+  if (manifest.youtube?.enabled !== false && manifest.youtube) targets.push("YouTube Shorts (@aimasterblog)");
+
+  // 1. Send carousel slides / pin preview album (unless --skip-album passed)
   if (!args.includes("--skip-album")) {
-    const localSlides = (manifest.instagram?.localFiles || [])
+    const localSlides = [
+      ...(manifest.instagram?.localFiles || []),
+      ...(manifest.pinterest?.localFile ? [manifest.pinterest.localFile] : []),
+    ]
       .map((f) => path.resolve(ROOT, f))
       .filter((f) => fs.existsSync(f));
     if (localSlides.length > 0) {
@@ -128,12 +137,12 @@ async function main() {
     ``,
     `Blog: ${manifest.title}`,
     `Link: ${manifest.facebook?.link || manifest.url || ""}`,
-    `Targets: Facebook Page (AI Master) + Instagram (@velqor_2005)`,
+    `Targets: ${targets.join(" + ")}`,
     ``,
     `Caption Preview:`,
-    truncate(manifest.instagram?.caption || manifest.facebook?.caption || "", 1200),
+    truncate(manifest.instagram?.caption || manifest.facebook?.caption || manifest.pinterest?.description || "", 1200),
     ``,
-    `Approve dabate hi FB + IG par live publish ho jayega.`,
+    `Approve dabate hi selected platforms par live publish ho jayega.`,
   ].join("\n");
 
   const sentMsg = await tg("sendMessage", {
@@ -205,14 +214,27 @@ async function main() {
         });
         await tg("sendMessage", {
           chat_id: TELEGRAM_CHAT_ID,
-          text: `⏳ Approved! Publishing "${manifest.title}" to Facebook & Instagram...`,
+          text: `⏳ Approved! Publishing "${manifest.title}" to: ${targets.join(" + ")}...`,
         });
 
         try {
-          await runMetaPublish(manifestPath);
+          const done = [];
+          if ((manifest.facebook && manifest.facebook.enabled !== false) || (manifest.instagram && manifest.instagram.enabled !== false)) {
+            await runScript("meta-publisher.mjs", manifestPath);
+            if (manifest.facebook && manifest.facebook.enabled !== false) done.push("Facebook");
+            if (manifest.instagram && manifest.instagram.enabled !== false) done.push("Instagram");
+          }
+          if (manifest.pinterest && manifest.pinterest.enabled !== false) {
+            await runScript("pinterest-publisher.mjs", manifestPath);
+            done.push("Pinterest");
+          }
+          if (manifest.youtube && manifest.youtube.enabled !== false) {
+            await runScript("youtube-publisher.mjs", manifestPath);
+            done.push("YouTube Shorts");
+          }
           await tg("sendMessage", {
             chat_id: TELEGRAM_CHAT_ID,
-            text: `✅ Published successfully!\nFacebook (AI Master) & Instagram (@velqor_2005) par post live ho gaya.\n${manifest.facebook?.link || ""}`,
+            text: `✅ Published successfully on: ${done.join(" + ")}!\n${manifest.facebook?.link || manifest.url || ""}`,
           });
           console.log("APPROVED & PUBLISHED!");
         } catch (err) {

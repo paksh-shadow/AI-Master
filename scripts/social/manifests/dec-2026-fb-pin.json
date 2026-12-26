@@ -1,0 +1,21 @@
+{
+  "id": "dec-2026-fb-pin",
+  "title": "December 2026 AI Dhamaka: GPT-6.3 Astra vs Claude Opus 5.6 vs Gemini Helium",
+  "url": "https://www.aimasterblog.in/blog/december-2026-ai-models-comparison",
+  "facebook": {
+    "enabled": true,
+    "link": "https://www.aimasterblog.in/blog/december-2026-ai-models-comparison",
+    "caption": "December 2026 AI Dhamaka! Sirf 10 din me OpenAI (GPT-6.3 Astra), Google (Gemini Helium + Gemini 4 Live), aur Anthropic (Claude Opus 5.6) ne apne sabse bade models launch kar diye.\n\nKaunsa model coding ke liye best hai? Kiska API price sabse sasta hai? Aur Gemini 4 Live Translate Hindi-English me kitna fast hua hai?\n\nPoora Hinglish comparison yahan padho:\nhttps://www.aimasterblog.in/blog/december-2026-ai-models-comparison\n\n#AI #GPT63Astra #ClaudeOpus56 #GeminiHelium #AIIndia #AIMaster"
+  },
+  "instagram": {
+    "enabled": false
+  },
+  "pinterest": {
+    "enabled": true,
+    "localFile": "public/social/december-2026-ai-models-comparison/pinterest-pin.jpg",
+    "imageUrl": "https://www.aimasterblog.in/social/december-2026-ai-models-comparison/pinterest-pin.jpg",
+    "link": "https://www.aimasterblog.in/blog/december-2026-ai-models-comparison",
+    "title": "GPT-6.3 Astra vs Claude Opus 5.6 vs Gemini Helium — Dec 2026 Comparison",
+    "description": "Simple Hinglish comparison of December 2026's biggest AI model launches: OpenAI GPT-6.3 Astra, Anthropic Claude Opus 5.6, Google Gemini Helium & Gemini 4 Live Translate (Hindi-English <2s). Includes API pricing & verdict for Indian developers, creators, and freelancers."
+  }
+}

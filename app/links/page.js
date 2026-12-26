@@ -41,6 +41,61 @@ export default function LinksPage() {
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+          <Link
+            href="/prompts"
+            className="blog-card"
+            style={{
+              padding: "1.45rem",
+              border: "1px solid rgba(249,115,22,0.55)",
+              background: "linear-gradient(135deg, rgba(249,115,22,0.16), rgba(15,23,42,0.9))",
+            }}
+          >
+            <div
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 6,
+                color: "#fb923c",
+                fontSize: "0.72rem",
+                fontFamily: "var(--font-display)",
+                fontWeight: 800,
+                textTransform: "uppercase",
+                letterSpacing: "0.08em",
+                marginBottom: "0.5rem",
+              }}
+            >
+              Featured eBook · ₹{siteConfig.ebook.priceInr} · Instant PDF
+            </div>
+            <h2
+              style={{
+                fontFamily: "var(--font-display)",
+                fontSize: "1.28rem",
+                fontWeight: 800,
+                color: "#fff",
+                margin: "0 0 0.45rem",
+              }}
+            >
+              {siteConfig.ebook.title}
+            </h2>
+            <p
+              style={{
+                color: "#cbd5e1",
+                fontSize: "0.9rem",
+                lineHeight: 1.6,
+                margin: "0 0 0.85rem",
+              }}
+            >
+              10 color-coded chapters, 93 pages, 1,000 copy-paste prompts for Career, SEO,
+              Reels, Freelancing, Coding, WhatsApp Business & AI Agents.
+            </p>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+              <span style={{ color: "#fb923c", fontWeight: 700, fontSize: "0.86rem" }}>
+                Get on Topmate →
+              </span>
+              <span style={{ color: "#94a3b8", fontSize: "0.8rem" }}>One-time ₹{siteConfig.ebook.priceInr}</span>
+            </div>
+          </Link>
+
           {latest.map((post) => {
             const cs = CATEGORY_STYLES[post.category] || {
               accent: "#f97316",

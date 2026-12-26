@@ -19,11 +19,23 @@ export const siteConfig = {
     "AI Agents",
   ],
   socials: [
-    { label: "Instagram", handle: "@aimasterblog", href: "https://instagram.com/aimasterblog" },
+    { label: "Instagram", handle: "@ai_masterblog", href: "https://instagram.com/ai_masterblog" },
     { label: "X", handle: "@aimasterblog", href: "https://x.com/aimasterblog" },
     { label: "LinkedIn", handle: "AI MASTER", href: "https://linkedin.com/company/aimasterblog" },
     { label: "YouTube", handle: "@aimasterblog", href: "https://youtube.com/@aimasterblog" },
   ],
+  ebook: {
+    title: "The 1,000 AI Prompts Playbook (2027 Edition)",
+    shortTitle: "1,000 AI Prompts",
+    priceInr: 199,
+    pages: 93,
+    promptsCount: 1000,
+    chaptersCount: 10,
+    buyUrl: "https://topmate.io/ai_masterblog/2485044",
+    profileUrl: "https://topmate.io/ai_masterblog",
+    coverImage: "/ebooks/topmate-cover-1280x720.png",
+    thumbnailImage: "/ebooks/topmate-thumbnail-1080x1080.png",
+  },
 };
 
 export const CATEGORIES = [

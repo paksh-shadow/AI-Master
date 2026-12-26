@@ -369,27 +369,38 @@ export default async function BlogPostPage({ params }) {
               </div>
               <div style={{ color: "#cbd5e1", fontSize: "0.88rem", lineHeight: 1.6 }}>
                 Practical AI guides & workflows for Indian professionals at{" "}
-                {siteConfig.name}. Free tools explore karne ke liye{" "}
+                {siteConfig.name}. Free tools ke liye{" "}
                 <Link href="/ai-tools" style={{ color: "#fb923c", textDecoration: "underline" }}>
                   AI Tools Directory
                 </Link>{" "}
-                dekho.
+                dekho, ya{" "}
+                <Link href="/prompts" style={{ color: "#fb923c", textDecoration: "underline", fontWeight: 600 }}>
+                  1,000 AI Prompts Playbook (₹{siteConfig.ebook.priceInr})
+                </Link>{" "}
+                download karo.
               </div>
             </div>
             <div style={{ display: "flex", gap: "0.65rem", flexWrap: "wrap" }}>
+              <Link
+                href="/prompts"
+                style={{
+                  background: "linear-gradient(135deg, #f97316, #ea580c)",
+                  color: "#fff",
+                  padding: "0.6rem 1.15rem",
+                  borderRadius: "8px",
+                  fontFamily: "var(--font-display)",
+                  fontWeight: 700,
+                  fontSize: "0.82rem",
+                  textDecoration: "none",
+                }}
+              >
+                1,000 Prompts (₹{siteConfig.ebook.priceInr}) →
+              </Link>
               {relatedPosts[0] && (
                 <Link
                   href={`/blog/${relatedPosts[0].slug}`}
-                  style={{
-                    background: "#f97316",
-                    color: "#fff",
-                    padding: "0.6rem 1.15rem",
-                    borderRadius: "8px",
-                    fontFamily: "var(--font-display)",
-                    fontWeight: 700,
-                    fontSize: "0.82rem",
-                    textDecoration: "none",
-                  }}
+                  className="read-arrow"
+                  style={{ padding: "0.6rem 1.15rem", fontSize: "0.82rem" }}
                 >
                   Next Guide →
                 </Link>

@@ -6,6 +6,7 @@ const QUICK_LINKS = [
   { href: "/", label: "Home" },
   { href: "/blog", label: "All Articles" },
   { href: "/ai-tools", label: "AI Tools" },
+  { href: "/prompts", label: "1,000 AI Prompts eBook" },
   { href: "/links", label: "Latest Links" },
   { href: "/about", label: "About Us" },
   { href: "/contact", label: "Contact Us" },
