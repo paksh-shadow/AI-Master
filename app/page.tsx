@@ -24,6 +24,12 @@ export default function HomePage() {
       "@type": "Organization",
       name: siteConfig.name,
       url: siteConfig.url,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteConfig.url}/logo-eclipse.png`,
+        width: 1024,
+        height: 1024,
+      },
     },
   };
 
