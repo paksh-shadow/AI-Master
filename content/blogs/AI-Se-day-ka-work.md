@@ -1,6 +1,6 @@
 ---
 title: "AI Se Din Ka Kaam 3 Ghante Mein Khatam Karein — Indian Professionals Ke Liye Poora Practical System"
-category: "Productivity"
+category: "AI Tools"
 date: "2026-09-17"
 readTime: "8 min"
 author: "Velqor"

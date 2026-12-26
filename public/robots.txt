@@ -1,15 +1,8 @@
-# *
 User-agent: *
 Allow: /
-
-# *
-User-agent: *
 Disallow: /api/
 Disallow: /_next/
 Disallow: /static/
 
-# Host
-Host: https://aimasterblog.in
-
-# Sitemaps
-Sitemap: https://aimasterblog.in/sitemap.xml
+Host: https://www.aimasterblog.in
+Sitemap: https://www.aimasterblog.in/sitemap.xml

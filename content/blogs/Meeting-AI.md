@@ -1,6 +1,6 @@
 ---
 title: "Meetings Ka 70% Time Waste Hota Hai — Isko Fix Kaise Karein"
-category: "Productivity"
+category: "Education"
 date: "2026-09-17"
 readTime: "8 min"
 author: "Velqor"

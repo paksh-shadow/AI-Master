@@ -1,6 +1,4 @@
 ---
-
-
 title: "AI in Manufacturing: How Smart Factories Are Changing the Way Things Are Made"
 category: "Deep Dive"
 date: "2026-09-24"
@@ -23,7 +21,6 @@ keywords:
   - "AI quality control"
   - "Future of manufacturing"
   - "Industry 4.0"
-
 ---
 
 # AI in Manufacturing: How Smart Factories Are Changing the Way Things Are Made
@@ -52,8 +49,6 @@ This is where AI becomes interesting in manufacturing.
 
 The idea isn't simply to make factories more automated. It is to make them more aware of what is happening inside them.
 
-
-
 ## So, what exactly is AI in manufacturing?
 
 There isn't one single piece of software called "AI for manufacturing."
@@ -78,8 +73,6 @@ That's an important point because "AI in a factory isn't one thing".
 
 It can mean something completely different in a car factory, semiconductor plant, food-processing facility or warehouse.
 
-
-
 # Think about a normal factory for a moment
 
 Before talking about AI, it helps to understand what factories already do.
@@ -103,8 +96,6 @@ Instead of someone constantly asking:
 the system can continuously look for unusual patterns and bring the important ones to someone's attention.
 
 That small change can make a big difference.
-
-
 
 # The first big use: finding problems before they become expensive
 
@@ -139,8 +130,6 @@ NIST identifies predictive maintenance as one of the practical manufacturing app
 And honestly, this is a much more useful way to think about AI than imagining machines suddenly becoming "smart."
 
 The AI is helping people notice something they might otherwise have missed.
-
-
 
 # Then there is quality control
 
@@ -178,8 +167,6 @@ Manufacturers still need proper testing, validation and procedures around the sy
 
 NIST lists defect detection and quality control among manufacturing applications for machine learning and computer vision.
 
-
-
 # What happens when AI meets robots?
 
 Robots aren't new in manufacturing.
@@ -210,8 +197,6 @@ They already do.
 
 The bigger question is how much intelligence can be added around them.
 
-
-
 # China, Japan, Germany, the US—and the rest of the world
 
 AI manufacturing isn't limited to one country.
@@ -231,8 +216,6 @@ Other manufacturing economies are also developing their own approaches, from hig
 The broader trend is easier to see than any individual country:
 
 Factories are becoming increasingly connected to software and data.
-
-
 
 # AI can also change how products are designed
 
@@ -259,8 +242,6 @@ A design needs to meet real-world requirements for strength, safety, cost, mater
 AI can expand the number of possibilities an engineer can investigate.
 
 It doesn't remove the responsibility for deciding which possibility should actually be used.
-
-
 
 # The supply chain is another huge piece of the puzzle
 
@@ -292,8 +273,6 @@ It is estimating what may happen based on available information.
 
 A sudden event can still make the prediction wrong.
 
-
-
 # What about energy?
 
 Factories use a lot of energy.
@@ -319,8 +298,6 @@ Maybe production can be scheduled differently.
 The basic idea is simple:
 
 Measure what is happening → find patterns → investigate → improve the process.
-
-
 
 # Digital twins: a virtual version of a real factory
 
@@ -349,8 +326,6 @@ NIST includes digital twins among the important technologies being developed for
 The attraction is obvious.
 
 Testing something digitally can sometimes be much cheaper and safer than experimenting directly on an expensive production line.
-
-
 
 # Here's the part people often get wrong about AI and factory workers
 
@@ -386,8 +361,6 @@ An operator might supervise a more automated production line.
 
 Exactly what happens will depend heavily on the industry, process and company.
 
-
-
 # The biggest problem may not be the AI itself
 
 Here's something that doesn't get enough attention.
@@ -416,8 +389,6 @@ The better question is:
 
 "Which manufacturing problem are we actually trying to solve?"
 
-
-
 # And then there is cybersecurity
 
 The smarter and more connected a factory becomes, the more important security becomes.
@@ -437,8 +408,6 @@ That's why cybersecurity has to be considered alongside AI adoption rather than 
 NIST's manufacturing cybersecurity work specifically focuses on protecting connected industrial environments and operational technology.
 
 A smart factory that isn't properly protected isn't really a successful smart factory.
-
-
 
 # So what does a future factory actually look like?
 
@@ -490,8 +459,6 @@ That doesn't sound as dramatic as "AI takes over the factory."
 
 But it could be much more useful.
 
-
-
 # The real change is happening quietly
 
 One thing I find interesting about AI in manufacturing is that much of it isn't visible to the customer.
@@ -509,8 +476,6 @@ And that's probably why the topic deserves more attention.
 AI isn't only changing what appears on our screens.
 
 It is increasingly becoming part of how physical things are designed, produced, inspected and moved around the world.
-
-
 
 # Where does this leave us?
 
@@ -540,8 +505,6 @@ And the most important part may not be the AI model.
 
 It may be the relationship between the model, the machines, the data and the people using it.
 
-
-
 # Final Thoughts
 
 AI in manufacturing isn't really about replacing a human with a robot.
@@ -567,7 +530,6 @@ The factories that benefit from AI won't necessarily be the ones with the most i
 They may be the ones that understand where AI is actually useful, where humans need to stay involved, and how to build reliable systems around the technology.
 
 And that is probably the most important part of the AI manufacturing story.
-
 
 ## Frequently Asked Questions
 
@@ -598,8 +560,6 @@ A digital twin is a digital representation of a physical machine, process or sys
 ### What are the biggest challenges of AI in manufacturing?
 
 Common challenges include poor-quality data, legacy equipment, integration problems, cost, cybersecurity, workforce skills and the need to validate AI systems before relying on their recommendations.
-
-
 
 ## Sources
 

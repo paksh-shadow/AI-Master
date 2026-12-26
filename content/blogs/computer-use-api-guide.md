@@ -31,7 +31,6 @@ Traditional automation (Selenium, Playwright) mein tumhe selectors likhne padte 
 
 Mera experience: First baar jab maine dekha ki AI ne khud se ek website pe navigate karke form fill kiya — honestly thoda unreal laga. Jaise koi insaan baitha ho computer pe.
 
-
 ## Setup kaise karoge — Docker se 2 minute mein
 
 Sabse easy tareeka — Anthropic ka official Docker container use karo. GitHub pe hai: anthropics/anthropic-quickstarts. Clone karo, build karo, run karo.
@@ -42,7 +41,6 @@ cd anthropic-quickstarts/computer-use-demo
 
 docker build -t computer-use-demo .
 docker run -p 8080:8080 -e ANTHROPIC_API_KEY=$ANTHROPIC_API_KEY computer-use-demo
-
 
 http://localhost:8080 kholo browser mein — live screen dikhega jahan AI mouse move kar rahi hai. Magic feel aayega pehli baar.
 
@@ -73,7 +71,6 @@ response = client.beta.messages.create(
 
 Bas itna. Baaki AI khud handle legi — kahan click karna hai, kya type karna hai.
 
-
 ## Asli maza: Real use cases jo maine try kiye
 
 Ab yahan se interesting part shuru hota hai. Demo se zyada important hai ki yeh real problems solve karta hai ya nahi.
@@ -88,8 +85,6 @@ Kya hua: AI ne khud se LinkedIn khola, search box dhundha, type kiya, pehli job 
 
 Sach bolun toh pehli baar jab maine dekha ki AI ne khud se "Easy Apply" button pe click kiya — mujhe thoda shock laga. Yeh kaam karta hai.
 
-
-
 ### 2. Twitter scraping — selectors ki zaroorat nahi
 
 Traditional scraping mein CSS selectors likhne padte hain. Twitter (X) change hui? Tumhari script toot gayi. Computer Use mein aisa nahi — AI dekh ke samajhti hai kya tweet hai, author kaun hai, kitne likes hain.
@@ -97,8 +92,6 @@ Traditional scraping mein CSS selectors likhne padte hain. Twitter (X) change hu
 Maine bola: "Twitter pe 'AI funding India' search karo, 20 tweets scroll karo, har tweet se author, text, date, likes, retweets nikaalo, CSV bana do."
 
 Result: CSV file mil gayi with proper data. Thoda slow tha (3-4 minute lage scroll karne mein), lekin kaam ho gaya. Screenshot based hai isliye — jo dikh raha hai wahi milega.
-
-
 
 ### 3. E2E testing — yeh toh game-changer hai testing ke liye
 
@@ -108,8 +101,6 @@ Computer Use ko bola: "meri site pe jao, signup karo random email se, email veri
 
 Yeh end-to-end test hai jo visual verification karta hai. Agar UI change hui toh AI adapt kar legi. Koi selector tootne ka issue nahi. Testing ke liye yeh seriously useful hai.
 
-
-
 ### 4. Purana internal portal — jahan koi API nahi hai
 
 Har company mein ek purana portal hota hai jo sirf IE mein chalta hai ya Java applet use karta hai. Koi API nahi, koi webhook nahi.
@@ -117,8 +108,6 @@ Har company mein ek purana portal hota hai jo sirf IE mein chalta hai ya Java ap
 Maine ek aise portal pe test kiya — expense report submit karna tha. AI ne login kiya, menu navigate kiya, form bhara, receipt upload kiya, submit kiya, confirmation number note kiya. Bina kisi API ke.
 
 Yeh legacy systems ke liye brilliant hai. Hospitals, government portals, bank internal tools — sab yahan use ho sakta hai.
-
-
 
 ## Ab aao baat karte hain — kya problem hai (honest talk)
 
@@ -132,8 +121,6 @@ Thoda fragile hai. Site change hui? Layout badla? AI ko "samajhne" mein waqt lag
 
 Captcha, 2FA, OTP — yeh sab abhi handle nahi karta properly. Banks, government sites, secure portals — wahan yeh abhi nahi chalega bina manual intervention ke.
 
-
-
 ## Production mein deploy karna ho toh
 
 Agar tum seriously build karna chahte ho, toh apne computer pe mat chalao. Cloud VM use karo.
@@ -141,7 +128,6 @@ Agar tum seriously build karna chahte ho, toh apne computer pe mat chalao. Cloud
 bash
 # Simple setup: Docker + VNC + FastAPI
 # Frontend (tumhara app) → API server → VM (browser + Xvfb)
-
 
 Best practices jo main follow karta hoon:
 
@@ -152,8 +138,6 @@ Ephemeral VMs use karo — har task ke baad VM destroy ho jaye. Koi saved cookie
 Rate limits pe dhyan do — Anthropic ka rate limit hai. Queue lagao, async processing karo.
 
 Aur sabse important — human-in-loop rakho critical tasks ke liye. OTP mangwao, confirmation mangwao. Blindly mat chhodo.
-
-
 
 ## Cost ka hisaab lagao
 
@@ -167,8 +151,6 @@ Browserbase ya aisa koi managed service: $100-500/month. Apna infra manage nahi 
 
 Typical task: $0.05 - $0.50. Agar tum daily 50 tasks chala rahe ho, toh mahine ka $150-$300 easily. Socho pehle — kya yeh worth hai tumhare use case ke liye?
 
-
-
 ## Kya seekhna chahiye abhi
 
 Agar tum try karna chahte ho, toh Docker container se shuru karo. Koi bhi simple task do — Google search, form fill, kuch bhi. Dekho AI kaise kaam karti hai.
@@ -176,8 +158,6 @@ Agar tum try karna chahte ho, toh Docker container se shuru karo. Koi bhi simple
 Phir Stagehand ya Browserbase try karo — yeh AI-native browser automation tools hain, plain Playwright se better. Stagehand open source hai, GitHub pe available hai.
 
 Aur agar tum serious ho — custom tool build karo apne use case ke liye. Apni website testing, apna data entry, apna scraping pipeline. General purpose se zyada specific use cases mein yeh shining hai.
-
-
 
 ## Aakhir mein — meri honest salah
 
@@ -188,7 +168,5 @@ Prototype, experiment, seekho — yeh karo. 6 mahine mein yeh bahut improve hoga
 Maine dekha hai log isko overhype kar rahe hain — "AI ne mera poora kaam automate kar diya". Sach yeh hai — kuch kaam kar gaya, kuch nahi. Expectations realistic rakho.
 
 Tumne try kiya kya? Kya issue aaya? Comments mein batao — main reply karunga. Aur agar kisi specific use case pe blog chahiye (IRCTC, GST filing, kuch bhi), toh naam bata do — agla post usi pe likhunga.
-
-
 
 Cover image chahiye toh computer-use-cover.png bana ke public/blogs/ mein daal do. Warna gradient placeholder dikhega — koi problem nahi.

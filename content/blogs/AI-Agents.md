@@ -1,6 +1,6 @@
 ---
 title: "AI Agents Kya Hote Hain — Beginners Ke Liye Poori Guide 2026"
-category: "Education"
+category: "AI Agents"
 date: "2026-09-02"
 readTime: "8 min"
 author: "Velqor"

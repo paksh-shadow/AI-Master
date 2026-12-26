@@ -1,7 +1,6 @@
-// app/api/posts/route.js
-import { getAllPosts } from "@/lib/posts";
+import { getPostSummaries } from "@/lib/posts";
 
 export async function GET() {
-  const posts = getAllPosts();
+  const posts = getPostSummaries();
   return Response.json(posts);
 }

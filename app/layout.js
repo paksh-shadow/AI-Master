@@ -1,72 +1,84 @@
-import { Analytics } from '@vercel/analytics/react';
-import Script from 'next/script';
+import "./globals.css";
+import { Syne, Outfit } from "next/font/google";
+import { Analytics } from "@vercel/analytics/react";
+import Script from "next/script";
+import { siteConfig } from "@/lib/site";
 
-// Dynamic metadata for all routes - handles both post pages and blog listing
-export async function generateMetadata({
-  params,
-}) {
-  // Blog post page
-  if (params?.slug) {
-    const { getPostBySlug } = await import('@/lib/posts');
-    const post = getPostBySlug(params.slug);
+const syne = Syne({
+  subsets: ["latin"],
+  weight: ["600", "700", "800"],
+  variable: "--font-syne",
+  display: "swap",
+});
 
-    if (post) {
-      const cs = {
-        "AI Tools":   { accent: "#f97316", bg: "rgba(249,115,22,0.12)" },
-        Tutorials:    { accent: "#22d3ee", bg: "rgba(34,211,238,0.12)" },
-        "AI Agents":  { accent: "#f472b6", bg: "rgba(244,114,182,0.12)" },
-        "Cyber Security": { accent: "#e11d48", bg: "rgba(225,29,72,0.12)" },
-        "Deep Dive":    { accent: "#a78bfa", bg: "rgba(167,139,250,0.12)" },
-        "AI Business":{ accent: "#f97316", bg: "rgba(249,115,22,0.12)" },
-        Education:    { accent: "#34d399", bg: "rgba(52,211,153,0.12)" },
-      }[post.category] || { accent: "#f97316", bg: "rgba(249,115,22,0.12)" };
+const outfit = Outfit({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-outfit",
+  display: "swap",
+});
 
-      return {
-        title: `${post.title} | AI MASTER`,
-        description: post.excerpt || (post.content ? post.content.substring(0, 200) : ""),
-        openGraph: {
-          title: post.title,
-          description: post.excerpt || (post.content ? post.content.substring(0, 200) : ""),
-          url: `https://aimasterblog.in/blog/${post.slug}`,
-          images: post.cover && post.cover.includes('.') ? [`https://aimasterblog.in/blogs/${post.cover}`] : undefined,
-        },
-        twitter: {
-          card: "summary_large_image",
-          title: post.title,
-          description: post.excerpt || (post.content ? post.content.substring(0, 200) : ""),
-          image: post.cover && post.cover.includes('.') ? `https://aimasterblog.in/blogs/${post.cover}` : undefined,
-        },
-      };
-    }
-  }
-
-  // Blog listing page (homepage and /blog)
-  return {
-    title: "AI MASTER - Blog",
-    description: "Latest AI tools, tutorials, and guides — read articles on AI Master Blog",
-    openGraph: {
-      title: "AI Master - Blog",
-      description: "Latest AI tools, tutorials, and guides — read articles on AI Master Blog",
-      url: "https://aimasterblog.in/blog",
+export const metadata = {
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: `${siteConfig.name} — Practical AI Guides & Tutorials in Hinglish`,
+    template: `%s | ${siteConfig.name}`,
+  },
+  description: siteConfig.description,
+  keywords: siteConfig.keywords,
+  authors: [{ name: siteConfig.author, url: `${siteConfig.url}/about` }],
+  creator: siteConfig.name,
+  publisher: siteConfig.name,
+  alternates: {
+    canonical: "/",
+    types: {
+      "application/rss+xml": [
+        { url: "/feed.xml", title: `${siteConfig.name} RSS Feed` },
+      ],
     },
-    twitter: {
-      card: "summary_large_image",
-      title: "AI Master - Blog",
-      description: "Latest AI tools, tutorials, and guides — read articles on AI Master Blog",
-    },
-  };
-}
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    title: `${siteConfig.name} — Practical AI Guides & Tutorials in Hinglish`,
+    description: siteConfig.description,
+    images: [
+      {
+        url: siteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: siteConfig.name,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteConfig.name} — Practical AI Guides & Tutorials in Hinglish`,
+    description: siteConfig.description,
+    creator: siteConfig.twitter,
+    images: [siteConfig.ogImage],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  verification: {
+    google: "n5mvpFVWwTDSVwOa1opgQ9f6yqtp4sCKYbhmUweGgpQ",
+  },
+};
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <head>
-        <meta name="google-site-verification" content="n5mvpFVWwTDSVwOa1opgQ9f6yqtp4sCKYbhmUweGgpQ" />
+    <html lang="en" className={`${syne.variable} ${outfit.variable}`}>
+      <body>
+        {children}
+        <Analytics />
         <Script
-          src="/nap5k-script.js"
+          src="https://www.googletagmanager.com/gtag/js?id=G-Y9XB5WXDL2"
           strategy="afterInteractive"
         />
-        <Script async src="https://www.googletagmanager.com/gtag/js?id=G-Y9XB5WXDL2" strategy="afterInteractive" />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
@@ -75,22 +87,12 @@ export default function RootLayout({ children }) {
             gtag('config', 'G-Y9XB5WXDL2');
           `}
         </Script>
-        {process.env.NEXT_PUBLIC_ENABLE_EZOIC === 'true' && (
+        {process.env.NEXT_PUBLIC_ENABLE_EZOIC === "true" && (
           <Script
             src="//www.ezojs.com/ezoic/sa.min.js"
             strategy="afterInteractive"
           />
         )}
-        {/* BIEA Verification Script */}
-        <Script
-          data-cfasync="false"
-          src="https://bicea.org/14/6c62a656e483fbfc354c4d4bc6d44329"
-          strategy="afterInteractive"
-        />
-      </head>
-      <body>
-        {children}
-        <Analytics />
       </body>
     </html>
   );

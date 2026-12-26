@@ -426,8 +426,6 @@ Agar aap shuru karna chahte hain, toh yeh steps follow karein:
 
 ---
 
-*Yeh post Edge AI aur Local LLMs par based hai, likhi gayi hai AdSense guidelines ke according, aur human-like format mein. Apne niche ke according ismein adjustments kar sakte hain.*
-
 Key points samjhne ke liye yaad rakhein:
 - Edge AI = Local processing, koi internet needed nahi
 - 7B-8B models best balance hain power aur size beech
@@ -440,5 +438,3 @@ Key points samjhne ke liye yaad rakhein:
 *Is post ko share karein jo logon ko Edge AI samajhne mein madad karein. Logo ko jankari dene se har koi offline AI use kar sake aur apni privacy safe rakhe.*
 
 *Achha lage ya koi confusion ho toh niche comment karein. Main help karungi ki aap kaise local AI set up karein!*
-
----

@@ -1,6 +1,6 @@
 ---
 title: "BRICS Summit 2026 Mein AI Ka Role — India Kya Plan Kar Raha Hai Duniya Ke Saamne?"
-category: "Industry"
+category: "Deep Dive"
 date: "2026-09-11"
 readTime: "8 min"
 author: "Velqor"
