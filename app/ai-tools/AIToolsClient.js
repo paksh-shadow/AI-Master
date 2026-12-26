@@ -13,14 +13,25 @@ const toolCategories = [
   "Productivity",
 ];
 
+const roleOptions = [
+  "All Roles",
+  "Freelancer",
+  "Student / Fresher",
+  "Developer",
+  "Small Business",
+  "Content Creator",
+  "Non-Tech",
+];
+
 const tools = [
   {
     name: "ChatGPT",
     emoji: "💬",
     category: "Writing",
     pricingType: "freemium",
+    roles: ["Freelancer", "Student / Fresher", "Developer", "Small Business", "Content Creator", "Non-Tech"],
     description:
-      "OpenAI's powerful conversational AI for writing, coding, analysis, and much more.",
+      "OpenAI ka all-rounder AI assistant — emails, summaries, coding help, aur Hinglish brainstorming ke liye.",
     url: "https://chat.openai.com",
     tags: ["Writing", "Coding", "Analysis"],
     accent: "#10b981",
@@ -30,8 +41,9 @@ const tools = [
     emoji: "🧠",
     category: "Writing",
     pricingType: "freemium",
+    roles: ["Freelancer", "Developer", "Non-Tech", "Student / Fresher"],
     description:
-      "Anthropic's AI assistant — best for long documents, nuanced reasoning, and coding.",
+      "Anthropic ka AI assistant — lambe PDFs, structured writing, aur deep coding tasks ke liye top choice.",
     url: "https://claude.ai",
     tags: ["Writing", "Analysis", "Coding"],
     accent: "#f97316",
@@ -41,8 +53,9 @@ const tools = [
     emoji: "✨",
     category: "Writing",
     pricingType: "freemium",
+    roles: ["Student / Fresher", "Small Business", "Non-Tech", "Content Creator"],
     description:
-      "Google's multimodal AI — works with text, images, and integrates with Google Workspace.",
+      "Google ka multimodal AI — Docs, Gmail, research aur Hindi-English live workflows ke liye best.",
     url: "https://gemini.google.com",
     tags: ["Writing", "Search", "Multimodal"],
     accent: "#3b82f6",
@@ -52,8 +65,9 @@ const tools = [
     emoji: "🎨",
     category: "Image",
     pricingType: "paid",
+    roles: ["Content Creator", "Freelancer", "Small Business"],
     description:
-      "The gold standard for AI art generation. Produces stunning, photorealistic images from text.",
+      "High-quality AI artwork aur campaign visuals generate karne ke liye popular creative tool.",
     url: "https://midjourney.com",
     tags: ["Art", "Design", "Creative"],
     accent: "#a78bfa",
@@ -63,8 +77,9 @@ const tools = [
     emoji: "🖼️",
     category: "Image",
     pricingType: "freemium",
+    roles: ["Content Creator", "Small Business", "Student / Fresher"],
     description:
-      "OpenAI's image generator built into ChatGPT. Great for precise instruction-following.",
+      "Simple prompts se illustrations aur social media visuals banane ke liye easy-to-use image generator.",
     url: "https://openai.com/dall-e-3",
     tags: ["Image", "Design", "Creative"],
     accent: "#ec4899",
@@ -74,8 +89,9 @@ const tools = [
     emoji: "🔥",
     category: "Image",
     pricingType: "freemium",
+    roles: ["Freelancer", "Content Creator", "Small Business"],
     description:
-      "Safe for commercial use — trained on licensed content and integrated with Photoshop.",
+      "Commercial-friendly AI image tool jo Photoshop aur Adobe Creative Cloud ke saath integrate hota hai.",
     url: "https://firefly.adobe.com",
     tags: ["Image", "Design", "Commercial"],
     accent: "#f59e0b",
@@ -85,8 +101,9 @@ const tools = [
     emoji: "⚡",
     category: "Coding",
     pricingType: "freemium",
+    roles: ["Developer", "Freelancer", "Student / Fresher"],
     description:
-      "AI-powered code editor built on VS Code. Write, debug, and refactor code with AI chat.",
+      "AI-powered code editor (VS Code based) — vibe coding, debugging, aur fast feature shipping ke liye.",
     url: "https://cursor.sh",
     tags: ["Coding", "VSCode", "Productivity"],
     accent: "#22d3ee",
@@ -96,8 +113,9 @@ const tools = [
     emoji: "🐙",
     category: "Coding",
     pricingType: "freemium",
+    roles: ["Developer", "Student / Fresher"],
     description:
-      "AI pair programmer that suggests code completions and edits directly in your editor.",
+      "Editor ke andar direct code suggestions, tests, aur pull-request assistance dene wala AI pair programmer.",
     url: "https://github.com/features/copilot",
     tags: ["Coding", "Autocomplete", "GitHub"],
     accent: "#6366f1",
@@ -107,8 +125,9 @@ const tools = [
     emoji: "🔍",
     category: "Search",
     pricingType: "freemium",
+    roles: ["Student / Fresher", "Non-Tech", "Freelancer", "Small Business"],
     description:
-      "AI-powered search engine that gives sourced, summarized answers in real-time.",
+      "AI search engine jo real-time citations aur sources ke saath clean summarized answers deta hai.",
     url: "https://perplexity.ai",
     tags: ["Search", "Research", "Real-time"],
     accent: "#14b8a6",
@@ -118,8 +137,9 @@ const tools = [
     emoji: "🎙️",
     category: "Voice",
     pricingType: "freemium",
+    roles: ["Content Creator", "Freelancer", "Small Business"],
     description:
-      "Ultra-realistic AI voice cloning and text-to-speech used by creators worldwide.",
+      "YouTube Shorts, Reels, aur podcasts ke liye natural-sounding AI voiceover aur text-to-speech tool.",
     url: "https://elevenlabs.io",
     tags: ["Voice", "TTS", "Podcast"],
     accent: "#f43f5e",
@@ -129,8 +149,9 @@ const tools = [
     emoji: "🎬",
     category: "Video",
     pricingType: "freemium",
+    roles: ["Content Creator", "Freelancer"],
     description:
-      "AI video generation and editing — create cinematic videos from text or images.",
+      "Text ya image se cinematic AI video clips aur smart editing workflows banane ke liye.",
     url: "https://runwayml.com",
     tags: ["Video", "Creative", "Editing"],
     accent: "#8b5cf6",
@@ -140,8 +161,9 @@ const tools = [
     emoji: "📝",
     category: "Productivity",
     pricingType: "paid",
+    roles: ["Freelancer", "Small Business", "Developer", "Student / Fresher"],
     description:
-      "AI built into Notion for writing, summarizing, brainstorming, and organizing notes.",
+      "Notes, client wikis, project trackers aur meeting docs ko summarize aur organize karne ke liye.",
     url: "https://notion.so/product/ai",
     tags: ["Notes", "Writing", "Productivity"],
     accent: "#94a3b8",
@@ -151,8 +173,9 @@ const tools = [
     emoji: "🔤",
     category: "Image",
     pricingType: "freemium",
+    roles: ["Content Creator", "Small Business", "Freelancer"],
     description:
-      "Best AI tool for generating accurate text within images — great for thumbnails and posters.",
+      "Thumbnails, posters, aur social graphics me crisp readable text ke saath AI images banane ke liye.",
     url: "https://ideogram.ai",
     tags: ["Image", "Text-in-image", "Design"],
     accent: "#fb923c",
@@ -162,8 +185,9 @@ const tools = [
     emoji: "🦦",
     category: "Productivity",
     pricingType: "freemium",
+    roles: ["Freelancer", "Small Business", "Non-Tech"],
     description:
-      "AI meeting transcription and summary tool. Auto-generates action items from calls.",
+      "Calls aur meetings ki auto transcription, summary, aur action-items list banane wala tool.",
     url: "https://otter.ai",
     tags: ["Meetings", "Transcription", "Notes"],
     accent: "#34d399",
@@ -173,8 +197,9 @@ const tools = [
     emoji: "🎥",
     category: "Video",
     pricingType: "freemium",
+    roles: ["Content Creator", "Freelancer"],
     description:
-      "Cinematic AI video with realistic motion. Dream Machine makes video creation fast.",
+      "Realistic motion wale short AI videos aur product visuals tezi se create karne ke liye.",
     url: "https://lumalabs.ai",
     tags: ["Video", "3D", "Creative"],
     accent: "#e879f9",
@@ -183,31 +208,86 @@ const tools = [
 
 export default function AIToolsClient() {
   const [activeCategory, setActiveCategory] = useState("All");
+  const [activeRole, setActiveRole] = useState("All Roles");
   const [search, setSearch] = useState("");
   const [pricingFilter, setPricingFilter] = useState("All");
 
   const filtered = tools.filter((t) => {
     const matchCat = activeCategory === "All" || t.category === activeCategory;
+    const matchRole = activeRole === "All Roles" || t.roles.includes(activeRole);
     const q = search.trim().toLowerCase();
     const matchSearch =
       !q ||
       t.name.toLowerCase().includes(q) ||
       t.description.toLowerCase().includes(q) ||
-      t.tags.some((tag) => tag.toLowerCase().includes(q));
+      t.tags.some((tag) => tag.toLowerCase().includes(q)) ||
+      t.roles.some((role) => role.toLowerCase().includes(q));
     const matchPricing =
       pricingFilter === "All" ||
       (pricingFilter === "Free" && t.pricingType === "freemium") ||
       (pricingFilter === "Paid" && t.pricingType === "paid");
-    return matchCat && matchSearch && matchPricing;
+    return matchCat && matchRole && matchSearch && matchPricing;
   });
 
   return (
     <>
+      {/* Role Selector (Indian Job Roles) */}
       <div
         style={{
           maxWidth: "1140px",
           margin: "0 auto",
           padding: "0 1.25rem 1.25rem",
+        }}
+      >
+        <div
+          style={{
+            color: "#fb923c",
+            fontFamily: "var(--font-display)",
+            fontSize: "0.74rem",
+            fontWeight: 700,
+            textTransform: "uppercase",
+            letterSpacing: "0.08em",
+            marginBottom: "0.6rem",
+          }}
+        >
+          Apna Role Chuno
+        </div>
+        <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
+          {roleOptions.map((role) => (
+            <button
+              key={role}
+              type="button"
+              className="cpill"
+              onClick={() => setActiveRole(role)}
+              style={{
+                padding: "0.48rem 1rem",
+                borderRadius: "10px",
+                background:
+                  activeRole === role
+                    ? "rgba(249,115,22,0.2)"
+                    : "rgba(255,255,255,0.03)",
+                color: activeRole === role ? "#fb923c" : "#cbd5e1",
+                borderColor:
+                  activeRole === role
+                    ? "#f97316"
+                    : "rgba(255,255,255,0.1)",
+                fontFamily: "var(--font-display)",
+                fontSize: "0.8rem",
+                fontWeight: 700,
+              }}
+            >
+              {role}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* Search + Pricing */}
+      <div
+        style={{
+          maxWidth: "1140px",
+          margin: "0 auto",
+          padding: "0 1.25rem 1rem",
           display: "flex",
           flexWrap: "wrap",
           gap: "0.85rem",
@@ -217,7 +297,7 @@ export default function AIToolsClient() {
         <input
           type="search"
           aria-label="Search AI tools"
-          placeholder="Search tools (e.g. coding, image, voice)..."
+          placeholder="Search tools (e.g. coding, image, voice, student)..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           style={{
@@ -262,6 +342,7 @@ export default function AIToolsClient() {
         </div>
       </div>
 
+      {/* Category Pills */}
       <div
         style={{
           maxWidth: "1140px",
@@ -313,7 +394,7 @@ export default function AIToolsClient() {
               color: "#94a3b8",
             }}
           >
-            No tools found. Try a different search or filter.
+            No tools found for this role/filter. Try clearing one filter.
           </div>
         ) : (
           filtered.map((tool) => (
@@ -395,7 +476,7 @@ export default function AIToolsClient() {
                   flex: 1,
                   display: "flex",
                   flexDirection: "column",
-                  gap: "1rem",
+                  gap: "0.9rem",
                 }}
               >
                 <p
@@ -408,19 +489,20 @@ export default function AIToolsClient() {
                 >
                   {tool.description}
                 </p>
-                <div style={{ display: "flex", gap: "0.4rem", flexWrap: "wrap" }}>
-                  {tool.tags.map((tag) => (
+                <div style={{ display: "flex", gap: "0.35rem", flexWrap: "wrap" }}>
+                  {tool.roles.slice(0, 3).map((r) => (
                     <span
-                      key={tag}
+                      key={r}
                       style={{
-                        padding: "0.18rem 0.6rem",
+                        padding: "0.18rem 0.55rem",
                         borderRadius: "6px",
-                        background: "rgba(255,255,255,0.05)",
-                        color: "#94a3b8",
-                        fontSize: "0.74rem",
+                        background: "rgba(249,115,22,0.1)",
+                        color: "#fb923c",
+                        fontSize: "0.7rem",
+                        fontWeight: 600,
                       }}
                     >
-                      #{tag}
+                      {r}
                     </span>
                   ))}
                 </div>
@@ -473,11 +555,11 @@ export default function AIToolsClient() {
         >
           {[
             { num: `${tools.length}`, label: "Curated Tools" },
+            { num: `${roleOptions.length - 1}`, label: "Job Roles" },
             {
               num: `${tools.filter((t) => t.pricingType === "freemium").length}`,
               label: "Free / Freemium",
             },
-            { num: `${toolCategories.length - 1}`, label: "Categories" },
             { num: "2026", label: "Updated" },
           ].map((stat) => (
             <div key={stat.label} style={{ textAlign: "center" }}>

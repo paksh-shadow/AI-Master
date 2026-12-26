@@ -130,4 +130,10 @@ Haan. Khaskar **Gemini 4 Live Translate** me English–Hindi live translation ki
 
 ---
 
-**Sources:** Official announcements and documentation from OpenAI, Google, Anthropic, PIB India (BHASHINI), aur December 2026 industry coverage. Pricing aur model availability time ke saath change ho sakti hai — API ya subscription lene se pehle official site par zaroor verify karein.
+**Official Sources:**
+- [OpenAI Announcements & Models](https://openai.com/news/)
+- [Anthropic News & Claude Updates](https://www.anthropic.com/news)
+- [Google Blog — Gemini & Live Translate](https://blog.google/products/gemini/)
+- [PIB India — Digital India BHASHINI](https://www.pib.gov.in/)
+
+*Pricing aur model availability time ke saath change ho sakti hai — API ya subscription lene se pehle official site par zaroor verify karein.*

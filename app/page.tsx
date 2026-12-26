@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import NewsletterBox from "@/components/NewsletterBox";
 import BlogCategoryFilter from "@/app/blog/BlogCategoryFilter";
 import { getPostSummaries } from "@/lib/posts";
 import { siteConfig } from "@/lib/site";
@@ -181,6 +182,10 @@ export default function HomePage() {
         </section>
 
         <BlogCategoryFilter initialPosts={posts} showFeatured />
+
+        <div style={{ padding: "0 1.25rem" }}>
+          <NewsletterBox />
+        </div>
       </main>
 
       <Footer />

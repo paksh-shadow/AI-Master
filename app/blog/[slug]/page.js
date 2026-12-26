@@ -6,6 +6,7 @@ import { remark } from "remark";
 import html from "remark-html";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import NewsletterBox from "@/components/NewsletterBox";
 import { getAllSlugs, getPostBySlug, getPostSummaries } from "@/lib/posts";
 import { siteConfig, CATEGORY_STYLES } from "@/lib/site";
 
@@ -345,8 +346,8 @@ export default async function BlogPostPage({ params }) {
               marginTop: "2.5rem",
               padding: "1.5rem",
               borderRadius: "16px",
-              background: "rgba(249,115,22,0.07)",
-              border: "1px solid rgba(249,115,22,0.22)",
+              background: "rgba(255,255,255,0.03)",
+              border: "1px solid rgba(249,115,22,0.28)",
               display: "flex",
               flexWrap: "wrap",
               justifyContent: "space-between",
@@ -354,31 +355,56 @@ export default async function BlogPostPage({ params }) {
               gap: "1rem",
             }}
           >
-            <div>
+            <div style={{ maxWidth: "460px" }}>
               <div
                 style={{
                   fontFamily: "var(--font-display)",
                   fontWeight: 700,
                   fontSize: "1rem",
                   color: "#fff",
-                  marginBottom: "0.25rem",
+                  marginBottom: "0.3rem",
                 }}
               >
                 Written by {post.author}
               </div>
-              <div style={{ color: "#cbd5e1", fontSize: "0.88rem" }}>
+              <div style={{ color: "#cbd5e1", fontSize: "0.88rem", lineHeight: 1.6 }}>
                 Practical AI guides & workflows for Indian professionals at{" "}
-                {siteConfig.name}.
+                {siteConfig.name}. Free tools explore karne ke liye{" "}
+                <Link href="/ai-tools" style={{ color: "#fb923c", textDecoration: "underline" }}>
+                  AI Tools Directory
+                </Link>{" "}
+                dekho.
               </div>
             </div>
-            <Link
-              href="/blog"
-              className="read-arrow"
-              style={{ padding: "0.6rem 1.2rem", fontSize: "0.84rem" }}
-            >
-              ← All Articles
-            </Link>
+            <div style={{ display: "flex", gap: "0.65rem", flexWrap: "wrap" }}>
+              {relatedPosts[0] && (
+                <Link
+                  href={`/blog/${relatedPosts[0].slug}`}
+                  style={{
+                    background: "#f97316",
+                    color: "#fff",
+                    padding: "0.6rem 1.15rem",
+                    borderRadius: "8px",
+                    fontFamily: "var(--font-display)",
+                    fontWeight: 700,
+                    fontSize: "0.82rem",
+                    textDecoration: "none",
+                  }}
+                >
+                  Next Guide →
+                </Link>
+              )}
+              <Link
+                href="/blog"
+                className="read-arrow"
+                style={{ padding: "0.6rem 1.15rem", fontSize: "0.82rem" }}
+              >
+                All Articles
+              </Link>
+            </div>
           </div>
+
+          <NewsletterBox compact />
         </article>
 
         {relatedPosts.length > 0 && (
