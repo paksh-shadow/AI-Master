@@ -1,0 +1,52 @@
+{
+  "id": "dec-27-mcp-english",
+  "title": "Model Context Protocol (MCP) Explained: How to Connect AI Agents to Real Tools in 2027",
+  "url": "https://www.aimasterblog.in/blog/model-context-protocol-mcp-explained-2027",
+  "facebook": {
+    "enabled": true,
+    "localFile": "public/social/model-context-protocol-mcp-explained-2027/fb-post.jpg",
+    "imageUrl": "https://www.aimasterblog.in/social/model-context-protocol-mcp-explained-2027/fb-post.jpg",
+    "link": "https://www.aimasterblog.in/blog/model-context-protocol-mcp-explained-2027",
+    "caption": "Stop writing 50 custom connectors for every AI model and internal tool. 🔌\n\nModel Context Protocol (MCP) acts like \"USB-C for AI\" — build one server and plug it into Cursor, Claude Code, VS Code, or any compatible AI host.\n\nIn our new global English guide:\n• How Hosts, Clients & Servers work (JSON-RPC 2.0)\n• The 3 primitives: Resources, Tools & Prompts\n• stdio vs Streamable HTTP (local dev vs cloud scale)\n• Working 5-minute FastMCP Python server + Cursor/Claude config\n• 5 non-negotiable security guardrails before shipping to prod\n\nRead the full guide (plus free 1-page AI Starter Kit PDF):\nhttps://www.aimasterblog.in/blog/model-context-protocol-mcp-explained-2027\n\n#MCP #AIAgents #AIEngineering #Developers #FastMCP #ClaudeCode #CursorAI #AIMaster"
+  },
+  "instagram": {
+    "enabled": true,
+    "singlePost": {
+      "enabled": true,
+      "localFile": "public/social/model-context-protocol-mcp-explained-2027/ig-single-post.jpg",
+      "imageUrl": "https://www.aimasterblog.in/social/model-context-protocol-mcp-explained-2027/ig-single-post.jpg",
+      "caption": "What is MCP — the \"USB-C for AI\"? 🔌\n\nInstead of building brittle N×M glue code for every AI model and tool, Model Context Protocol standardizes 3 clean primitives:\n• Resources — Read-only context (files, DB schemas, docs)\n• Tools — Executable actions (SQL queries, API calls, tickets)\n• Prompts — Reusable team workflow templates\n\nRead the full English guide + copy-paste FastMCP Python server at aimasterblog.in (link in bio)!\n\nSave this for your next AI build. 🔖\n\n#MCP #ModelContextProtocol #AIAgents #Developers #AICoding #FastMCP #AIMaster"
+    },
+    "localFiles": [
+      "public/social/model-context-protocol-mcp-explained-2027/ig-slide-1.jpg",
+      "public/social/model-context-protocol-mcp-explained-2027/ig-slide-2.jpg",
+      "public/social/model-context-protocol-mcp-explained-2027/ig-slide-3.jpg",
+      "public/social/model-context-protocol-mcp-explained-2027/ig-slide-4.jpg"
+    ],
+    "imageUrls": [
+      "https://www.aimasterblog.in/social/model-context-protocol-mcp-explained-2027/ig-slide-1.jpg",
+      "https://www.aimasterblog.in/social/model-context-protocol-mcp-explained-2027/ig-slide-2.jpg",
+      "https://www.aimasterblog.in/social/model-context-protocol-mcp-explained-2027/ig-slide-3.jpg",
+      "https://www.aimasterblog.in/social/model-context-protocol-mcp-explained-2027/ig-slide-4.jpg"
+    ],
+    "caption": "Swipe → Stop writing 50 custom AI connectors. Learn Model Context Protocol (MCP) in 4 slides! 🔌\n\nSlide 1: N×M chaos vs 1 open standard (Host → Client → Server)\nSlide 2: Resources, Tools & Prompts explained simply\nSlide 3: stdio vs Streamable HTTP (local vs cloud scale)\nSlide 4: 5 security rules before shipping MCP to production\n\nFull English guide + working FastMCP Python code + Cursor/Claude config: aimasterblog.in (link in bio)\n\nSave & share with a developer building AI agents! ⚡\n\n#MCP #AIAgents #AIEngineering #Developers #ClaudeCode #Cursor #FastMCP #AIMaster"
+  },
+  "pinterest": {
+    "enabled": true,
+    "localFile": "public/social/model-context-protocol-mcp-explained-2027/pin-main.jpg",
+    "imageUrl": "https://www.aimasterblog.in/social/model-context-protocol-mcp-explained-2027/pin-main.jpg",
+    "link": "https://www.aimasterblog.in/blog/model-context-protocol-mcp-explained-2027",
+    "board": "AI Master Blog",
+    "title": "Model Context Protocol (MCP) Explained — 2027 AI Agent Cheat Sheet",
+    "description": "Clean visual guide to Model Context Protocol (MCP): the 'USB-C for AI' connecting Claude Code, Cursor, and custom AI agents to databases, APIs, and local files. Covers Resources, Tools, Prompts, stdio vs Streamable HTTP, working FastMCP Python server code, and a 5-point production security checklist."
+  },
+  "youtube": {
+    "enabled": true,
+    "videoFile": "public/social/model-context-protocol-mcp-explained-2027/mcp-explained-2027-short.mp4",
+    "title": "What Is MCP? The 'USB-C for AI' Explained in 45 Seconds! #Shorts",
+    "description": "Stop writing 50 custom connectors for every AI model and internal tool! Learn how Model Context Protocol (MCP) connects AI agents to databases, APIs, and files using Resources, Tools, Prompts, stdio, and Streamable HTTP.\n\nRead the full FastMCP Python Guide & Security Checklist:\nhttps://www.aimasterblog.in/blog/model-context-protocol-mcp-explained-2027\n\nFree 1-Page AI Starter Kit PDF:\nhttps://www.aimasterblog.in/#newsletter\n\n1,000 AI Prompts Playbook (2027 Edition):\nhttps://www.aimasterblog.in/prompts\n\n#MCP #AIAgents #ModelContextProtocol #FastMCP #Developers #ClaudeCode #Shorts",
+    "tags": ["Model Context Protocol", "MCP explained", "AI Agents 2027", "FastMCP", "Cursor AI", "Claude Code", "AI Engineering", "Shorts"],
+    "categoryId": "28",
+    "privacyStatus": "private"
+  }
+}
