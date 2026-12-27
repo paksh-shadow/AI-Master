@@ -8,10 +8,10 @@ import LogoMark from "./LogoMark";
 
 const NAV_ITEMS = [
   { label: "Home", href: "/" },
+  { label: "Start Here", href: "/start-here" },
   { label: "Blogs", href: "/blog" },
   { label: "AI Tools", href: "/ai-tools" },
   { label: "1000 Prompts", href: "/prompts" },
-  { label: "Links", href: "/links" },
   { label: "About Us", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];

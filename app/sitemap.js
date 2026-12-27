@@ -7,6 +7,7 @@ export default function sitemap() {
 
   const staticRoutes = [
     { path: "", priority: 1.0, changeFrequency: "daily" },
+    { path: "/start-here", priority: 0.9, changeFrequency: "weekly" },
     { path: "/blog", priority: 0.9, changeFrequency: "daily" },
     { path: "/prompts", priority: 0.9, changeFrequency: "weekly" },
     { path: "/ai-tools", priority: 0.8, changeFrequency: "weekly" },

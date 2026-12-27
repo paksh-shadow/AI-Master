@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { AFFILIATE_TOOLS } from "@/lib/affiliates";
 
 const toolCategories = [
   "All",
@@ -140,7 +142,8 @@ const tools = [
     roles: ["Content Creator", "Freelancer", "Small Business"],
     description:
       "YouTube Shorts, Reels, aur podcasts ke liye natural-sounding AI voiceover aur text-to-speech tool.",
-    url: "https://elevenlabs.io",
+    url: AFFILIATE_TOOLS.elevenlabs.url,
+    isAffiliate: AFFILIATE_TOOLS.elevenlabs.isAffiliate,
     tags: ["Voice", "TTS", "Podcast"],
     accent: "#f43f5e",
   },
@@ -164,7 +167,8 @@ const tools = [
     roles: ["Freelancer", "Small Business", "Developer", "Student / Fresher"],
     description:
       "Notes, client wikis, project trackers aur meeting docs ko summarize aur organize karne ke liye.",
-    url: "https://notion.so/product/ai",
+    url: AFFILIATE_TOOLS.notion.url,
+    isAffiliate: AFFILIATE_TOOLS.notion.isAffiliate,
     tags: ["Notes", "Writing", "Productivity"],
     accent: "#94a3b8",
   },
@@ -203,6 +207,45 @@ const tools = [
     url: "https://lumalabs.ai",
     tags: ["Video", "3D", "Creative"],
     accent: "#e879f9",
+  },
+  {
+    name: "Canva",
+    emoji: "🧩",
+    category: "Image",
+    pricingType: "freemium",
+    roles: ["Student / Fresher", "Freelancer", "Small Business", "Content Creator", "Non-Tech"],
+    description:
+      "ATS resumes, Instagram carousels, posters, aur AI Magic Studio templates ke liye beginner-friendly design tool.",
+    url: AFFILIATE_TOOLS.canva.url,
+    isAffiliate: AFFILIATE_TOOLS.canva.isAffiliate,
+    tags: ["Design", "Templates", "Resume"],
+    accent: "#06b6d4",
+  },
+  {
+    name: "Hostinger",
+    emoji: "🌐",
+    category: "Productivity",
+    pricingType: "paid",
+    roles: ["Small Business", "Freelancer", "Developer", "Content Creator"],
+    description:
+      "Indian creators aur businesses ke liye fast web hosting, AI website builder, aur custom business email setup.",
+    url: AFFILIATE_TOOLS.hostinger.url,
+    isAffiliate: AFFILIATE_TOOLS.hostinger.isAffiliate,
+    tags: ["Hosting", "Website", "India"],
+    accent: "#8b5cf6",
+  },
+  {
+    name: "Make.com",
+    emoji: "⚙️",
+    category: "Productivity",
+    pricingType: "freemium",
+    roles: ["Small Business", "Freelancer", "Developer"],
+    description:
+      "No-code automation hub — leads, WhatsApp/Sheets, Gmail aur AI APIs ko bina heavy code ke connect karo.",
+    url: AFFILIATE_TOOLS.make.url,
+    isAffiliate: AFFILIATE_TOOLS.make.isAffiliate,
+    tags: ["Automation", "No-Code", "Workflows"],
+    accent: "#d946ef",
   },
 ];
 
@@ -509,7 +552,11 @@ export default function AIToolsClient() {
                 <a
                   href={tool.url}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel={
+                    tool.isAffiliate
+                      ? "sponsored nofollow noopener noreferrer"
+                      : "noopener noreferrer"
+                  }
                   style={{
                     display: "flex",
                     alignItems: "center",
@@ -534,6 +581,23 @@ export default function AIToolsClient() {
           ))
         )}
       </section>
+
+      <div
+        style={{
+          maxWidth: "1140px",
+          margin: "0 auto",
+          padding: "0 1.25rem 1.75rem",
+          textAlign: "center",
+          fontSize: "0.78rem",
+          color: "#94a3b8",
+        }}
+      >
+        Disclosure: Kuch tool links partner/affiliate links ho sakte hain (aapko extra charge nahi lagta). Details:{" "}
+        <Link href="/disclaimer" style={{ color: "#fb923c", textDecoration: "underline" }}>
+          Affiliate Disclosure
+        </Link>
+        .
+      </div>
 
       <div
         style={{

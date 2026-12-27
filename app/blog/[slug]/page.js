@@ -7,6 +7,7 @@ import html from "remark-html";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import NewsletterBox from "@/components/NewsletterBox";
+import MidArticleCta from "@/components/MidArticleCta";
 import { getAllSlugs, getPostBySlug, getPostSummaries } from "@/lib/posts";
 import { siteConfig, CATEGORY_STYLES } from "@/lib/site";
 
@@ -81,6 +82,11 @@ export default async function BlogPostPage({ params }) {
   }
 
   const contentHtml = await renderMarkdown(post.content);
+  const headingMatches = [...contentHtml.matchAll(/<h2[^>]*>/gi)];
+  const hasMidSplit = headingMatches.length >= 3;
+  const splitIndex = hasMidSplit ? headingMatches[2].index : -1;
+  const firstHalfHtml = hasMidSplit ? contentHtml.slice(0, splitIndex) : contentHtml;
+  const secondHalfHtml = hasMidSplit ? contentHtml.slice(splitIndex) : "";
   const cs = CATEGORY_STYLES[post.category] || {
     accent: "#f97316",
     bg: "rgba(249,115,22,0.12)",
@@ -290,8 +296,17 @@ export default async function BlogPostPage({ params }) {
 
           <div
             className="article-prose"
-            dangerouslySetInnerHTML={{ __html: contentHtml }}
+            dangerouslySetInnerHTML={{ __html: firstHalfHtml }}
           />
+
+          <MidArticleCta slug={slug} />
+
+          {secondHalfHtml && (
+            <div
+              className="article-prose"
+              dangerouslySetInnerHTML={{ __html: secondHalfHtml }}
+            />
+          )}
 
           {process.env.NEXT_PUBLIC_ENABLE_EZOIC === "true" && (
             <>

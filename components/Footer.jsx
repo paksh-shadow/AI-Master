@@ -4,6 +4,7 @@ import LogoMark from "./LogoMark";
 
 const QUICK_LINKS = [
   { href: "/", label: "Home" },
+  { href: "/start-here", label: "Start Here (By Role)" },
   { href: "/blog", label: "All Articles" },
   { href: "/ai-tools", label: "AI Tools" },
   { href: "/prompts", label: "1,000 AI Prompts eBook" },

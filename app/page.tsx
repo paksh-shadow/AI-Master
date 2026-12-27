@@ -2,6 +2,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import NewsletterBox from "@/components/NewsletterBox";
+import AudienceLanes from "@/components/AudienceLanes";
 import BlogCategoryFilter from "@/app/blog/BlogCategoryFilter";
 import { getPostSummaries } from "@/lib/posts";
 import { siteConfig } from "@/lib/site";
@@ -159,27 +160,67 @@ export default function HomePage() {
                 Read Latest AI Blogs →
               </Link>
               <Link
-                href="/ai-tools"
+                href="/prompts"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "8px",
+                  background: "rgba(249,115,22,0.12)",
+                  border: "1.5px solid rgba(249,115,22,0.55)",
+                  color: "#fdba74",
+                  padding: "0.82rem 1.55rem",
+                  borderRadius: "12px",
+                  fontFamily: "var(--font-display)",
+                  fontWeight: 800,
+                  fontSize: "0.94rem",
+                  textDecoration: "none",
+                }}
+              >
+                1,000 AI Prompts — ₹{siteConfig.ebook.priceInr}
+              </Link>
+              <Link
+                href="/start-here"
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
                   gap: "8px",
                   background: "rgba(255,255,255,0.03)",
-                  border: "1.5px solid rgba(249,115,22,0.45)",
-                  color: "#fb923c",
-                  padding: "0.82rem 1.75rem",
+                  border: "1px solid rgba(255,255,255,0.18)",
+                  color: "#e2e8f0",
+                  padding: "0.82rem 1.4rem",
                   borderRadius: "12px",
                   fontFamily: "var(--font-display)",
                   fontWeight: 700,
-                  fontSize: "0.94rem",
+                  fontSize: "0.92rem",
                   textDecoration: "none",
                 }}
               >
-                Explore AI Tools
+                Start Here
               </Link>
             </div>
+            <p
+              style={{
+                margin: "1.1rem auto 0",
+                fontSize: "0.82rem",
+                color: "#94a3b8",
+              }}
+            >
+              Naye ho?{" "}
+              <a
+                href="#newsletter"
+                style={{ color: "#34d399", fontWeight: 700, textDecoration: "underline" }}
+              >
+                Free 1-page AI Starter Kit PDF lo ↓
+              </a>{" "}
+              · Ya{" "}
+              <Link href="/ai-tools" style={{ color: "#cbd5e1", textDecoration: "underline" }}>
+                AI Tools Directory dekho
+              </Link>
+            </p>
           </div>
         </section>
+
+        <AudienceLanes />
 
         <BlogCategoryFilter initialPosts={posts} showFeatured />
 
