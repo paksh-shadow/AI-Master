@@ -105,6 +105,22 @@ async function publishFacebook(manifest) {
     );
     return { skipped: true, reason: "Requires PAGE access token" };
   }
+  if (manifest.facebook.imageUrl) {
+    const result = await graphFetch(
+      `${pageId}/photos`,
+      {
+        method: "POST",
+        body: {
+          url: manifest.facebook.imageUrl,
+          caption: manifest.facebook.caption,
+        },
+      },
+      pageToken
+    );
+    console.log(`Facebook photo published! Post ID: ${result.post_id || result.id}`);
+    return result;
+  }
+
   const payload = {
     message: manifest.facebook.caption,
   };
@@ -123,24 +139,46 @@ async function publishFacebook(manifest) {
   return result;
 }
 
+async function publishInstagramSingle(igId, imageUrl, caption) {
+  const single = await graphFetch(`${igId}/media`, {
+    method: "POST",
+    body: {
+      image_url: imageUrl,
+      caption,
+    },
+  });
+  await waitForIgContainer(single.id);
+  const published = await graphFetch(`${igId}/media_publish`, {
+    method: "POST",
+    body: { creation_id: single.id },
+  });
+  console.log(`Instagram single post published! Media ID: ${published.id}`);
+  return published;
+}
+
 async function publishInstagram(manifest) {
   const igId = process.env.META_IG_USER_ID;
-  const images = manifest.instagram.imageUrls || [];
+  const ig = manifest.instagram || {};
+  const results = [];
+
+  // Optional standalone single image post (when user wants BOTH post + carousel!)
+  if (ig.singlePost?.enabled !== false && ig.singlePost?.imageUrl) {
+    results.push(
+      await publishInstagramSingle(igId, ig.singlePost.imageUrl, ig.singlePost.caption || ig.caption || "")
+    );
+  }
+
+  const images = ig.imageUrls || [];
   if (images.length === 0) {
+    if (results.length > 0) return results;
     throw new Error("Instagram manifest requires at least 1 public HTTPS image URL.");
   }
 
   let creationId;
   if (images.length === 1) {
-    const single = await graphFetch(`${igId}/media`, {
-      method: "POST",
-      body: {
-        image_url: images[0],
-        caption: manifest.instagram.caption,
-      },
-    });
-    await waitForIgContainer(single.id);
-    creationId = single.id;
+    const pub = await publishInstagramSingle(igId, images[0], ig.caption || "");
+    results.push(pub);
+    return results;
   } else {
     const childIds = [];
     for (const imgUrl of images) {
@@ -160,7 +198,7 @@ async function publishInstagram(manifest) {
       body: {
         media_type: "CAROUSEL",
         children: childIds.join(","),
-        caption: manifest.instagram.caption,
+        caption: ig.caption || "",
       },
     });
     await waitForIgContainer(carousel.id);
@@ -171,8 +209,9 @@ async function publishInstagram(manifest) {
     method: "POST",
     body: { creation_id: creationId },
   });
-  console.log(`Instagram published! Media ID: ${published.id}`);
-  return published;
+  console.log(`Instagram carousel published! Media ID: ${published.id}`);
+  results.push(published);
+  return results;
 }
 
 async function main() {
