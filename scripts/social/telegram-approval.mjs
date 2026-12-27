@@ -169,11 +169,18 @@ async function main() {
   const deadline = Date.now() + 30 * 60 * 1000;
 
   while (Date.now() < deadline) {
-    const updates = await tg("getUpdates", {
-      offset,
-      timeout: 25,
-      allowed_updates: ["callback_query"],
-    });
+    let updates = [];
+    try {
+      updates = await tg("getUpdates", {
+        offset,
+        timeout: 25,
+        allowed_updates: ["callback_query"],
+      });
+    } catch (pollErr) {
+      console.warn(`Transient Telegram poll error (retrying): ${pollErr.message}`);
+      await new Promise((r) => setTimeout(r, 2000));
+      continue;
+    }
 
     for (const upd of updates) {
       offset = upd.update_id + 1;

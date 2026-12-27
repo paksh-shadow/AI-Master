@@ -63,6 +63,12 @@ async function resolvePageToken() {
   } catch {
     // ignore
   }
+  try {
+    const direct = await graphFetch(`${pageId}?fields=id,name,access_token`, {}, envToken);
+    if (direct?.access_token) return direct.access_token;
+  } catch {
+    // ignore
+  }
   return null;
 }
 
