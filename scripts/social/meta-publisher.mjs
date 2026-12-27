@@ -111,6 +111,23 @@ async function publishFacebook(manifest) {
     );
     return { skipped: true, reason: "Requires PAGE access token" };
   }
+  if (manifest.facebook.videoUrl) {
+    const result = await graphFetch(
+      `${pageId}/videos`,
+      {
+        method: "POST",
+        body: {
+          file_url: manifest.facebook.videoUrl,
+          title: manifest.facebook.title || manifest.title || "AI Master Video",
+          description: manifest.facebook.caption || "",
+        },
+      },
+      pageToken
+    );
+    console.log(`Facebook video published! Video ID: ${result.id}`);
+    return result;
+  }
+
   if (manifest.facebook.imageUrl) {
     const result = await graphFetch(
       `${pageId}/photos`,
@@ -162,10 +179,36 @@ async function publishInstagramSingle(igId, imageUrl, caption) {
   return published;
 }
 
+async function publishInstagramReel(igId, videoUrl, caption) {
+  const reel = await graphFetch(`${igId}/media`, {
+    method: "POST",
+    body: {
+      media_type: "REELS",
+      video_url: videoUrl,
+      caption,
+      share_to_feed: "true",
+    },
+  });
+  await waitForIgContainer(reel.id, 30);
+  const published = await graphFetch(`${igId}/media_publish`, {
+    method: "POST",
+    body: { creation_id: reel.id },
+  });
+  console.log(`Instagram Reel published! Media ID: ${published.id}`);
+  return published;
+}
+
 async function publishInstagram(manifest) {
   const igId = process.env.META_IG_USER_ID;
   const ig = manifest.instagram || {};
   const results = [];
+
+  if (ig.reelUrl) {
+    results.push(await publishInstagramReel(igId, ig.reelUrl, ig.reelCaption || ig.caption || ""));
+    if (!ig.singlePost?.imageUrl && (!ig.imageUrls || ig.imageUrls.length === 0)) {
+      return results;
+    }
+  }
 
   // Optional standalone single image post (when user wants BOTH post + carousel!)
   if (ig.singlePost?.enabled !== false && ig.singlePost?.imageUrl) {
