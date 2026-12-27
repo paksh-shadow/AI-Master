@@ -77,6 +77,9 @@ export const metadata = {
   },
   verification: {
     google: "n5mvpFVWwTDSVwOa1opgQ9f6yqtp4sCKYbhmUweGgpQ",
+    other: {
+      "p:domain_verify": "d6ee593e97495dfef0d2da8c7b651614",
+    },
   },
 };
 
