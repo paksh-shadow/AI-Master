@@ -1,0 +1,224 @@
+import fs from "fs";
+import path from "path";
+import sharp from "sharp";
+import { execFileSync } from "child_process";
+
+const ROOT = "C:\\Users\\Heman\\ai-blog";
+const ART = "C:\\Users\\Heman\\.gemini\\antigravity\\brain\\63cea6fd-f36e-4e7a-a7c5-70f8cf850f7b";
+const SLUG = "india-ai-2026-review-2027-jobs";
+const BASE = path.join(ROOT, "public", "social", SLUG);
+const LAYERS = path.join(BASE, "short-layers");
+const AUDIO = path.join(BASE, "short-audio");
+const TMP = path.join(BASE, "short-tmp");
+const LOGO = path.join(ROOT, "public", "logo.svg");
+const FINAL_MP4 = path.join(BASE, "india-ai-2026-review-short.mp4");
+
+const CHAR_SRC = {
+  closed: path.join(ART, "indian_tech_creator_3d_1798346569622.jpg"),
+  mid: path.join(ART, "indian_tech_creator_3d_slightly_open_1798346654718.jpg"),
+  open: path.join(ART, "indian_tech_creator_3d_open_mouth_v2_1798346676977.jpg"),
+  blink: path.join(ART, "indian_tech_creator_3d_blink_1798346640848.jpg"),
+  point: path.join(ART, "indian_tech_creator_3d_gesture_1798354738849.jpg"),
+  explain: path.join(ART, "indian_tech_creator_explaining_3d_1798354740517.jpg"),
+};
+const FPS = 30;
+
+function esc(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+async function saveSvg(file, w, h, body) {
+  await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${body}</svg>`)).png().toFile(path.join(LAYERS, file));
+}
+async function saveCap(file, segs1, bc = "#f97316") {
+  const rl = (segs, y) => `<text x="490" y="${y}" text-anchor="middle" xml:space="preserve" font-family="Segoe UI, Arial, sans-serif" font-size="31">${segs.map((s) => `<tspan fill="${s.c || "#fff"}" font-weight="${s.b ? 900 : 700}">${esc(s.t).replace(/ /g, "\u00A0")}</tspan>`).join("")}</text>`;
+  await saveSvg(file, 980, 94, `<rect width="980" height="94" rx="26" fill="rgba(5,8,18,0.93)" stroke="${bc}" stroke-width="2.5"/>${rl(segs1, 58)}`);
+}
+function findBin(name) {
+  try { execFileSync("where.exe", [name], { stdio: "ignore" }); return name; } catch {
+    const local = process.env.LOCALAPPDATA || "";
+    const link = path.join(local, "Microsoft", "WinGet", "Links", `${name}.exe`);
+    if (fs.existsSync(link)) return link;
+    for (const e of fs.readdirSync(path.join(local, "Microsoft", "WinGet", "Packages"))) {
+      if (!e.toLowerCase().includes("ffmpeg")) continue;
+      for (const s of fs.readdirSync(path.join(local, "Microsoft", "WinGet", "Packages", e))) {
+        const bp = path.join(local, "Microsoft", "WinGet", "Packages", e, s, "bin", `${name}.exe`);
+        if (fs.existsSync(bp)) return bp;
+      }
+    }
+    throw new Error(`Missing ${name}.exe`);
+  }
+}
+function dur(ffprobe, fp) {
+  return parseFloat(execFileSync(ffprobe, ["-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", fp], { encoding: "utf8" }).trim());
+}
+
+function buildStates(ffmpeg, wav, totalDur, scIdx, gOff) {
+  const sr = 16000;
+  const pcm = execFileSync(ffmpeg, ["-v", "error", "-i", wav, "-f", "s16le", "-ac", "1", "-ar", String(sr), "pipe:1"], { maxBuffer: 50 * 1024 * 1024 });
+  const totS = Math.floor(pcm.length / 2);
+  const spf = Math.floor(sr / FPS);
+  const totF = Math.ceil(totalDur * FPS);
+  const rawE = [];
+  for (let f = 0; f < totF; f++) {
+    const s0 = f * spf;
+    if (s0 >= totS) { rawE.push(0); continue; }
+    const s1 = Math.min(totS, s0 + spf);
+    let sq = 0;
+    for (let i = s0; i < s1; i++) { const v = pcm.readInt16LE(i * 2) / 32768; sq += v * v; }
+    rawE.push(Math.sqrt(sq / Math.max(1, s1 - s0)));
+  }
+  const en = rawE.map((_, i) => (rawE[Math.max(0, i - 1)] + rawE[i] + rawE[Math.min(rawE.length - 1, i + 1)]) / 3);
+  const act = en.filter((e) => e > 0.01).sort((a, b) => a - b);
+  const openT = act.length > 5 ? act[Math.floor(act.length * 0.56)] : 0.06;
+  const midT = act.length > 5 ? act[Math.floor(act.length * 0.18)] : 0.025;
+  const out = []; let last = "closed"; let hold = 0;
+  for (let f = 0; f < totF; f++) {
+    const t = f / FPS; const gf = gOff + f;
+    const isPoint = (scIdx === 1 && t < 2.2) || (scIdx === 3 && t >= 2.2 && t < 6.0) || (scIdx === 4 && t >= 2.2 && t < 6.5);
+    const isExplain = (scIdx === 2 && t >= 0.6 && t < 5.0) || (scIdx === 3 && t >= 0.4 && t < 2.0);
+    if (isPoint && en[f] >= midT * 0.7) { out.push("point"); last = "point"; continue; }
+    if (isExplain && en[f] >= midT * 0.7) { out.push("explain"); last = "explain"; continue; }
+    if (gf % 130 >= 92 && gf % 130 < 96) { out.push("blink"); continue; }
+    let tgt = "closed"; if (en[f] >= openT) tgt = "open"; else if (en[f] >= midT) tgt = "mid";
+    if (tgt !== last && hold >= 3) { last = tgt; hold = 0; } else hold++;
+    out.push(last);
+  }
+  return out;
+}
+
+async function makeLayers() {
+  fs.mkdirSync(LAYERS, { recursive: true });
+  const logoBuf = await sharp(LOGO).resize(60, 60).png().toBuffer();
+  await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="140"><defs><linearGradient id="hb" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f97316"/><stop offset="50%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#10b981"/></linearGradient></defs><rect width="1080" height="9" fill="url(#hb)"/><text x="140" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="900" fill="#fff" letter-spacing="1.8">AI MASTER</text><text x="140" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#94a3b8">AIMASTERBLOG.IN</text><rect x="758" y="58" width="266" height="44" rx="22" fill="rgba(249,115,22,0.18)" stroke="#fb923c" stroke-width="2"/><text x="891" y="87" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#fdba74">INDIA AI 2026–27</text></svg>`)).composite([{ input: logoBuf, top: 52, left: 64 }]).png().toFile(path.join(LAYERS, "header.png"));
+
+  await saveSvg("bg1.png", 1080, 700, `<defs><radialGradient id="g" cx="50%" cy="28%" r="58%"><stop offset="0%" stop-color="#f97316" stop-opacity="0.3"/><stop offset="100%" stop-color="#f97316" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="700" fill="url(#g)"/>`);
+  await saveSvg("bg2.png", 1080, 700, `<defs><radialGradient id="g" cx="50%" cy="28%" r="58%"><stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/><stop offset="100%" stop-color="#10b981" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="700" fill="url(#g)"/>`);
+  await saveSvg("bg3.png", 1080, 700, `<defs><radialGradient id="g" cx="50%" cy="28%" r="58%"><stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="700" fill="url(#g)"/>`);
+
+  await saveSvg("s1.png", 952, 412, `<rect width="952" height="412" rx="30" fill="rgba(7,12,26,0.93)" stroke="#fb923c" stroke-width="2.5"/>
+    <text x="476" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="800" fill="#fb923c" letter-spacing="1.5">2026 INDIA AI RECAP</text>
+    <text x="476" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="900" fill="#fff">$200B+ AI Wave!</text>
+    <rect x="40" y="176" width="276" height="190" rx="22" fill="rgba(249,115,22,0.14)" stroke="#f97316" stroke-width="2.2"/>
+    <text x="178" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#fb923c">COUNTRIES</text>
+    <text x="178" y="286" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="900" fill="#fff">92</text>
+    <text x="178" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#cbd5e1">Delhi Declaration</text>
+    <rect x="338" y="176" width="276" height="190" rx="22" fill="rgba(248,250,252,0.08)" stroke="#e2e8f0" stroke-width="2.2"/>
+    <text x="476" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#e2e8f0">SEMICON 2.0</text>
+    <text x="476" y="286" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="900" fill="#fff">₹1.27L Cr</text>
+    <text x="476" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#cbd5e1">6 Chip Pillars</text>
+    <rect x="636" y="176" width="276" height="190" rx="22" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-width="2.2"/>
+    <text x="774" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#34d399">STARTUPS</text>
+    <text x="774" y="286" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="900" fill="#fff">$1.6B+</text>
+    <text x="774" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#cbd5e1">Nearly 2x Jump</text>`);
+
+  await saveSvg("s2a.png", 952, 186, `<rect width="952" height="186" rx="26" fill="rgba(7,12,26,0.93)" stroke="#f97316" stroke-width="3"/><text x="40" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#fb923c">SEMICON 2.0 · ₹1,27,500 CR</text><text x="40" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="900" fill="#fff">Sirf Software Nahi, Chips Bhi</text><text x="40" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#cbd5e1">Chip design, fabs, packaging &amp; VLSI jobs push</text>`);
+  await saveSvg("s2b.png", 952, 186, `<rect width="952" height="186" rx="26" fill="rgba(7,12,26,0.93)" stroke="#10b981" stroke-width="3"/><text x="40" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#34d399">STARTUPS &amp; MODELS</text><text x="40" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="900" fill="#fff">1-Trillion-Param Model Race</text><text x="40" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#cbd5e1">Sarvam AI / BharatGen + production ROI agents</text>`);
+
+  await saveSvg("s3a.png", 952, 186, `<rect width="952" height="186" rx="26" fill="rgba(7,12,26,0.93)" stroke="#f87171" stroke-width="3"/><text x="40" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#f87171">PRESSURE ZONES</text><text x="40" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="900" fill="#fff">Bulk Routine Coding &amp; L1 Support</text><text x="40" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#cbd5e1">Traditional mass campus hiring cautious hai</text>`);
+  await saveSvg("s3b.png", 952, 186, `<rect width="952" height="186" rx="26" fill="rgba(7,12,26,0.93)" stroke="#10b981" stroke-width="3"/><text x="40" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#34d399">GROWING JOBS 2027</text><text x="40" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="900" fill="#fff">AI Agents, Data, Cloud &amp; VLSI</text><text x="40" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#cbd5e1">Skills + 2–3 deployed projects = real edge!</text>`);
+
+  await saveSvg("s4.png", 952, 408, `<defs><linearGradient id="cb" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f97316"/><stop offset="100%" stop-color="#10b981"/></linearGradient></defs>
+    <rect width="952" height="408" rx="30" fill="rgba(7,12,26,0.94)" stroke="#fb923c" stroke-width="3"/>
+    <text x="476" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#fb923c" letter-spacing="1.4">2027 ACTION PLAN</text>
+    <rect x="44" y="96" width="864" height="62" rx="16" fill="rgba(249,115,22,0.14)" stroke="#f97316" stroke-width="1.8"/>
+    <text x="74" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#fdba74">✓ 1 working AI project portfolio mein daalo</text>
+    <rect x="44" y="174" width="864" height="62" rx="16" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-width="1.8"/>
+    <text x="74" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#6ee7b7">✓ Free 1-Page AI Starter Kit PDF lo</text>
+    <rect x="44" y="254" width="864" height="114" rx="22" fill="url(#cb)"/>
+    <text x="476" y="306" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="900" fill="#05070f">Full Report → aimasterblog.in</text>
+    <text x="476" y="344" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="800" fill="#0f172a">Follow karo daily practical AI updates ke liye!</text>`);
+
+  await saveCap("c1.png", [{ t: "2026: " }, { t: "$200B+", c: "#fb923c", b: true }, { t: " AI wave in India!" }], "#f97316");
+  await saveCap("c2.png", [{ t: "Semicon 2.0 " }, { t: "₹1.27L Cr", c: "#f8fafc", b: true }, { t: " · Startups " }, { t: "$1.6B+", c: "#34d399", b: true }], "#10b981");
+  await saveCap("c3.png", [{ t: "2027 hiring: " }, { t: "Skills + Projects", c: "#67e8f9", b: true }, { t: " > Degree!" }], "#22d3ee");
+  await saveCap("c4.png", [{ t: "Full guide: " }, { t: "aimasterblog.in", c: "#fb923c", b: true }, { t: " · Follow!" }], "#f97316");
+}
+
+async function main() {
+  const ffmpeg = findBin("ffmpeg");
+  const ffprobe = findBin("ffprobe");
+  fs.mkdirSync(TMP, { recursive: true });
+  await makeLayers();
+
+  const charPng = {};
+  for (const [k, s] of Object.entries(CHAR_SRC)) {
+    const o = path.join(TMP, `c_${k}.png`);
+    await sharp(s).resize(1080, 1920, { fit: "cover" }).png().toFile(o);
+    charPng[k] = o;
+  }
+
+  let gOff = 0; const states = []; const aLines = []; const wins = [];
+  for (const sc of [{ idx: 1, f: "i1.mp3", pad: 0.28 }, { idx: 2, f: "i2.mp3", pad: 0.28 }, { idx: 3, f: "i3.mp3", pad: 0.28 }, { idx: 4, f: "i4.mp3", pad: 0.6 }]) {
+    const wOut = path.join(TMP, `w_${sc.idx}.wav`);
+    execFileSync(ffmpeg, ["-y", "-loglevel", "error", "-i", path.join(AUDIO, sc.f), "-af", `silenceremove=start_periods=1:start_threshold=-42dB,highpass=f=75,lowpass=f=9800,equalizer=f=220:t=q:w=1.2:g=1.6,acompressor=threshold=-19dB:ratio=2.2:attack=10:release=140,apad=pad_dur=${sc.pad},loudnorm=I=-14:TP=-1.5:LRA=9`, "-ar", "48000", "-ac", "2", wOut]);
+    const td = dur(ffprobe, wOut);
+    const st = buildStates(ffmpeg, wOut, td, sc.idx, gOff);
+    wins.push({ idx: sc.idx, s: gOff / FPS, e: (gOff + st.length) / FPS });
+    states.push(...st); gOff += st.length; aLines.push(`file '${wOut.replace(/\\/g, "/")}'`);
+  }
+  const aList = path.join(TMP, "al.txt"); fs.writeFileSync(aList, aLines.join("\n"));
+  const mWav = path.join(TMP, "master.wav"); execFileSync(ffmpeg, ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", aList, "-c", "copy", mWav]);
+  const totalDur = dur(ffprobe, mWav);
+
+  const fl = []; let r0 = 0;
+  for (let i = 1; i <= states.length; i++) {
+    if (i === states.length || states[i] !== states[r0]) {
+      fl.push(`file '${charPng[states[r0]].replace(/\\/g, "/")}'`);
+      fl.push(`duration ${((i - r0) / FPS).toFixed(6)}`);
+      r0 = i;
+    }
+  }
+  fl.push(`file '${charPng.closed.replace(/\\/g, "/")}'`);
+  const lc = path.join(TMP, "lc.txt"); fs.writeFileSync(lc, fl.join("\n"));
+  const baseBoy = path.join(TMP, "base.mp4");
+  execFileSync(ffmpeg, ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lc, "-vf", `fps=${FPS},scale=1112:1978,zoompan=z='1.0+0.015*(1-cos(2*PI*on/190))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=${FPS},format=yuv420p`, "-t", totalDur.toFixed(3), "-c:v", "libx264", "-preset", "fast", "-crf", "17", baseBoy]);
+
+  const inputs = ["-i", baseBoy, "-i", mWav]; let idx = 2;
+  const add = (fp) => { inputs.push("-loop", "1", "-t", totalDur.toFixed(3), "-i", path.join(LAYERS, fp)); return idx++; };
+  const bg1 = add("bg1.png"), bg2 = add("bg2.png"), bg3 = add("bg3.png"), hdr = add("header.png");
+  const s1 = add("s1.png"), s2a = add("s2a.png"), s2b = add("s2b.png");
+  const s3a = add("s3a.png"), s3b = add("s3b.png"), s4 = add("s4.png");
+  const c1 = add("c1.png"), c2 = add("c2.png"), c3 = add("c3.png"), c4 = add("c4.png");
+
+  const [w1, w2, w3, w4] = wins;
+  const f = [
+    `[0:v][${bg1}:v]overlay=0:0:enable='between(t,0,${w1.e.toFixed(2)})'[g1]`,
+    `[g1][${bg2}:v]overlay=0:0:enable='between(t,${w2.s.toFixed(2)},${w2.e.toFixed(2)})'[g2]`,
+    `[g2][${bg3}:v]overlay=0:0:enable='between(t,${w3.s.toFixed(2)},${w4.e.toFixed(2)})'[g3]`,
+    `[g3][${hdr}:v]overlay=0:0[vh]`,
+  ];
+  let last = "vh";
+  const ov = (im, nm, x, y, s, e, ev = false) => {
+    const nx = `o_${nm}`;
+    f.push(`[${last}][${im}:v]overlay=x='${x}':y='${y}'${ev ? ":eval=frame" : ""}:enable='between(t,${s.toFixed(2)},${e.toFixed(2)})'[${nx}]`);
+    last = nx;
+  };
+  const ex = (tx, st, off) => `if(lt(t,${st}),W+${Math.abs(off)},if(lt(t,${(st + 0.52).toFixed(2)}),${tx}+${off}*pow(1-(t-${st})/0.52,3),${tx}))`;
+
+  ov(s1, "s1", "64", "162", 0, w1.e - 0.04);
+  ov(s2a, "s2a", ex(64, Number(w2.s.toFixed(2)), -1080), "168", w2.s, w2.e - 0.04, true);
+  ov(s2b, "s2b", ex(64, Number((w2.s + 2.4).toFixed(2)), 1080), "384", w2.s + 2.4, w2.e - 0.04, true);
+  ov(s3a, "s3a", ex(64, Number(w3.s.toFixed(2)), -1080), "168", w3.s, w3.e - 0.04, true);
+  ov(s3b, "s3b", ex(64, Number((w3.s + 2.4).toFixed(2)), 1080), "384", w3.s + 2.4, w3.e - 0.04, true);
+  ov(s4, "s4", "64", "162", w4.s, w4.e);
+
+  ov(c1, "c1", "50", "1636", 0, w1.e - 0.04);
+  ov(c2, "c2", "50", "1636", w2.s, w2.e - 0.04);
+  ov(c3, "c3", "50", "1636", w3.s, w3.e - 0.04);
+  ov(c4, "c4", "50", "1636", w4.s, w4.e);
+
+  const fo = Math.max(0.2, totalDur - 0.45).toFixed(2);
+  f.push(
+    `color=c=0xf97316:s=980x8:r=${FPS}:d=${totalDur.toFixed(3)}[pbar]`,
+    `[${last}]drawbox=x=50:y=1602:w=980:h=8:color=white@0.2:t=fill[pb0]`,
+    `[pb0][pbar]overlay=x='min(50,max(-930,-930+980*(t/${totalDur.toFixed(3)})))':y=1602:eval=frame[pb1]`,
+    `[pb1]drawbox=x=0:y=1598:w=50:h=16:color=0x060b18@0.98:t=fill[pb2]`,
+    `[pb2]fade=t=out:st=${fo}:d=0.4,format=yuv420p[vout]`
+  );
+
+  execFileSync(ffmpeg, ["-y", "-loglevel", "error", ...inputs, "-filter_complex", f.join(";"), "-map", "[vout]", "-map", "1:a", "-t", totalDur.toFixed(3), "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-r", String(FPS), "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", FINAL_MP4], { stdio: "inherit" });
+  const fd = dur(ffprobe, FINAL_MP4);
+  console.log(`INDIA 2026 SHORT READY: ${FINAL_MP4} (${fd.toFixed(2)}s, ${(fs.statSync(FINAL_MP4).size / 1048576).toFixed(2)} MB)`);
+  fs.rmSync(TMP, { recursive: true, force: true });
+}
+main().catch((e) => { console.error(e); process.exit(1); });
