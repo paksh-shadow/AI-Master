@@ -34,8 +34,8 @@ export default function Footer() {
               <span className="site-logo-text">{siteConfig.name}</span>
             </Link>
             <p className="site-footer-desc">
-              Practical AI tutorials, tool reviews, and guides in Hinglish for Indian
-              professionals, freelancers, students, and builders.
+              Practical AI tutorials, tool reviews, and guides in Hinglish &amp; English for
+              Indian and global professionals, freelancers, students, and builders.
             </p>
             <div className="site-footer-socials">
               {siteConfig.socials.map((s) => (

@@ -8,7 +8,7 @@ export const siteConfig = {
   author: "Velqor",
   email: "shadowpaksh@gmail.com",
   description:
-    "Practical AI tutorials, tool reviews, and industry insights in Hinglish for Indian professionals, freelancers, students, and builders.",
+    "Practical AI tutorials, tool reviews, and industry insights in Hinglish & English for Indian and global professionals, freelancers, students, and builders.",
   keywords: [
     "AI",
     "AI Tools",

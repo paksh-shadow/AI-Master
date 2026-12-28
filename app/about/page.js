@@ -6,7 +6,7 @@ import { siteConfig, CATEGORIES } from "@/lib/site";
 
 export const metadata = {
   title: "About Us",
-  description: `Learn about ${siteConfig.name}, our mission, our authors, and why we make AI practical in Hinglish.`,
+  description: `Learn about ${siteConfig.name}, our mission, our authors, and why we make AI practical in Hinglish & English.`,
   alternates: { canonical: "/about" },
 };
 

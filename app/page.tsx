@@ -8,7 +8,7 @@ import { getPostSummaries } from "@/lib/posts";
 import { siteConfig } from "@/lib/site";
 
 export const metadata = {
-  title: `${siteConfig.name} — AI Tools, Tutorials & Guides in Hinglish`,
+  title: `${siteConfig.name} — AI Tools, Tutorials & Guides in Hinglish & English`,
   description: siteConfig.description,
   alternates: { canonical: "/" },
 };

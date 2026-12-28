@@ -21,7 +21,7 @@ const outfit = Outfit({
 export const metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} — Practical AI Guides & Tutorials in Hinglish`,
+    default: `${siteConfig.name} — Practical AI Guides & Tutorials in Hinglish & English`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -42,7 +42,7 @@ export const metadata = {
     locale: "en_IN",
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: `${siteConfig.name} — Practical AI Guides & Tutorials in Hinglish`,
+    title: `${siteConfig.name} — Practical AI Guides & Tutorials in Hinglish & English`,
     description: siteConfig.description,
     images: [
       {
@@ -55,7 +55,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} — Practical AI Guides & Tutorials in Hinglish`,
+    title: `${siteConfig.name} — Practical AI Guides & Tutorials in Hinglish & English`,
     description: siteConfig.description,
     creator: siteConfig.twitter,
     images: [siteConfig.ogImage],
