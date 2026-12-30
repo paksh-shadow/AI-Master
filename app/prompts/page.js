@@ -73,8 +73,8 @@ const FAQS = [
     a: "Bilkul! Har prompt me highlighted [PLACEHOLDER] tags hain — bas apne topic/role/budget se replace karo aur ready output paao.",
   },
   {
-    q: "Kya future updates ya refund milta hai?",
-    a: "Digital PDF instant download hai, isliye purchase final hoti hai — par kisi bhi download issue par shadowpaksh@gmail.com par email karo, hum turant assist karenge.",
+    q: "Kya refund ya corrupt file ka replacement milta hai?",
+    a: "Kyunki ye instant digital PDF download hai, general purchases final hoti hain — lekin agar aapko galat file mile, download link fail ho, ya PDF corrupt ho, to shadowpaksh@gmail.com par email karo; hum verified order ke liye fresh working copy turant bhejenge.",
   },
 ];
 

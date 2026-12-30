@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalLayout title="Privacy Policy" updated="December 26, 2026">
+    <LegalLayout title="Privacy Policy" updated="December 30, 2026">
       <p>
         At {siteConfig.name}, your privacy is important to us. This Privacy Policy explains what
         information we collect when you visit {siteConfig.url} and how we use it.
@@ -48,37 +48,47 @@ export default function PrivacyPolicyPage() {
         also disable cookies in your browser settings.
       </p>
 
-      <h2>4. Third-Party Links</h2>
+      <h2>4. Payments and Digital Product Checkout (Topmate)</h2>
+      <p>
+        When you purchase a digital product (such as <em>The 1,000 AI Prompts Playbook</em>),
+        checkout and payment processing are handled by <strong>Topmate</strong>, a third-party
+        platform. {siteConfig.name} does not collect, process, or store your credit/debit card
+        numbers, UPI PINs, or net-banking credentials. Please review Topmate&apos;s own privacy
+        policy and terms during checkout. For download or corrupt-file assistance, email{" "}
+        <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>.
+      </p>
+
+      <h2>5. Third-Party Links</h2>
       <p>
         Our site may contain links to other websites. We are not responsible for the privacy
         practices or content of those sites.
       </p>
 
-      <h2>5. Data Security</h2>
+      <h2>6. Data Security</h2>
       <p>
         We take reasonable steps to protect your information, but no method of transmission over
         the internet is 100% secure.
       </p>
 
-      <h2>6. Children&apos;s Privacy</h2>
+      <h2>7. Children&apos;s Privacy</h2>
       <p>
         Our website is not directed to children under 13, and we do not knowingly collect
         personal information from them.
       </p>
 
-      <h2>7. Your Rights</h2>
+      <h2>8. Your Rights</h2>
       <p>
         You may request access to, correction of, or deletion of your personal data by
         contacting us.
       </p>
 
-      <h2>8. Changes to This Policy</h2>
+      <h2>9. Changes to This Policy</h2>
       <p>
         We may update this Privacy Policy from time to time. Changes will be posted on this page
         with a new &quot;Last updated&quot; date.
       </p>
 
-      <h2>9. Contact Us</h2>
+      <h2>10. Contact Us</h2>
       <p>
         If you have questions about this policy, email us at{" "}
         <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>.

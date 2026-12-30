@@ -4,7 +4,7 @@ category: "Tutorials"
 date: "2026-09-11"
 readTime: "7 min"
 author: "Velqor"
-excerpt: "Instagram par 80s AI photo trend aaj India mein number one viral hai — Parineeti Chopra se lekar politicians tak sab try kar rahe hain. Jaaniye ChatGPT aur free tools se ghar baithe apni retro 80s photo kaise banayein — step by step guide ke saath."
+excerpt: "September 2026 mein Instagram par 80s AI photo trend India mein viral hua tha — Parineeti Chopra se lekar politicians tak sabne try kiya. Jaaniye ChatGPT aur free tools se ghar baithe apni retro 80s photo kaise banayein."
 cover: "ai-80s-style.jpg"
 altText: "80s retro AI-generated photo with vintage aesthetic, neon colors and retro fashion style"
 metaDescription: "AI se 80s photo kaise banaye - guide free tools se ghar baithe retro look banane ka tarika, viral trend 2026 India"
@@ -14,11 +14,11 @@ tags: ["AI", "80s", "photo", "trend", "viral", "2026", "generator"]
 
 ## Introduction
 
-Aaj Instagram kholo toh kya dikhai deta hai?
+September 2026 mein jab Instagram kholo to ek hi trend har jagah dikhta tha:
 
 Parineeti Chopra ki ek photo jisme woh kisi purani Bollywood film ki heroine lag rahi hain — bade baal, retro kapde, purana studio background. Kiara Advani ka ek portrait jaise 1985 ke kisi magazine ka cover ho. Aur politicians bhi peeche nahi — Chirag Paswan aur Kiren Rijiju bhi apni 80s version share kar chuke hain.
 
-Ye sab real purani photos nahi hain. Ye 2026 mein AI se banai gayi 80s style photos hain — aur abhi India mein sabse viral trend yahi hai.
+Ye sab real purani photos nahi thin. Ye 2026 mein AI se banai gayi 80s style photos thin — aur September 2026 ke around India mein ye ek major viral trend ban gaya tha.
 
 Aur sabse interesting baat ye hai ki ye sirf celebrities ka kaam nahi hai. Aap bhi ghar baithe, apne phone se, bilkul free mein ye kar sakte ho.
 

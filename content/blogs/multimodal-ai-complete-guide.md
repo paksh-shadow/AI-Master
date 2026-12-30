@@ -5,6 +5,7 @@ date: "2026-04-25"
 readTime: "9 min"
 author: "Velqor"
 excerpt: "Multimodal AI kya hai aur kaise kaam karta hai? GPT-4o, Gemini, Claude jo ek saath image dekh, voice sun aur text samjh sakte hain. Real examples aur use cases Hindi mein."
+metaDescription: "Multimodal AI kya hai aur kaise kaam karta hai? GPT-4o, Gemini, aur Claude ke image, voice, aur video capabilities — real examples aur simple Hinglish guide."
 cover: "multimodal-ai-complete-guide.jpg"
 tags: ["Multimodal AI", "GPT-4o", "Gemini", "Claude", "AI Vision", "AI Voice", "Education"]
 keywords: "multimodal AI kya hai, AI jo image samjhti hai, AI jo voice sun sakta hai, GPT-4o multimodal, Gemini live, Claude vision, multimodal AI examples Hindi, AI jo dekh aur sun sakta hai"

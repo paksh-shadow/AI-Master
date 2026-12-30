@@ -130,10 +130,10 @@ Haan. Khaskar **Gemini 4 Live Translate** me English–Hindi live translation ki
 
 ---
 
-**Official Sources:**
-- [OpenAI Announcements & Models](https://openai.com/news/)
-- [Anthropic News & Claude Updates](https://www.anthropic.com/news)
-- [Google Blog — Gemini & Live Translate](https://blog.google/products/gemini/)
+**Official Sources (Verified Dec 2026):**
+- [OpenAI GPT-6.3 Astra Release Post](https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732) & [OpenAI Releases](https://openai.com/research/index/release/)
+- [Anthropic — Introducing Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- [Google Blog India — Introducing Gemini Helium](https://blog.google/intl/en-in/products/introducing-gemini-helium/) & [DeepMind Gemini Helium Model Card](https://deepmind.google/models/model-cards/gemini-helium/)
 - [PIB India — Digital India BHASHINI](https://www.pib.gov.in/)
 
 *Pricing aur model availability time ke saath change ho sakti hai — API ya subscription lene se pehle official site par zaroor verify karein.*

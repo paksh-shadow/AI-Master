@@ -17,7 +17,7 @@ tags: ["ChatGPT", "Claude", "Gemini", "India Pricing", "AI Tools", "2027", "Comp
 Agar aap sirf seedha recommendation chahte ho (December 2026 India INR pricing ke hisaab se):
 
 - **₹0 Budget (Free Tier):** Students aur everyday tasks ke liye **Google Gemini Free** (Google integration + 15 GB storage) ya **ChatGPT Free** best starting points hain.
-- **₹399/month Budget:** Daily AI chat + images chahiye to **ChatGPT Go (`₹399/mo`)**; agar extra Google Drive/Photos storage (`200–400 GB`) bhi chahiye to **Google AI Plus (`₹399/mo`)** zyada value deta hai.
+- **₹399/month Budget:** Daily AI chat + images chahiye to **ChatGPT Go (`₹399/mo`)**; agar extra Google Drive/Photos storage (**`400 GB` included**) bhi chahiye to **Google AI Plus (`₹399/mo`)** zyada value deta hai.
 - **₹1,950–₹2,399/month (Pro Tier):**
   - Best all-rounder + voice + custom workflows → **ChatGPT Plus (`₹1,999/mo`)**
   - Best long-form writing + coding nuance (`Claude Code`) → **Claude Pro (`₹2,399/mo`, GST included; `₹23,999/yr` annual option)**
@@ -51,7 +51,7 @@ Anthropic ka web/app billing India mein **18% GST inclusive** rehta hai:
 Google apne paid AI tiers ko seedha **Google One cloud storage** aur Workspace apps (`Gmail`, `Docs`, `Sheets`) ke saath bundle karta hai:
 
 - **Free (`₹0`):** Standard Gemini web/app access, Search grounding, voice mode, aur `15 GB` default Google storage.
-- **Google AI Plus (`₹399 / month`):** Mid-tier model limits, basic Workspace integration, aur `200 GB – 400 GB` shared cloud storage.
+- **Google AI Plus (`₹399 / month`):** Mid-tier model limits, basic Workspace integration, aur `400 GB` shared cloud storage included.
 - **Google AI Pro (`₹1,950 / month`):** Flagship reasoning + Deep Research + **`5 TB` Google One storage** + Gmail/Docs/Sheets/Slides integration.
 - **Google AI Ultra (`₹6,500 – ₹19,500 / month`):** Power creators aur high-volume teams ke liye (`20 TB+` storage tiers).
 
