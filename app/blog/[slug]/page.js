@@ -3,6 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import Script from "next/script";
 import { remark } from "remark";
+import remarkGfm from "remark-gfm";
 import html from "remark-html";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -69,7 +70,7 @@ function preprocessMarkdown(raw) {
 
 async function renderMarkdown(raw) {
   const cleaned = preprocessMarkdown(raw);
-  const processed = await remark().use(html, { sanitize: true }).process(cleaned);
+  const processed = await remark().use(remarkGfm).use(html, { sanitize: true }).process(cleaned);
   return processed.toString();
 }
 
