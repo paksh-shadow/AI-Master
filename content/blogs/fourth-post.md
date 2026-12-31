@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT Se Professional Resume Kaise Banaye - Complete Step by Step Guide"
+title: "ChatGPT Se Resume Kaise Banaye? Free Prompts & CV Guide"
 category: "Tutorials"
 date: "2026-06-25"
 readTime: "8 min"
@@ -7,7 +7,7 @@ author: "Velqor"
 excerpt: "ChatGPT ka use karke free me professional, ATS-friendly resume banane ka complete tutorial - step by step prompts ke saath."
 cover: "fourth-post.jpg"
 altText: "Professional resume document with AI assistance interface showing step-by-step guide elements"
-metaDescription: "ChatGPT Se Professional Resume Kaise Banaye - complete step by step guide 2026, ATS-friendly resume banaen free prompts Hindi mein"
+metaDescription: "ChatGPT se ATS-friendly resume ya CV kaise banaye sirf 15 minute mein? Free step-by-step Hinglish tutorial aur ready copy-paste prompts (freshers + jobs)."
 keywords: "ChatGPT se professional resume kaise banaye, ATS-friendly resume, resume banane ka tarika, free resume banane app, ChatGPT resume guide 2026, career guide"
 tags: ["resume", "ChatGPT", "career", "2026", "Tutorial", "AI", "jobs", "professional"]
 ---

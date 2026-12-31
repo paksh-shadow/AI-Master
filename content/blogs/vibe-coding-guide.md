@@ -1,5 +1,5 @@
 ---
-title: "Vibe Coding 2026: AI Se Apps Aur Websites Banane Ka Practical Guide"
+title: "Vibe Coding Kya Hai? AI Se App & Website Banane Ka Guide"
 category: "Tutorials"
 date: "2026-10-02"
 readTime: "10 min"
@@ -8,7 +8,7 @@ excerpt: "Vibe coding ki help se bina advanced coding skills ke AI-powered apps 
 cover: "vibe-coding-guide.jpg"
 keywords: "vibe coding, AI app development, best AI coding tools 2026, build apps with AI, AI website builder, coding guide"
 altText: "Vibe coding workspace with AI-assisted app development interface, code editor and terminal showing AI app creation workflow"
-metaDescription: "Vibe Coding 2026 - AI se apps aur websites banane ka practical guide, no-code tools aur copy-paste prompts Hindi mein"
+metaDescription: "Bina heavy coding ke AI se apps aur websites kaise banayein? Vibe coding tools, workflow, copy-paste prompts, aur security tips simple Hinglish mein."
 tags: ["vibe", "coding", "AI", "2026", "app", "development", "no-code", "tutorial", "website"]
 ---
 

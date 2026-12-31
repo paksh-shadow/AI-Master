@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT Se Apna Daily Schedule Kaise Banaye — Sirf 10 Minute Me"
+title: "ChatGPT Se Daily Schedule Kaise Banaye (10 Min Prompts)"
 category: "Education"
 date: "2026-07-18"
 readTime: "7 min"
@@ -8,7 +8,7 @@ excerpt: "ChatGPT ki madad se apna perfect daily schedule sirf 10 minute me bana
 cover: "sixth-post.jpg"
 keywords: "ChatGPT se daily schedule kaise banaye, AI se time management, daily routine ChatGPT, productivity tips hindi, ChatGPT prompt for schedule, productivity guide"
 altText: "ChatGPT daily schedule interface showing 10-minute schedule creation on mobile and computer with time blocks and task organization"
-metaDescription: "ChatGPT Se Apna Daily Schedule Kaise Banaye - sirf 10 minute me perfect schedule banane ka guide, students professionals freelancers ke liye ready-to-use prompts Hindi mein"
+metaDescription: "ChatGPT se apna daily routine aur time-block schedule sirf 10 minute mein banayein. Students, freelancers aur job holders ke liye ready Hinglish prompts."
 tags: ["ChatGPT", "schedule", "productivity", "2026", "time-management", "students", "professionals", "guide", "prompts"]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Prompt Engineering Kya Hai? Achi Prompt Kaise Likhe — Poori Guide"
+title: "Prompt Kaise Likhe? Prompt Engineering Guide (5 Examples)"
 category: "Education"
 date: "2026-08-10"
 readTime: "10 min"
@@ -8,7 +8,7 @@ excerpt: "Prompt Engineering kya hoti hai aur ChatGPT ya Claude jaise AI tools s
 cover: "eight-post.jpg"
 keywords: "prompt engineering kya hai, achi prompt kaise likhe, ChatGPT prompt tips, AI prompt writing guide, best prompts for ChatGPT hindi, prompt engineering guide"
 altText: "Prompt engineering workspace with AI chat interface, example prompts written on notepad and code editor showing strong vs weak prompts"
-metaDescription: "Prompt Engineering Kya Hai - achi prompt kaise likhe poori guide 2026, examples aur practical tips Hindi mein, best prompts for ChatGPT aur Claude"
+metaDescription: "Prompt engineering kya hai aur ChatGPT/Claude ke liye achha prompt kaise likhein? Simple Hinglish guide with weak vs strong prompt examples & tips."
 tags: ["prompt", "engineering", "AI", "ChatGPT", "2026", "guide", "education", "tutorial"]
 ---
 

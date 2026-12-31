@@ -28,6 +28,25 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/blog/third-post",
+        destination: "/blog/ai-automation-kya-hai",
+        permanent: true,
+      },
+      {
+        source: "/blog/fifth-post",
+        destination: "/blog/llm-kya-hota-hai",
+        permanent: true,
+      },
+      {
+        source: "/blog/seventh-post",
+        destination: "/blog/openai-ipo-kya-hai",
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       {
