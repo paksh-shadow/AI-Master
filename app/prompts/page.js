@@ -9,7 +9,7 @@ const { ebook } = siteConfig;
 export const metadata = {
   title: `${ebook.title} — ₹${ebook.priceInr}`,
   description:
-    "1,000 ready-to-use, copy-paste AI prompts across 10 real-world chapters (Career, SEO, Reels, Freelancing, WhatsApp Business, Coding, Students, Productivity, Design & AI Agents). 93-page PDF for Indian professionals & creators.",
+    "1,000 copy-paste AI prompts across 10 chapters (Career, SEO, Reels, Freelancing, WhatsApp, Coding & Agents). 93-page PDF for ₹199.",
   alternates: { canonical: "/prompts" },
   openGraph: {
     title: `${ebook.title} — ₹${ebook.priceInr}`,
