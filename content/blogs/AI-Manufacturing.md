@@ -564,8 +564,8 @@ Common challenges include poor-quality data, legacy equipment, integration probl
 
 ## Sources
 
-NIST — 2026 Roadmap on Artificial Intelligence and Machine Learning for Smart Manufacturing
-NIST — The Rise of Artificial Intelligence in U.S. Manufacturing
-Stanford HAI — 2026 AI Index Report: Economy
-McKinsey — From Pilots to Performance: How COOs Can Scale AI in Manufacturing
-NIST — Artificial Intelligence for Manufacturing
+- NIST — 2026 Roadmap on Artificial Intelligence and Machine Learning for Smart Manufacturing.
+- NIST — The Rise of Artificial Intelligence in U.S. Manufacturing.
+- Stanford HAI — 2026 AI Index Report: Economy.
+- McKinsey — From Pilots to Performance: How COOs Can Scale AI in Manufacturing.
+- NIST — Artificial Intelligence for Manufacturing.

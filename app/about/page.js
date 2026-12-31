@@ -250,6 +250,59 @@ export default function AboutPage() {
               margin: "0 0 0.4rem",
             }}
           >
+            Editorial &amp; Fact-Checking Policy
+          </h2>
+          <p style={{ color: "#94a3b8", fontSize: "0.92rem", margin: "0 0 1.25rem" }}>
+            How we verify claims, label AI-assisted work, and keep guides honest.
+          </p>
+
+          <div
+            style={{
+              background: "rgba(255,255,255,0.03)",
+              border: "1px solid rgba(56,189,248,0.22)",
+              borderRadius: "16px",
+              padding: "1.75rem",
+              marginBottom: "3.5rem",
+              display: "grid",
+              gap: "0.9rem",
+            }}
+          >
+            <p style={{ color: "#cbd5e1", fontSize: "0.92rem", lineHeight: 1.75, margin: 0 }}>
+              <strong style={{ color: "#fff" }}>Primary sources first:</strong> Pricing, storage
+              limits, GST rules, model launches, and policy status are checked against official
+              vendor pages, government releases (such as PIB / MyGov), and peer-reviewed journals
+              before publication.
+            </p>
+            <p style={{ color: "#cbd5e1", fontSize: "0.92rem", lineHeight: 1.75, margin: 0 }}>
+              <strong style={{ color: "#fff" }}>Draft vs. law clarity:</strong> We explicitly
+              separate active laws, regulatory recommendations, lawsuits, and research papers so
+              readers never mistake a proposal for an enacted rule.
+            </p>
+            <p style={{ color: "#cbd5e1", fontSize: "0.92rem", lineHeight: 1.75, margin: 0 }}>
+              <strong style={{ color: "#fff" }}>AI disclosure &amp; human review:</strong> AI
+              tools assist our research structuring and drafting, while human editors verify
+              facts, links, formatting, and final judgment. Health, legal, and finance articles
+              always include clear educational disclaimers.
+            </p>
+            <p style={{ color: "#cbd5e1", fontSize: "0.92rem", lineHeight: 1.75, margin: 0 }}>
+              <strong style={{ color: "#fff" }}>Corrections:</strong> Spot an outdated price or
+              factual error? Email{" "}
+              <a href={`mailto:${siteConfig.email}`} style={{ color: "#fb923c" }}>
+                {siteConfig.email}
+              </a>{" "}
+              and we will verify and update the article promptly.
+            </p>
+          </div>
+
+          <h2
+            style={{
+              fontFamily: "var(--font-display)",
+              fontSize: "1.6rem",
+              fontWeight: 800,
+              color: "#fff",
+              margin: "0 0 0.4rem",
+            }}
+          >
             Meet the Authors
           </h2>
           <p style={{ color: "#94a3b8", fontSize: "0.92rem", margin: "0 0 1.5rem" }}>

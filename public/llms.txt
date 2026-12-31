@@ -1,0 +1,34 @@
+# AI MASTER
+
+> Practical AI guides, verified India pricing comparisons, tutorials, and tool reviews in Hinglish & English for Indian and global professionals, freelancers, students, and builders.
+
+- Website: https://www.aimasterblog.in
+- Sitemap: https://www.aimasterblog.in/sitemap.xml
+- RSS Feed: https://www.aimasterblog.in/feed.xml
+- Contact: shadowpaksh@gmail.com
+- Social: @ai_masterblog (Instagram, Pinterest), AI Master (Facebook, YouTube, Rumble)
+- Last updated: 2026-12-31
+
+## Key Pages
+
+- [Home](https://www.aimasterblog.in/): Audience lanes for Students, Freelancers, and Small Business Owners plus latest articles.
+- [Start Here](https://www.aimasterblog.in/start-here): Curated role-based Hinglish AI reading roadmaps.
+- [AI Tools Directory](https://www.aimasterblog.in/ai-tools): Handpicked free and paid AI tools by category.
+- [Blog Index](https://www.aimasterblog.in/blog): All 51 published AI guides across Hinglish and English.
+- [The 1,000 AI Prompts Playbook (₹199)](https://www.aimasterblog.in/prompts): 93-page printable PDF with 1,000 copy-paste prompts across 10 chapters, 4 free sample prompts, and 3 real PDF page previews. Checkout via Topmate.
+- [About & Editorial Policy](https://www.aimasterblog.in/about): Mission, authors (Velqor & Shadow Paksh), and fact-checking standards.
+- [Privacy Policy](https://www.aimasterblog.in/privacy-policy): Analytics, cookies, and Topmate third-party payment disclosure.
+
+## Verified Reference Guides (Flagship Posts)
+
+- [ChatGPT vs Claude vs Gemini: India Price Guide (Dec 2026)](https://www.aimasterblog.in/blog/chatgpt-vs-claude-vs-gemini-india-pricing-2027): Verified INR pricing (Free ₹0; ChatGPT Go ₹399; Google AI Plus ₹399 with 400 GB shared storage included; ChatGPT Plus ₹1,999; Claude Pro ₹2,399 incl. 18% GST; Google AI Pro ₹1,950 with 5 TB storage).
+- [Google Gemini Free Hai Ya Paid? ₹0 vs ₹399 vs ₹1,950 (2026)](https://www.aimasterblog.in/blog/google-gemini-ai): Breakdown of Gemini Free, Helium, Gemini 4 Live Translate, and India Google One tiers.
+- [GPT-6.3 Astra vs Claude Opus 5.6 vs Gemini Helium (Dec 2026)](https://www.aimasterblog.in/blog/december-2026-ai-models-comparison): Comparison of late-2026 flagship models with direct official announcement links.
+- [Model Context Protocol (MCP) Explained (2027)](https://www.aimasterblog.in/blog/model-context-protocol-mcp-explained-2027): English technical guide covering stdio vs Streamable HTTP, FastMCP, and security guardrails.
+- [Oxford's AI Heart-Attack Detector (Non-Contrast CT, Dec 2026)](https://www.aimasterblog.in/blog/oxford-ai-heart-attack-detector-non-contrast-ct-2026): English peer-reviewed breakdown of Oxford's JAMA Cardiology study vs NICE's CaRi-Heart recommendation.
+- [Global AI Lawsuits, China's 81-Article Draft Bill & US Chip Controls (Dec 2026)](https://www.aimasterblog.in/blog/global-ai-regulation-dec-2026-update): English regulatory briefing distinguishing draft legislation from enacted law.
+- [India's AI Rules & Watermark Proposals (MeitY Dec 2026)](https://www.aimasterblog.in/blog/india-ai-regulation-meity-dec-2026-watermark-rules): English analysis of active SGI watermark rules (since Feb 20, 2026) and open MyGov consultations through Jan 31, 2027.
+- [AI Automation Kya Hai? (2026 Guide)](https://www.aimasterblog.in/blog/ai-automation-kya-hai): Practical workflow example, Zapier vs Make vs n8n overview, and beginner mistakes.
+- [AI Cybersecurity Trends 2027](https://www.aimasterblog.in/blog/ai-cybersecurity-trends-2027): Deepfake voice scams, AI phishing, passkeys, prompt injection, and India's 1930 helpline.
+- [ChatGPT Se Resume Kaise Banaye](https://www.aimasterblog.in/blog/fourth-post): Step-by-step ATS-friendly resume and CV prompts in Hinglish.
+- [Prompt Kaise Likhe? Prompt Engineering Guide](https://www.aimasterblog.in/blog/eight-post): Practical Hinglish prompt-writing principles with examples.
