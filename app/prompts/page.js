@@ -311,6 +311,92 @@ export default function PromptsPage() {
           ))}
         </section>
 
+        {/* REAL PDF PAGE PREVIEWS */}
+        <section style={{ marginBottom: "4.5rem" }}>
+          <h2
+            style={{
+              fontFamily: "var(--font-display)",
+              fontSize: "clamp(1.6rem, 3.2vw, 2.25rem)",
+              fontWeight: 800,
+              margin: "0 0 0.6rem",
+              letterSpacing: "-0.02em",
+            }}
+          >
+            Look Inside the 93-Page PDF
+          </h2>
+          <p style={{ color: "#94a3b8", fontSize: "0.96rem", margin: "0 0 1.8rem" }}>
+            Buy karne se pehle actual PDF ke 3 sample pages dekho — clean printable A4 design, color-coded chapters aur highlighted placeholders.
+          </p>
+
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+              gap: "1.4rem",
+            }}
+          >
+            {[
+              {
+                src: "/ebooks/preview-page-1.jpg",
+                label: "Page 1 · Cover Edition",
+                alt: "Cover page of The 1,000 AI Prompts Playbook 2027 Edition",
+              },
+              {
+                src: "/ebooks/preview-page-2.jpg",
+                label: "Page 2 · 5-Part Formula & Index",
+                alt: "Quick-start 5-part AI prompt formula and 10-chapter table of contents inside the PDF",
+              },
+              {
+                src: "/ebooks/preview-page-3.jpg",
+                label: "Page 3 · Chapter 01 Sample",
+                alt: "Chapter 01 Career, Resume and Job Prep copy-paste prompts with placeholder tags",
+              },
+            ].map((pg) => (
+              <figure
+                key={pg.src}
+                style={{
+                  margin: 0,
+                  padding: "0.75rem",
+                  borderRadius: "18px",
+                  background: "rgba(255,255,255,0.03)",
+                  border: "1px solid rgba(255,255,255,0.1)",
+                  boxShadow: "0 18px 40px rgba(0,0,0,0.4)",
+                }}
+              >
+                <div
+                  style={{
+                    overflow: "hidden",
+                    borderRadius: "12px",
+                    border: "1px solid rgba(255,255,255,0.08)",
+                    background: "#0b1020",
+                  }}
+                >
+                  <Image
+                    src={pg.src}
+                    alt={pg.alt}
+                    width={900}
+                    height={1273}
+                    style={{ width: "100%", height: "auto", display: "block" }}
+                    sizes="(max-width: 768px) 100vw, 320px"
+                  />
+                </div>
+                <figcaption
+                  style={{
+                    marginTop: "0.7rem",
+                    textAlign: "center",
+                    fontFamily: "var(--font-display)",
+                    fontSize: "0.82rem",
+                    fontWeight: 700,
+                    color: "#cbd5e1",
+                  }}
+                >
+                  {pg.label}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
         {/* CHAPTERS */}
         <section style={{ marginBottom: "4.5rem" }}>
           <h2
