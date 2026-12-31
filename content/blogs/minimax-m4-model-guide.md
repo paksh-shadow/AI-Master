@@ -1,5 +1,6 @@
 ---
 title: "MiniMax M4: The 2.74 Trillion Parameter AI Revolutionizing Multimodality"
+seoTitle: "MiniMax M4 Guide: 2.74T Parameter Multimodal AI (2026)"
 category: "Deep Dive"
 date: "2026-12-05"
 readTime: "15 min"

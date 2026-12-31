@@ -16,6 +16,27 @@ export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
 }
 
+function makeSeoTitle(rawTitle, maxLen = 68) {
+  const t = String(rawTitle || "").replace(/\s+/g, " ").trim();
+  if (t.length <= maxLen) return t;
+  const candidates = [];
+  for (const sep of [" — ", " – ", ": ", " - ", " | "]) {
+    let idx = t.indexOf(sep);
+    while (idx !== -1) {
+      const part = t.slice(0, idx).trim();
+      if (part.length >= 26 && part.length <= maxLen) {
+        candidates.push(part);
+      }
+      idx = t.indexOf(sep, idx + 1);
+    }
+  }
+  if (candidates.length > 0) {
+    candidates.sort((a, b) => b.length - a.length);
+    return candidates[0];
+  }
+  return t.slice(0, maxLen).replace(/\s+\S*$/, "").replace(/[\s—–:\-|,&]+$/, "").trim() || t.slice(0, maxLen).trim();
+}
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
@@ -28,6 +49,7 @@ export async function generateMetadata({ params }) {
   }
 
   const description = post.metaDescription || post.excerpt || siteConfig.description;
+  const seoTitle = post.seoTitle ? makeSeoTitle(post.seoTitle, 68) : makeSeoTitle(post.title, 68);
   const isImageCover =
     typeof post.cover === "string" &&
     post.cover.includes(".") &&
@@ -38,7 +60,7 @@ export async function generateMetadata({ params }) {
   const canonicalUrl = `${siteConfig.url}/blog/${post.slug}`;
 
   return {
-    title: post.title,
+    title: { absolute: seoTitle },
     description,
     keywords: Array.isArray(post.tags) && post.tags.length > 0 ? post.tags : siteConfig.keywords,
     authors: [{ name: post.author }],
@@ -68,10 +90,35 @@ function preprocessMarkdown(raw) {
     .replace(/^- \[x\] /gim, "- ☑ ");
 }
 
-async function renderMarkdown(raw) {
+function normalizeHeadingText(str) {
+  return String(str || "")
+    .replace(/<[^>]+>/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+async function renderMarkdown(raw, pageTitle = "") {
   const cleaned = preprocessMarkdown(raw);
   const processed = await remark().use(remarkGfm).use(html, { sanitize: true }).process(cleaned);
-  return processed.toString();
+  let out = processed.toString();
+
+  // Guarantee a single <h1> per page (the hero renders post.title as <h1>).
+  // Drop a leading body <h1> if it duplicates post.title; demote all other body <h1>s to <h2>.
+  const normPageTitle = normalizeHeadingText(pageTitle);
+  let checkedFirstH1 = false;
+  out = out.replace(/<h1(\b[^>]*)>([\s\S]*?)<\/h1>/gi, (_, attrs, inner) => {
+    if (!checkedFirstH1) {
+      checkedFirstH1 = true;
+      const normInner = normalizeHeadingText(inner);
+      if (normPageTitle && (normInner === normPageTitle || normInner.startsWith(normPageTitle.slice(0, 28)) || normPageTitle.startsWith(normInner.slice(0, 28)))) {
+        return "";
+      }
+    }
+    return `<h2${attrs}>${inner}</h2>`;
+  });
+
+  return out;
 }
 
 export default async function BlogPostPage({ params }) {
@@ -82,7 +129,7 @@ export default async function BlogPostPage({ params }) {
     notFound();
   }
 
-  const contentHtml = await renderMarkdown(post.content);
+  const contentHtml = await renderMarkdown(post.content, post.title);
   const headingMatches = [...contentHtml.matchAll(/<h2[^>]*>/gi)];
   const hasMidSplit = headingMatches.length >= 3;
   const splitIndex = hasMidSplit ? headingMatches[2].index : -1;

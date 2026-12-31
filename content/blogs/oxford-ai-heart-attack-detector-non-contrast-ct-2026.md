@@ -1,5 +1,6 @@
 ---
 title: "Oxford's AI Heart-Attack Detector: How Routine Non-Contrast CT Scans Could Flag Risk Years Early"
+seoTitle: "Oxford AI Heart-Attack Detector: Non-Contrast CT (2026)"
 category: "AI Healthcare"
 date: "2026-12-30"
 readTime: "8 minutes"

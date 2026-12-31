@@ -1,5 +1,6 @@
 ---
 title: "AI Cybersecurity Trends 2027: Har User Ko Pata Honi Chahiye Ye Baatein"
+seoTitle: "AI Cybersecurity Trends 2027: Safety Checklist (India)"
 category: "Cyber Security"
 date: "2026-12-08"
 readTime: "9 min"

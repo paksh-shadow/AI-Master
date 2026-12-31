@@ -1,5 +1,6 @@
 ---
 title: "Model Context Protocol (MCP) Explained: How to Connect AI Agents to Real Tools in 2027"
+seoTitle: "MCP Explained: Connect AI Agents to Real Tools (2027)"
 category: "AI Agents"
 date: "2026-12-27"
 readTime: "10 minutes"

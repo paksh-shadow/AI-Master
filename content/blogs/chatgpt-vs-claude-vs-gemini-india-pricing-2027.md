@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT vs Claude vs Gemini: India Price Aur Free vs Paid Comparison (Dec 2026 – 2027 Guide)"
+seoTitle: "ChatGPT vs Claude vs Gemini: India Price Guide (Dec 2026)"
 category: "AI Tools"
 date: "2026-12-27"
 readTime: "9 minutes"

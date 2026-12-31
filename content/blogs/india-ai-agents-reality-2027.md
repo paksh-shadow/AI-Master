@@ -1,5 +1,6 @@
 ---
 title: "86% Indian Companies AI Use Kar Rahi Hain, Par Sirf 23% Ne AI Agents Lagaye: 2027 Career Guide"
+seoTitle: "86% Use AI, 23% Use Agents: India 2027 Career Guide"
 category: "AI Agents"
 date: "2026-12-27"
 readTime: "7 minutes"

@@ -1,5 +1,6 @@
 ---
 title: "AI ka Healthcare mein Use 2026 — Diagnosis se Treatment Tak Poori Jankari"
+seoTitle: "AI in Healthcare 2026: Diagnosis to Treatment Guide"
 category: "Deep Dive"
 date: "2026-08-31"
 readTime: "7 min"

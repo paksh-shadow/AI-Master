@@ -1,5 +1,6 @@
 ---
 title: "AI in Manufacturing: How Smart Factories Are Changing the Way Things Are Made"
+seoTitle: "AI in Manufacturing: Smart Factories Guide (2026)"
 category: "Deep Dive"
 date: "2026-09-24"
 readTime: "12 min"

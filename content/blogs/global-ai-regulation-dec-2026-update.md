@@ -1,5 +1,6 @@
 ---
 title: "Global AI Lawsuits, China's 81-Article AI Bill & US Chip Controls (Dec 2026): What Tech Users & Builders Should Know"
+seoTitle: "Global AI Lawsuits, China Bill & US Chip Controls (2026)"
 category: "Deep Dive"
 date: "2026-12-29"
 readTime: "9 minutes"

@@ -1,5 +1,6 @@
 ---
 title: "December 2026 AI Dhamaka: GPT-6.3 Astra vs Claude Opus 5.6 vs Gemini Helium — Kaunsa Model Best Hai?"
+seoTitle: "GPT-6.3 Astra vs Claude Opus 5.6 vs Gemini Helium (2026)"
 category: "Deep Dive"
 date: "2026-12-26"
 readTime: "10 min"

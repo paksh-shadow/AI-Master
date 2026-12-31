@@ -5,7 +5,7 @@ import NewsletterBox from "@/components/NewsletterBox";
 import { siteConfig } from "@/lib/site";
 
 export const metadata = {
-  title: `Start Here — Apne Role Ke Hisaab Se AI Roadmap | ${siteConfig.name}`,
+  title: "Start Here — Apne Role Ke Hisaab Se AI Roadmap",
   description:
     "Students, freelancers, aur small business owners ke liye curated step-by-step Hinglish AI reading roadmaps. Free tools se real workflows tak.",
   alternates: { canonical: "/start-here" },

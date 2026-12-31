@@ -1,5 +1,6 @@
 ---
 title: "AI-powered invoicing templates for Indian freelancers and gig workers"
+seoTitle: "AI Invoicing Templates for Indian Freelancers (2026)"
 category: "AI Tools"
 date: "2026-12-15"
 readTime: "8 minutes"

@@ -1,5 +1,6 @@
 ---
 title: "India Ka $200B+ AI Year in Review (2026 → 2027): Semicon 2.0, Trillion-Param Models Aur Tech Jobs Ka Asli Sach"
+seoTitle: "India $200B+ AI Recap (2026–27): Semicon 2.0 & Jobs"
 category: "Deep Dive"
 date: "2026-12-28"
 readTime: "9 minutes"

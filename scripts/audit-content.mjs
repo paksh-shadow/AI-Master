@@ -82,7 +82,17 @@ for (const file of files) {
     }
   }
 
-  // 5. Truncated final line check (ends abruptly mid-letter without closing punctuation/symbol)
+  // 5. Optional seoTitle length guard (Bing flags > 70 chars)
+  const seoTitleMatch = frontmatter.match(/^seoTitle:\s*(.+)$/m);
+  if (seoTitleMatch) {
+    const seoVal = seoTitleMatch[1].replace(/^["']|["']$/g, "").trim();
+    if (seoVal.length > 70) {
+      console.error(`[ERROR] ${file}: seoTitle exceeds 70 chars (${seoVal.length}): "${seoVal}"`);
+      errors++;
+    }
+  }
+
+  // 6. Truncated final line check (ends abruptly mid-letter without closing punctuation/symbol)
   const trimmedEnd = body.trim();
   const lastLine = trimmedEnd.split(/\r?\n/).pop() || "";
   if (lastLine.length > 15 && /[a-z]{3}$/.test(lastLine) && !lastLine.startsWith("http") && !lastLine.endsWith(")")) {

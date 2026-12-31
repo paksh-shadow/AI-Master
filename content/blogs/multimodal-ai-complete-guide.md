@@ -1,5 +1,6 @@
 ---
 title: "Multimodal AI Kya Hai — Ek Hi AI Jo Dekhta, Sunta, Bolta Aur Likhta Hai"
+seoTitle: "Multimodal AI Kya Hai? Vision, Voice & Video Guide"
 category: "Education"
 date: "2026-04-25"
 readTime: "9 min"
