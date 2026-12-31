@@ -85,9 +85,9 @@ export default function HomePage() {
             <h1
               style={{
                 fontFamily: "var(--font-display)",
-                fontSize: "clamp(2.3rem, 6.5vw, 4.6rem)",
+                fontSize: "clamp(1.85rem, 6.5vw, 4.6rem)",
                 fontWeight: 800,
-                lineHeight: 1.08,
+                lineHeight: 1.1,
                 letterSpacing: "-0.04em",
                 margin: "0 0 1.15rem",
                 color: "#fff",
@@ -138,6 +138,7 @@ export default function HomePage() {
                 gap: "0.9rem",
                 justifyContent: "center",
                 flexWrap: "wrap",
+                minHeight: "52px",
               }}
             >
               <Link
