@@ -7,7 +7,7 @@ readTime: "9 minutes"
 author: "Velqor"
 excerpt: "2026 mein India ne $200B+ AI pledges, ₹1,27,500 crore Semicon 2.0, $1.6B+ startup funding, aur 1-trillion-parameter models ka target dekha. Jaaniye 2027 mein Indian freshers, devs aur freelancers ke liye jobs ka asli scene kya hoga."
 keywords: "India AI 2026 review, Semicon 2.0 127500 crore, India AI Impact Summit 200 billion, Indian AI startups funding 2026, trillion parameter model India, IT fresher hiring 2027 AI, Hinglish AI news"
-metaDescription: "2026 year-end review: India AI Impact Summit ($200B+ pledges, 92 countries), Semicon 2.0 (₹1.27L Cr), $1.6B+ AI startup funding, aur 2027 tech jobs roadmap Hinglish mein."
+metaDescription: "2026 India AI review: $200B+ pledges (92 countries), Semicon 2.0 (₹1.27L Cr), $1.6B+ startup funding & 2027 tech jobs roadmap."
 cover: "india-ai-2026-review-2027-jobs.jpg"
 altText: "Minimalist sapphire glass and titanium silicon microchip wafer glowing subtly in saffron, gold, and emerald inside a dark studio representing India AI and Semicon 2.0 progress"
 tags: ["India AI", "Semicon 2.0", "Tech Jobs 2027", "IndiaAI Mission", "Startups", "Deep Dive", "Hinglish"]

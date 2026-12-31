@@ -6,7 +6,7 @@ readTime: "9 min"
 author: "Velqor"
 excerpt: "Students, creators, freelancers, working professionals, aur parents ke liye 2026 ke best useful AI-powered tech gifts aur verified digital subscriptions — Indian INR budgets (₹399 se ₹15,000+) ke hisaab se practical guide."
 keywords: "AI holiday gifts 2026, tech gifts India, AI gadgets 2026, smart home gifts India, AI productivity subscriptions gift, gift ideas for students creators"
-metaDescription: "2026 ke best practical AI tech gifts aur digital subscriptions Indian budgets (₹199–₹15,000+) me — students, creators, professionals, aur family ke liye smart buying checklist."
+metaDescription: "Best practical AI gifts & digital subscriptions in India (₹199–₹15,000+) for students, creators, professionals & family — 2026 buying guide."
 cover: "ai-holiday-gift-guide-2026.jpg"
 altText: "Holiday gift guide with AI-powered tech gifts, smart devices, and gadgets arranged for different people on a festive table"
 tags: ["AI", "gifts", "2026", "holiday", "tech", "shopping", "guide"]

@@ -7,7 +7,7 @@ readTime: "9 minutes"
 author: "Velqor"
 excerpt: "India mein ChatGPT Go (₹399), Claude Pro (₹2,399), aur Google AI Plus/Pro (₹399 / ₹1,950) mein asli farak kya hai? Verified December 2026 INR pricing, GST, storage perks, aur honest buyer verdict Hinglish mein."
 keywords: "ChatGPT vs Claude vs Gemini India price, ChatGPT Go 399 India, Claude Pro price India GST, Google AI Plus 399 India, best AI subscription India 2027, free vs paid AI comparison Hinglish"
-metaDescription: "December 2026 updated INR pricing guide: ChatGPT Go ₹399, Plus ₹1,999, Claude Pro ₹2,399 (GST incl.), Google AI Plus ₹399 & Pro ₹1,950 (5 TB). Kaunsa plan kis Indian user ke liye best hai?"
+metaDescription: "Dec 2026 India INR pricing: ChatGPT Go ₹399, Plus ₹1,999, Claude Pro ₹2,399 (GST incl.), Google AI Plus ₹399 (400 GB) & Pro ₹1,950 (5 TB)."
 cover: "chatgpt-vs-claude-vs-gemini-india-pricing-2027.jpg"
 altText: "Three minimalist glowing glass monoliths in emerald, orange, and blue representing ChatGPT, Claude, and Google Gemini comparison"
 tags: ["ChatGPT", "Claude", "Gemini", "India Pricing", "AI Tools", "2027", "Comparison", "Hinglish"]

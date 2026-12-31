@@ -7,7 +7,7 @@ readTime: "7 minutes"
 author: "Velqor"
 excerpt: "PwC India ke late December 2026 index ke mutabik 86% Indian companies AI scale kar rahi hain, par production AI agents sirf 23% ke paas hain. Jaaniye real data, TCS/Cognizant updates, aur 2027 ka practical roadmap."
 keywords: "AI Agents India 2027, PwC India AI Index 2026, TCS AI Agent Orchestration, Cognizant Oracle AI, IndiaMART IM VANI, AI career opportunities India, Hinglish AI guide"
-metaDescription: "December 2026 ki verified report: 86% Indian enterprises AI use kar rahi hain par sirf 23% ne AI agents deploy kiye. Jaaniye gap, real deployments, aur 2027 skills."
+metaDescription: "Dec 2026 India report: 86% firms use AI, par sirf 23% ne AI agents deploy kiye. Jaaniye gap, real deployments & 2027 skills."
 cover: "india-ai-agents-reality-2027.jpg"
 altText: "Abstract glowing orange and cyan neural node network representing AI agent workflows on dark navy background"
 tags: ["AI Agents", "India AI", "2027", "Careers", "Enterprise AI", "Automation", "Hinglish"]

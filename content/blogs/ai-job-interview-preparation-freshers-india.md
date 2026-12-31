@@ -7,7 +7,7 @@ author: "Velqor"
 excerpt: "AI se job interview preparation guide Indian freshers ke liye. Resume banayen, mock interviews practice karein, common questions samajhien - step by step Hinglish guide 2026. Koi guaranteed results nahi, lekin AI tools aapki help kar sakte hain."
 keywords: "AI job interview preparation for freshers India, AI resume tips for Indian students, ChatGPT interview practice, AI mock interviews Hindi, fresher job interview AI guide"
 tags: ["AI", "interview preparation", "freshers", "education", "Hinglish", "career", "2026", "India"]
-metaDescription: "AI se job interview preparation guide Indian freshers ke liye. Resume banayen, mock interviews practice karein, common questions samajhien - step by step Hinglish guide 2026."
+metaDescription: "Indian freshers ke liye AI job interview prep guide: ATS resume, mock interviews aur common HR questions Hinglish mein (2026)."
 cover: "ai-job-interview-preparation-freshers-india.jpg"
 ---
 

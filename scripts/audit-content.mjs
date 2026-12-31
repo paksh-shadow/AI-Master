@@ -92,6 +92,19 @@ for (const file of files) {
     }
   }
 
+  // 5b. Meta description length guard (Bing recommends 25-160 chars)
+  const metaMatch = frontmatter.match(/^metaDescription:\s*(.+)$/m);
+  if (metaMatch) {
+    const metaVal = metaMatch[1].replace(/^["']|["']$/g, "").trim();
+    if (metaVal.length > 160) {
+      console.error(`[ERROR] ${file}: metaDescription exceeds 160 chars (${metaVal.length})`);
+      errors++;
+    } else if (metaVal.length < 50) {
+      console.error(`[ERROR] ${file}: metaDescription too short (${metaVal.length} chars)`);
+      errors++;
+    }
+  }
+
   // 6. Truncated final line check (ends abruptly mid-letter without closing punctuation/symbol)
   const trimmedEnd = body.trim();
   const lastLine = trimmedEnd.split(/\r?\n/).pop() || "";

@@ -7,7 +7,7 @@ readTime: "8 minutes"
 author: "Velqor"
 excerpt: "University of Oxford researchers showed AI can detect hidden coronary artery inflammation on basic non-contrast CT scans without contrast dye or extra radiation. Here is what the JAMA Cardiology study found, how it differs from NICE's NHS rollout of CaRi-Heart, and what patients should realistically expect."
 keywords: "Oxford AI heart attack detector 2026, non-contrast CT fat attenuation index, JAMA Cardiology Oxford AI 2026, CaRi-Heart NICE NHS December 2026, Charalambos Antoniades ORFAN, coronary inflammation AI"
-metaDescription: "Peer-reviewed breakdown of Oxford's AI tool reading hidden coronary inflammation from routine non-contrast CT scans (JAMA Cardiology, Nov 2026), NICE's CaRi-Heart NHS update, limitations, and patient context."
+metaDescription: "Oxford's AI detects hidden coronary inflammation on routine non-contrast CT scans (JAMA Cardiology, Nov 2026). Full review vs NICE CaRi-Heart."
 cover: "oxford-ai-heart-attack-detector-non-contrast-ct-2026.jpg"
 altText: "Minimalist medical imaging illustration showing a stylized human heart and cross-sectional CT scan ring with soft cyan and coral inflammation heat gradients on a dark slate background"
 tags: ["AI Healthcare", "Medical AI", "Oxford", "Heart Health", "JAMA Cardiology", "English"]

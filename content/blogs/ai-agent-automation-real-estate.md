@@ -6,7 +6,7 @@ readTime: "8 min"
 author: "Velqor"
 excerpt: "Indian real estate agents aur brokers AI tools aur simple automation workflows se property descriptions, WhatsApp inquiries, aur lead qualification fast kaise kar sakte hain."
 keywords: "AI real estate India, property listing automation, AI lead qualification, real estate chatbot India, WhatsApp automation brokers"
-metaDescription: "Indian real estate business ke liye practical AI agent automation guide — property descriptions, multilingual listings, lead qualification, aur follow-up workflows."
+metaDescription: "Indian real estate ke liye AI agent automation: property descriptions, multilingual listings, lead qualification & follow-ups."
 tags: ["AI Agents", "Real Estate", "India", "Automation", "AI Tools"]
 cover: "ai-agent-automation-real-estate.jpg"
 ---

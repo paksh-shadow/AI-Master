@@ -7,7 +7,7 @@ readTime: "9 min"
 author: "Velqor"
 excerpt: "India's MeitY released two major public consultation papers on December 24, 2026—covering national AI regulation, autonomous AI agents, and synthetic-media accountability—open until January 31, 2027. Here is what is already law versus what is still proposed."
 keywords: "India AI regulation December 2026, MeitY AI consultation paper 2026, Synthetically Generated Information SGI India, AI watermark rules India 2026, autonomous AI agents India law, MyGov AI consultation January 2027"
-metaDescription: "MeitY's Dec 24, 2026 AI & Online Safety consultation papers explained: SGI watermarking already in force since Feb 2026, Question 9 on autonomous agents, and what Indian creators & startups should do before Jan 31, 2027."
+metaDescription: "MeitY's Dec 24, 2026 AI & Online Safety papers explained: active SGI watermark rules, Q9 on AI agents, and creator checklist before Jan 31, 2027."
 cover: "india-ai-regulation-meity-dec-2026-watermark-rules.jpg"
 altText: "Minimalist glass legal folio with saffron, emerald, and cyan light edges beside a geometric verification seal ring on dark midnight navy background symbolizing India's AI regulation framework"
 tags: ["AI Regulation", "India AI", "MeitY", "Watermarking", "AI Agents", "Deepfakes", "2027", "English"]
